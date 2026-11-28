@@ -1,9 +1,21 @@
 [
   {
+    "title": "My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?",
+    "link": "https://www.marketwatch.com/story/my-husband-secretly-sends-his-ex-wife-1-500-a-month-after-she-lost-her-job-we-have-2-4-million-saved-has-he-lied-by-omission-ede1972a?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-11-28T14:01:00+00:00",
+    "summary": "“He explained that he wasn’t trying to hide the payment, but his former wife lost her job in a medical billing company.”",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bearish",
+    "sentiment_score": -0.5927
+  },
+  {
     "title": "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?",
     "link": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories",
     "source": "MarketWatch Top Stories",
-    "published": "2026-11-27T23:30:00+00:00",
+    "published": "2026-11-28T13:30:00+00:00",
     "summary": "Doing nothing and maintaining an even temperament is often the work of gods.",
     "matched_keywords": [
       "AI"
@@ -12,16 +24,17 @@
     "sentiment_score": 0.6652
   },
   {
-    "title": "My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?",
-    "link": "https://www.marketwatch.com/story/my-husband-secretly-sends-his-ex-wife-1-500-a-month-after-she-lost-her-job-we-have-2-4-million-saved-has-he-lied-by-omission-ede1972a?mod=mw_rss_topstories",
+    "title": "These tech stocks may let you play defense without giving up on AI",
+    "link": "https://www.marketwatch.com/story/these-tech-stocks-may-let-you-play-defense-without-giving-up-on-ai-523ce26d?mod=mw_rss_topstories",
     "source": "MarketWatch Top Stories",
-    "published": "2026-11-27T15:30:00+00:00",
-    "summary": "“He explained that he wasn’t trying to hide the payment, but his former wife lost her job in a medical billing company.”",
+    "published": "2026-11-28T12:30:00+00:00",
+    "summary": "Amphenol, CDW, Sensata Technologies and TE Connectivity stood out when an Evercore analyst did a stress test of the hardware-related stocks he covers.",
     "matched_keywords": [
+      "Defense",
       "AI"
     ],
     "sentiment_label": "Bearish",
-    "sentiment_score": -0.5927
+    "sentiment_score": -0.2349
   },
   {
     "title": "Liesman: Nvidia whiplash tests Kevin Warsh’s push to read market signals",
@@ -357,17 +370,5 @@
     ],
     "sentiment_label": "Bullish",
     "sentiment_score": 0.5859
-  },
-  {
-    "title": "UK government borrowing rises less than forecast in surprise boost for chancellor John Healey",
-    "link": "https://www.theguardian.com/business/2026/nov/20/uk-government-borrowing-rises-less-than-forecast-in-surprise-boost-for-chancellor-john-healey",
-    "source": "The Guardian Economics",
-    "published": "2026-11-20T07:25:31+00:00",
-    "summary": "<p>UK economy defies City predictions and Iran war fallout, with gap between spending and income about £1bn lower than expected in October, at £17bn</p><p>The UK government borrowed less than expected in October despite a rise in debt interest costs, in a boost for chancellor John Healey amid the pressure on Britain’s economy from the Middle East war.</p><p>The <a href=\"https://www.ons.gov.uk/economy/governmentpublicsectorandtaxes/publicsectorfinance/bulletins/publicsectorfinances/october2026\">Office for National Statistics</a> (ONS) said public sector net borrowing – the difference between government spending and income – was £17bn in October, about £800m higher than the same month a year ago. City economists had forecast borrowing would increase by more, to £18bn.</p> <a href=\"https://www.theguardian.com/business/2026/nov/20/uk-government-borrowing-rises-less-than-forecast-in-surprise-boost-for-chancellor-john-healey\">Continue reading...</a>",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.25
   }
 ]
