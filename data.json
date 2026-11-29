@@ -1,5 +1,31 @@
 [
   {
+    "title": "As anxious workers battle insecurity, UK labour market risks entering the deep freeze | Heather Stewart",
+    "link": "https://www.theguardian.com/business/2026/nov/29/anxious-workers-financial-insecurity-uk-labour-market-risks-entering-deep-freeze",
+    "source": "The Guardian Economics",
+    "published": "2026-11-29T11:26:44+00:00",
+    "summary": "<p>Impact of rising energy prices and mortgage rates could eventually be felt in wider economy as people become less productive and more fearful of change</p><p>Last week’s bleak news of a <a href=\"https://www.theguardian.com/money/2026/nov/25/energy-bills-in-great-britain-to-rise-ofgem-price-cap\">26% rise in the energy price cap</a> in January, announced as a cold snap swept Britain, will have sparked anxiety in many households.</p><p>Even with John Healey’s £100 rebate, many consumers will fret about the costs of the chilly months ahead – particularly with mortgage rates set to rise.</p> <a href=\"https://www.theguardian.com/business/2026/nov/29/anxious-workers-financial-insecurity-uk-labour-market-risks-entering-deep-freeze\">Continue reading...</a>",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bearish",
+    "sentiment_score": -0.8516
+  },
+  {
+    "title": "Who will reap the riches of the AI Gilded Age?",
+    "link": "https://www.theguardian.com/technology/2026/nov/29/anthropic-ipo-business-productivity-inequality",
+    "source": "The Guardian Economics",
+    "published": "2026-11-29T11:00:07+00:00",
+    "summary": "<p>It could portend a future in which owners of capital take all, or enable small businesses to reap huge productivity gains</p><p><a href=\"https://www.theguardian.com/technology/artificialintelligenceai\">Artificial intelligence</a> hasn’t quite recreated the Gilded Age, yet. <a href=\"https://www.theguardian.com/technology/dario-amodei\">Dario Amodei</a> and his six co-founders have been made immensely rich. But their windfall from the initial public offering of <a href=\"https://www.theguardian.com/technology/anthropic\">Anthropic</a> shares added up to somewhat more than $20bn each.</p><p>By Bloomberg’s count, there are more than 100 billionaires <a href=\"https://www.bloomberg.com/billionaires/profiles/dario-amodei/#bbi\">richer than Amodei</a> – people such as Elon Musk, Jeff Bezos and Bill Gates, who made much of their money in earlier technological disruptions. Nvidia’s Jensen Huang made his fortune in chips. Zara’s Amancio Ortega makes clothes. Rupert Murdoch owns rightwing TV. The heirs of Sam Walton’s Walmart empire made their billions from groceries.</p> <a href=\"https://www.theguardian.com/technology/2026/nov/29/anthropic-ipo-business-productivity-inequality\">Continue reading...</a>",
+    "matched_keywords": [
+      "Chips",
+      "AI",
+      "Artificial Intelligence"
+    ],
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.3919
+  },
+  {
     "title": "‘I’ve been a stay-at-home mom’: I’m 50 and have a chronic illness. My husband lost his job. Should he raid his 401(k)?",
     "link": "https://www.marketwatch.com/story/ive-been-a-stay-at-home-mom-im-50-and-have-a-chronic-illness-my-husband-lost-his-job-should-he-raid-his-401-k-63e59123?mod=mw_rss_topstories",
     "source": "MarketWatch Top Stories",
@@ -345,29 +371,5 @@
     ],
     "sentiment_label": "Neutral",
     "sentiment_score": 0.0
-  },
-  {
-    "title": "Prediction markets outlook for stocks in 2026 dims amid AI sell-off",
-    "link": "https://www.cnbc.com/2026/11/20/sp-500-8000-kalshi-odds-ai-selloff.html",
-    "source": "CNBC Finance",
-    "published": "2026-11-20T19:59:03+00:00",
-    "summary": "Odds that the S&amp;P 500 will cross 8,000, which were once north of 70%, are extremely low on platform Kalshi.",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bearish",
-    "sentiment_score": -0.3384
-  },
-  {
-    "title": "U.S.-China trade, Taiwan and tech tensions remain unresolved as Trump returns from Asia",
-    "link": "https://www.cnbc.com/2026/11/20/apec-summit-trump-xi-china-trade-taiwan.html",
-    "source": "CNBC Finance",
-    "published": "2026-11-20T13:29:50+00:00",
-    "summary": "Analysts note few concrete outcomes from the high-profile trilateral and other meetings for APEC in Shenzhen this week.",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bearish",
-    "sentiment_score": -0.4019
   }
 ]
