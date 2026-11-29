@@ -1,5 +1,17 @@
 [
   {
+    "title": "‘I’ve been a stay-at-home mom’: I’m 50 and have a chronic illness. My husband lost his job. Should he raid his 401(k)?",
+    "link": "https://www.marketwatch.com/story/ive-been-a-stay-at-home-mom-im-50-and-have-a-chronic-illness-my-husband-lost-his-job-should-he-raid-his-401-k-63e59123?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-11-28T22:30:00+00:00",
+    "summary": "“Our financial and healthcare situation has become increasingly concerning.”",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bearish",
+    "sentiment_score": -0.6124
+  },
+  {
     "title": "My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?",
     "link": "https://www.marketwatch.com/story/my-husband-secretly-sends-his-ex-wife-1-500-a-month-after-she-lost-her-job-we-have-2-4-million-saved-has-he-lied-by-omission-ede1972a?mod=mw_rss_topstories",
     "source": "MarketWatch Top Stories",
@@ -24,17 +36,16 @@
     "sentiment_score": 0.6652
   },
   {
-    "title": "These tech stocks may let you play defense without giving up on AI",
-    "link": "https://www.marketwatch.com/story/these-tech-stocks-may-let-you-play-defense-without-giving-up-on-ai-523ce26d?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-11-28T12:30:00+00:00",
-    "summary": "Amphenol, CDW, Sensata Technologies and TE Connectivity stood out when an Evercore analyst did a stress test of the hardware-related stocks he covers.",
+    "title": "The explosion of extreme wealth is the major problem of our time | Bernie Sanders",
+    "link": "https://www.theguardian.com/commentisfree/2026/nov/27/the-explosion-of-extreme-wealth-is-the-major-problem-of-our-time",
+    "source": "The Guardian Economics",
+    "published": "2026-11-27T22:10:08+00:00",
+    "summary": "<p>At this pivotal moment in American history, let us move forward together to take on and defeat a powerful, greedy and corrupt ruling class</p><p>We are at a pivotal moment in history. Never before in human history have so few people held so much wealth and so much power. And never before have we seen such an unprecedented level of greed, arrogance and irresponsibility on the part of the world’s ruling class.</p><p>Here is the good news: leaders from around the world are finally starting to wake up. This week, elected officials and economists from around the world – including four Nobel prize winners – came together in Paris for a “Summit Against International Oligarchy”. As the summit’s proclamation stated, “The explosion of extreme wealth is the major social fact of our time … We are sounding the alarm: billionaires are a threat to our democracies.”</p> <a href=\"https://www.theguardian.com/commentisfree/2026/nov/27/the-explosion-of-extreme-wealth-is-the-major-problem-of-our-time\">Continue reading...</a>",
     "matched_keywords": [
-      "Defense",
       "AI"
     ],
-    "sentiment_label": "Bearish",
-    "sentiment_score": -0.2349
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.5222
   },
   {
     "title": "Liesman: Nvidia whiplash tests Kevin Warsh’s push to read market signals",
@@ -358,17 +369,5 @@
     ],
     "sentiment_label": "Bearish",
     "sentiment_score": -0.4019
-  },
-  {
-    "title": "Household rush to stockpile emergency supplies sends British retail sales soaring",
-    "link": "https://www.theguardian.com/world/2026/nov/20/rush-stockpile-emergency-supplies-sends-british-retail-sales-soaring",
-    "source": "The Guardian Economics",
-    "published": "2026-11-20T12:28:12+00:00",
-    "summary": "<p>Surge fuelled by ‘preppers’ heeding Be Ready campaign’s call for households to have three days of food and water for emergencies</p><p>Retail sales in Great Britain surged last month as the public rushed to buy products including tinned food and long-life milk, after the government <a href=\"https://www.theguardian.com/politics/2026/oct/22/britain-prepare-infrastructure-attacks-hostile-states-wes-streeting\">issued a warning to stock up in case of a disaster.</a></p><p>The Office for National Statistics (ONS) said the volume of goods sold jumped by 0.7% month on month in October, defying economists’ consensus expectations of flat sales, as “preppers” took heed of the <a href=\"https://beready.campaign.gov.uk/\">government’s Be Ready campaign</a> to hold supplies to last 72 hours to survive a possible extreme weather event, cyber incident or another serious emergency.</p> <a href=\"https://www.theguardian.com/world/2026/nov/20/rush-stockpile-emergency-supplies-sends-british-retail-sales-soaring\">Continue reading...</a>",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.5859
   }
 ]
