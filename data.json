@@ -1,5 +1,17 @@
 [
   {
+    "title": "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?",
+    "link": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-11-29T19:00:00+00:00",
+    "summary": "Doing nothing and maintaining an even temperament is often the work of gods.",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.6652
+  },
+  {
     "title": "Labour must go further in tackling child poverty, UK voters say",
     "link": "https://www.theguardian.com/society/2026/nov/29/labour-go-further-child-poverty-uk-voters-say",
     "source": "The Guardian Economics",
@@ -22,18 +34,6 @@
     ],
     "sentiment_label": "Bearish",
     "sentiment_score": -0.5927
-  },
-  {
-    "title": "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?",
-    "link": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-11-29T15:00:00+00:00",
-    "summary": "Doing nothing and maintaining an even temperament is often the work of gods.",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.6652
   },
   {
     "title": "A stock-market bottom could be forming — but the Fed remains a wild card",
@@ -112,18 +112,6 @@
     ],
     "sentiment_label": "Bullish",
     "sentiment_score": 0.3919
-  },
-  {
-    "title": "‘I’ve been a stay-at-home mom’: I’m 50 and have a chronic illness. My husband lost his job. Should he raid his 401(k)?",
-    "link": "https://www.marketwatch.com/story/ive-been-a-stay-at-home-mom-im-50-and-have-a-chronic-illness-my-husband-lost-his-job-should-he-raid-his-401-k-63e59123?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-11-28T22:30:00+00:00",
-    "summary": "“Our financial and healthcare situation has become increasingly concerning.”",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bearish",
-    "sentiment_score": -0.6124
   },
   {
     "title": "The explosion of extreme wealth is the major problem of our time | Bernie Sanders",
@@ -374,5 +362,17 @@
     ],
     "sentiment_label": "Bearish",
     "sentiment_score": -0.5106
+  },
+  {
+    "title": "JPMorgan is working on AI agent transactions that don’t involve humans",
+    "link": "https://www.cnbc.com/2026/11/18/jpmorgan-hyundai-card-ai-agents-payments.html",
+    "source": "CNBC Finance",
+    "published": "2026-11-23T06:06:55+00:00",
+    "summary": "JPMorgan and Hyundai Card are looking to expand the use of AI agents in financial transactions.",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.3182
   }
 ]
