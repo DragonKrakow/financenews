@@ -74,20 +74,6 @@
     "sentiment_score": -0.0194
   },
   {
-    "title": "Salesforce earnings will give a status check on how software stocks are coping with AI turmoil",
-    "link": "https://www.marketwatch.com/story/salesforce-earnings-will-give-a-status-check-on-how-software-stocks-are-coping-with-ai-turmoil-fcd62871?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-11-29T12:26:00+00:00",
-    "summary": "A good quarter from Adobe and Salesforce could show investors that the tech sector is about more than just artificial intelligence, analyst says.",
-    "matched_keywords": [
-      "Oil",
-      "AI",
-      "Artificial Intelligence"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.5423
-  },
-  {
     "title": "As anxious workers battle insecurity, UK labour market risks entering the deep freeze | Heather Stewart",
     "link": "https://www.theguardian.com/business/2026/nov/29/anxious-workers-financial-insecurity-uk-labour-market-risks-entering-deep-freeze",
     "source": "The Guardian Economics",
@@ -374,5 +360,17 @@
     ],
     "sentiment_label": "Bullish",
     "sentiment_score": 0.3182
+  },
+  {
+    "title": "The looming UK winter may spawn a double headache for Andy Burnham | Richard Partington",
+    "link": "https://www.theguardian.com/business/2026/nov/22/looming-uk-winter-spawns-double-headache-for-andy-burnham",
+    "source": "The Guardian Economics",
+    "published": "2026-11-22T11:24:22+00:00",
+    "summary": "<p>‘Raising growth in every postcode’ has been the PM’s rallying cry but deep regional disparities and rising energy bills pose problems this winter</p><p>Andy Burnham faces two, related problems: Britain faces deep regional disparities and it is entering the coldest months of the year with rising inflation.</p><p>Since entering Downing Street, raising “growth in every postcode” has been the prime minister’s rallying cry, as he bids to close the gaping chasm in living standards between the richest and poorest areas of the country. But as the war in the Middle East intensifies, the task of spreading prosperity far and wide has only become more difficult.</p> <a href=\"https://www.theguardian.com/business/2026/nov/22/looming-uk-winter-spawns-double-headache-for-andy-burnham\">Continue reading...</a>",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bearish",
+    "sentiment_score": -0.9485
   }
 ]
