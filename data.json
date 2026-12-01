@@ -1,46 +1,58 @@
 [
   {
-    "title": "My wealthy brother and I split a $6,000 bill to host our parents for Christmas 50/50. Is that fair?",
-    "link": "https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories",
+    "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
+    "link": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
     "source": "MarketWatch Top Stories",
-    "published": "2026-11-30T17:30:00+00:00",
-    "summary": "“My costs last year came to $3,000, and they went straight onto my credit card.”",
+    "published": "2026-11-30T22:30:00+00:00",
+    "summary": "“His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Neutral",
+    "sentiment_score": 0.0
+  },
+  {
+    "title": "Will stocks go up in December? What history shows for the Dow, S&P 500 and Nasdaq.",
+    "link": "https://www.marketwatch.com/story/will-stocks-go-up-in-december-what-history-shows-for-the-dow-s-p-500-and-nasdaq-2dd8622a?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-11-30T22:29:00+00:00",
+    "summary": "December is typically a good month for stocks, but the S&amp;P 500 has declined that last two Decembers — it has never fallen for the month in three straight years.",
     "matched_keywords": [
       "AI"
     ],
     "sentiment_label": "Bullish",
-    "sentiment_score": 0.8074
+    "sentiment_score": 0.7154
   },
   {
-    "title": "How copper cables became a multibillion-dollar battleground for the future of AI",
-    "link": "https://www.marketwatch.com/story/how-copper-cables-became-a-multibillion-dollar-battleground-for-the-future-of-ai-81bdec7f?mod=mw_rss_topstories",
+    "title": "This biotech’s stock rocketed 92% after lung-cancer drug outperforms Merck’s Keytruda",
+    "link": "https://www.marketwatch.com/story/this-biotechs-stock-rocketed-68-after-lung-cancer-drug-outperforms-mercks-keytruda-3e0823c6?mod=mw_rss_topstories",
     "source": "MarketWatch Top Stories",
-    "published": "2026-11-30T17:26:00+00:00",
-    "summary": "Marvell and Credo have made very different bets on chip connectivity within data centers.",
+    "published": "2026-11-30T22:08:00+00:00",
+    "summary": "Summit Therapeutics said its experimental drug did better than Keytruda at helping patients live longer without their cancer advancing.",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.8232
+  },
+  {
+    "title": "My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?",
+    "link": "https://www.marketwatch.com/story/my-husband-secretly-sends-his-ex-wife-1-500-a-month-after-she-lost-her-job-we-have-2-4-million-saved-has-he-lied-by-omission-ede1972a?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-11-30T22:00:00+00:00",
+    "summary": "“He explained that he wasn’t trying to hide the payment, but his former wife lost her job in a medical billing company.”",
     "matched_keywords": [
       "AI"
     ],
     "sentiment_label": "Bearish",
-    "sentiment_score": -0.4019
-  },
-  {
-    "title": "These AI stocks have risen the most since ChatGPT’s launch four years ago",
-    "link": "https://www.marketwatch.com/story/these-ai-stocks-have-risen-the-most-since-chatgpts-launch-four-years-ago-2ae0fb94?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-11-30T17:11:00+00:00",
-    "summary": "Palantir is among the most notable AI gainers, with its shares vastly outperforming the S&amp;P 500 in the years since ChatGPT burst onto the scene.",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.296
+    "sentiment_score": -0.5927
   },
   {
     "title": "These were the worst-performing stocks during a November marked by market mood swings",
     "link": "https://www.marketwatch.com/story/these-were-the-worst-performing-stocks-during-a-november-marked-by-market-mood-swings-31df505f?mod=mw_rss_topstories",
     "source": "MarketWatch Top Stories",
-    "published": "2026-11-30T17:00:00+00:00",
-    "summary": "The month also had its share of winners among the S&amp;P 500, led by AppLovin’s 81% gain.",
+    "published": "2026-11-30T21:56:00+00:00",
+    "summary": "The month also had its share of winners among the S&amp;P 500, led by AppLovin’s 79% gain.",
     "matched_keywords": [
       "AI"
     ],
@@ -48,28 +60,16 @@
     "sentiment_score": 0.8271
   },
   {
-    "title": "This is how the AI boom could end badly",
-    "link": "https://www.marketwatch.com/story/this-is-how-the-ai-boom-could-end-badly-03e932dd?mod=mw_rss_topstories",
+    "title": "Has AI cracked digital encryption? Cybersecurity stocks are soaring, but the situation isn’t so clear.",
+    "link": "https://www.marketwatch.com/story/has-ai-cracked-digital-encryption-cybersecurity-stocks-are-soaring-but-the-situation-isnt-so-clear-c38c4743?mod=mw_rss_topstories",
     "source": "MarketWatch Top Stories",
-    "published": "2026-11-30T16:44:00+00:00",
-    "summary": "As investors become risk averse and seek to recoup losses, higher funding costs affect economic activity, reducing demand and expanding into a credit contraction.",
+    "published": "2026-11-30T21:50:00+00:00",
+    "summary": "Rumors of a massive AI encryption breakthrough may be premature, analysts say, but there are other big drivers of Monday’s cybersecurity rally.",
     "matched_keywords": [
       "AI"
     ],
-    "sentiment_label": "Bearish",
-    "sentiment_score": -0.7003
-  },
-  {
-    "title": "My husband maintains his dad’s house while his sister lives there rent-free. Can we evict her when their father dies?",
-    "link": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-11-30T16:30:00+00:00",
-    "summary": "“His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Neutral",
-    "sentiment_score": 0.0
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.6756
   },
   {
     "title": "Anthropic delays next AI model to work on safety and security, as stock markets head for worst month since March– as it happened",
@@ -82,18 +82,6 @@
     ],
     "sentiment_label": "Bearish",
     "sentiment_score": -0.4767
-  },
-  {
-    "title": "Chip stocks could be ‘stuck in limbo for a while.’ Here’s why.",
-    "link": "https://www.marketwatch.com/story/chip-stocks-could-be-stuck-in-limbo-for-a-while-heres-why-f7f47bd4?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-11-30T15:48:00+00:00",
-    "summary": "A Seaport analyst is bullish on AI adoption but thinks it will take longer than the industry and Wall Street are expecting.",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Neutral",
-    "sentiment_score": 0.0
   },
   {
     "title": "Labour must go further in tackling child poverty, UK voters say",
@@ -370,5 +358,17 @@
     ],
     "sentiment_label": "Bearish",
     "sentiment_score": -0.4019
+  },
+  {
+    "title": "‘This establishes a bottom’: Jensen Huang’s return seen as likely to stop market sell-off, for now",
+    "link": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo-market-rally.html",
+    "source": "CNBC Finance",
+    "published": "2026-11-23T18:00:47+00:00",
+    "summary": "Wall Street strategists say Jensen Huang’s return to Nvidia could steady the AI trade, though spending and data-center risks remain.",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bearish",
+    "sentiment_score": -0.5106
   }
 ]
