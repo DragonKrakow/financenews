@@ -1,5 +1,65 @@
 [
   {
+    "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
+    "link": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-01T12:15:00+00:00",
+    "summary": "“His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Neutral",
+    "sentiment_score": 0.0
+  },
+  {
+    "title": "Stock-market rebounds are a trap, says strategist who warns the bull run has already peaked",
+    "link": "https://www.marketwatch.com/story/stock-market-rebounds-are-a-trap-says-strategist-who-warns-the-bull-run-has-already-peaked-d9c36335?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-01T11:39:00+00:00",
+    "summary": "BCA’s Arthur Budaghyan has been bearish for a while, but now sees a rising number of risks such as potential overinvestment in AI capex that’s starting to show up in credit markets.",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Neutral",
+    "sentiment_score": 0.09
+  },
+  {
+    "title": "My wealthy brother and I split a $6,000 bill 50/50 for our parents’ Christmas flights and hotel. Is that fair?",
+    "link": "https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-01T11:15:00+00:00",
+    "summary": "“My costs last year came to $3,000, and they went straight onto my credit card.”",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.8074
+  },
+  {
+    "title": "Stocks are caught in a ‘Fed put’ trap. Why the S&P 500’s rally may stall at 7,500.",
+    "link": "https://www.marketwatch.com/story/stocks-are-caught-in-a-fed-put-trap-why-the-s-p-500s-rally-may-stall-at-7-500-733e3a3a?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-01T10:50:00+00:00",
+    "summary": "As the market rallies, the central bank is more likely to focus on the U.S. inflation problem",
+    "matched_keywords": [
+      "Fed"
+    ],
+    "sentiment_label": "Bearish",
+    "sentiment_score": -0.7003
+  },
+  {
+    "title": "UK defence spending exceeded cold war peak as it rose to £70.5bn in 2025, thinktank says",
+    "link": "https://www.theguardian.com/politics/2026/dec/01/uk-defence-spending-exceeded-cold-war-peak-rose-2025-thinktank",
+    "source": "The Guardian Economics",
+    "published": "2026-12-01T09:42:05+00:00",
+    "summary": "<p>Figure above £60.6bn in 1984 and comes after Labour under Starmer slashed aid to expand military funding</p><p>UK defence spending has already exceeded its cold war peak after Labour <a href=\"https://www.theguardian.com/politics/2025/feb/25/starmer-slashes-aid-to-fund-major-increase-in-defence-spending\">slashed</a> aid to expand military funding, according to a report.</p><p>The defence budget increased to £70.5bn last year, well above the £60.6bn it reached in 1984, according to analysis that adjusted historical spending to 2025 to account for inflation.</p> <a href=\"https://www.theguardian.com/politics/2026/dec/01/uk-defence-spending-exceeded-cold-war-peak-rose-2025-thinktank\">Continue reading...</a>",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Neutral",
+    "sentiment_score": -0.0772
+  },
+  {
     "title": "China restricts exports of humanoid robots — and underlying tech",
     "link": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
     "source": "CNBC Finance",
@@ -10,18 +70,6 @@
     ],
     "sentiment_label": "Bearish",
     "sentiment_score": -0.204
-  },
-  {
-    "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
-    "link": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-11-30T22:30:00+00:00",
-    "summary": "“His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Neutral",
-    "sentiment_score": 0.0
   },
   {
     "title": "Will stocks go up in December? What history shows for the Dow, S&P 500 and Nasdaq.",
@@ -58,30 +106,6 @@
     ],
     "sentiment_label": "Bearish",
     "sentiment_score": -0.5927
-  },
-  {
-    "title": "These were the worst-performing stocks during a November marked by market mood swings",
-    "link": "https://www.marketwatch.com/story/these-were-the-worst-performing-stocks-during-a-november-marked-by-market-mood-swings-31df505f?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-11-30T21:56:00+00:00",
-    "summary": "The month also had its share of winners among the S&amp;P 500, led by AppLovin’s 79% gain.",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.8271
-  },
-  {
-    "title": "Has AI cracked digital encryption? Cybersecurity stocks are soaring, but the situation isn’t so clear.",
-    "link": "https://www.marketwatch.com/story/has-ai-cracked-digital-encryption-cybersecurity-stocks-are-soaring-but-the-situation-isnt-so-clear-c38c4743?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-11-30T21:50:00+00:00",
-    "summary": "Rumors of a massive AI encryption breakthrough may be premature, analysts say, but there are other big drivers of Monday’s cybersecurity rally.",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.6756
   },
   {
     "title": "Anthropic delays next AI model to work on safety and security, as stock markets head for worst month since March– as it happened",
@@ -346,29 +370,5 @@
     ],
     "sentiment_label": "Bullish",
     "sentiment_score": 0.8481
-  },
-  {
-    "title": "A slash-and-burn budget update could push Australia into a recession. Jim Chalmers has a fine line to tread | Patrick Commins",
-    "link": "https://www.theguardian.com/business/2026/nov/24/mid-year-budget-cuts-recession-inflation-unemployment-australia-jim-chalmers",
-    "source": "The Guardian Economics",
-    "published": "2026-11-24T01:51:56+00:00",
-    "summary": "<p>Labor has been complacent. But deep cuts designed to kill inflation would come at least six months too late</p><p>A pivot towards austerity in next month’s mid-year budget would come far too late in the battle against inflation and risk pushing Australia into a recession we don’t need to have.</p><p>This is a truth that Jim Chalmers came halfway to articulating in <a href=\"https://www.theguardian.com/australia-news/2026/nov/23/unemployment-to-surpass-5-and-things-will-get-a-bit-harder-treasurer-jim-chalmers-warns\">Monday’s special economic statement</a>, delivered during question time.</p> <a href=\"https://www.theguardian.com/business/2026/nov/24/mid-year-budget-cuts-recession-inflation-unemployment-australia-jim-chalmers\">Continue reading...</a>",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bearish",
-    "sentiment_score": -0.9354
-  },
-  {
-    "title": "Employees at Eric Trump-backed robot startup lose health benefits as company's cash crunch deepens",
-    "link": "https://www.cnbc.com/2026/11/22/foundation-future-industries-health-benefits-payroll-base-group.html",
-    "source": "CNBC Finance",
-    "published": "2026-11-23T23:28:19+00:00",
-    "summary": "Foundation is pursuing an emergency bridge loan and has been in talks with VC firms as it waits for a $150 million investment from South Korea's Base Group.",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bearish",
-    "sentiment_score": -0.4019
   }
 ]
