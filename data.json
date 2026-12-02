@@ -1,15 +1,88 @@
 [
   {
+    "title": "China restricts exports of humanoid robots — and underlying tech",
+    "link": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
+    "source": "CNBC Finance",
+    "published": "2026-12-02T06:18:01+00:00",
+    "summary": "The export controls focus on the most powerful robots, and are China's latest measures aimed at restricting the country's tech from going overseas.",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bearish",
+    "sentiment_score": -0.204
+  },
+  {
+    "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
+    "link": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-02T03:15:00+00:00",
+    "summary": "“His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Neutral",
+    "sentiment_score": 0.0
+  },
+  {
     "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
     "link": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
     "source": "CNBC Finance",
-    "published": "2026-12-02T00:04:27+00:00",
+    "published": "2026-12-02T01:10:27+00:00",
     "summary": "An affable tycoon and philanthropist, Warren Buffett became one of the world's richest and most respected investors.",
     "matched_keywords": [
       "AI"
     ],
     "sentiment_label": "Bullish",
     "sentiment_score": 0.7778
+  },
+  {
+    "title": "Warren Buffett, the world’s best-known investor and former chairman of Berkshire Hathaway, dies at 96",
+    "link": "https://www.marketwatch.com/story/warren-buffett-the-worlds-best-known-investor-and-former-chairman-of-berkshire-hathaway-dies-at-96-85fa29c9?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-02T01:07:00+00:00",
+    "summary": "Known as the “Oracle of Omaha” for his closely followed pronouncements on markets and investing as well as his folksy demeanor and practical lifestyle tips, Buffett is seen as perhaps the most successful investor of the past six decades or more.",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.7346
+  },
+  {
+    "title": "Corporate insiders are buying the dip again — and that’s a good sign for the stock market",
+    "link": "https://www.marketwatch.com/story/corporate-insiders-are-buying-the-dip-again-and-thats-a-good-sign-for-the-stock-market-84557ecf?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-02T01:00:00+00:00",
+    "summary": "Executives bought stocks in their own companies in November at the highest rate in three years",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.4404
+  },
+  {
+    "title": "Treasury yields and oil prices are surging: Why this time it could actually signal good news for the economy",
+    "link": "https://www.marketwatch.com/story/treasury-yields-and-oil-prices-are-surging-why-this-time-it-could-actually-signal-good-news-for-the-economy-e1fbd1fc?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-02T00:30:00+00:00",
+    "summary": "Oil and Treasury yields are rising together again. That could be good news for the economy.",
+    "matched_keywords": [
+      "Oil",
+      "AI"
+    ],
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.8126
+  },
+  {
+    "title": "My wealthy brother and I split a $6,000 bill 50/50 for our parents’ Christmas flights and hotel. Is that fair?",
+    "link": "https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-02T00:30:00+00:00",
+    "summary": "“My costs last year came to $3,000, and they went straight onto my credit card.”",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.8074
   },
   {
     "title": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?",
@@ -22,31 +95,6 @@
     ],
     "sentiment_label": "Bullish",
     "sentiment_score": 0.5106
-  },
-  {
-    "title": "Warren Buffett, the world’s best-known investor and former chairman of Berkshire Hathaway, dies at 96",
-    "link": "https://www.marketwatch.com/story/warren-buffett-the-worlds-best-known-investor-and-former-chairman-of-berkshire-hathaway-dies-at-96-85fa29c9?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-01T23:37:00+00:00",
-    "summary": "Known as the “Oracle of Omaha” for his closely followed pronouncements on markets and investing as well as his folksy demeanor and practical lifestyle tips, Buffett is seen as perhaps the most successful investor of the past six decades or more.",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.7346
-  },
-  {
-    "title": "Treasury yields and oil prices are surging: Why this time it could actually signal good news for the economy",
-    "link": "https://www.marketwatch.com/story/treasury-yields-and-oil-prices-are-surging-why-this-time-it-could-actually-signal-good-news-for-the-economy-e1fbd1fc?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-01T22:22:00+00:00",
-    "summary": "Oil and Treasury yields are rising together again. That could be good news for the economy.",
-    "matched_keywords": [
-      "Oil",
-      "AI"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.8126
   },
   {
     "title": "Jensen Huang tells lawmakers Nvidia didn’t believe its restricted chips would go to China",
@@ -71,42 +119,6 @@
     ],
     "sentiment_label": "Bullish",
     "sentiment_score": 0.8442
-  },
-  {
-    "title": "Cerebras’s stock posts big gains following Nvidia partnership",
-    "link": "https://www.marketwatch.com/story/cerebrass-stock-soars-toward-best-day-ever-following-nvidia-partnership-96e0d121?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-01T21:44:00+00:00",
-    "summary": "Shares of the chip maker remain well below their IPO price.",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.6908
-  },
-  {
-    "title": "My wealthy brother and I split a $6,000 bill 50/50 for our parents’ Christmas flights and hotel. Is that fair?",
-    "link": "https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-01T21:30:00+00:00",
-    "summary": "“My costs last year came to $3,000, and they went straight onto my credit card.”",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.8074
-  },
-  {
-    "title": "China restricts exports of humanoid robots — and underlying tech",
-    "link": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
-    "source": "CNBC Finance",
-    "published": "2026-12-01T15:37:08+00:00",
-    "summary": "The export controls focus on the most powerful robots, and are China's latest measures aimed at restricting the country's tech from going overseas.",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bearish",
-    "sentiment_score": -0.204
   },
   {
     "title": "UK defence spending exceeded cold war peak as it rose to £70.5bn in 2025, thinktank says",
@@ -357,18 +369,5 @@
     ],
     "sentiment_label": "Bullish",
     "sentiment_score": 0.296
-  },
-  {
-    "title": "Tech sell-off resumes as Nvidia shares drop 5% and Anthropic tumbles below IPO price – as it happened",
-    "link": "https://www.theguardian.com/business/live/2026/nov/24/jensen-huang-nvidia-stock-markets-ai-trade-us-political-backlash-donald-trump-latest-news-updates",
-    "source": "The Guardian Economics",
-    "published": "2026-11-24T15:36:28+00:00",
-    "summary": "<p>Republicans and Democrats object over Trump’s role in Jensen Huang’s return as Nvidia CEO, following an affair with an alleged Chinese spy</p><ul><li><p><a href=\"https://www.theguardian.com/us-news/live/2026/nov/24/donald-trump-nvidia-jensen-huang-republicans-democrats-china-latest-news-updates\"><strong>Democrats hit out at Nvidia and Trump over Huang’s return – US politics live</strong></a></p></li><li><p><a href=\"https://www.theguardian.com/technology/2026/nov/24/have-you-downloaded-metas-ai-assistant-muse-or-do-you-plan-to\"><strong>Have you downloaded Meta’s AI assistant Muse or do you plan to?</strong></a></p></li><li><p><a href=\"https://www.theguardian.com/guardian-live-events/2026/sep/30/the-ai-doomsday-threat-distinguishing-facts-from-fear\"><strong>The AI doomsday threat: Distinguishing facts from fear</strong></a></p></li></ul><p><strong>Jensen Huang’s return to Nvidia, despite concerns over his conduct and the supply of AI chips to China, may show that AI – and Huang himself – are ‘too big to fail’.</strong></p><p>That phrase was on everyone’s lips almost 20 years ago when the Global Financial Crisis struck, and several major banks were bailed out.</p><p>Given Nvidia’s pivotal role in the AI capex rollout, the implications of Huang’s reinstatement could be profound. Borrowing from the GFC, are some technology CEOs now so systemically important to the future of AI and US leadership in the latest technology revolution that they cannot be fired?</p><p>Questions around the scale of financing required and future monetisation remain, and the dependence on Huang for the future success of AI may paradoxically heighten those concerns especially given Anthropic fell despite yesterday’s broad market rally.</p><p>“We must investigate these actions. No president who has invested in a private company should be involved in their board decisions. Congress must come together in swift bipartisan action and demand answers immediately.”</p> <a href=\"https://www.theguardian.com/business/live/2026/nov/24/jensen-huang-nvidia-stock-markets-ai-trade-us-political-backlash-donald-trump-latest-news-updates\">Continue reading...</a>",
-    "matched_keywords": [
-      "Chips",
-      "AI"
-    ],
-    "sentiment_label": "Bearish",
-    "sentiment_score": -0.8652
   }
 ]
