@@ -1,5 +1,53 @@
 [
   {
+    "title": "Should I move up my wedding just to get on my fiancé’s health insurance, or will that make it less special?",
+    "link": "https://www.marketwatch.com/story/should-i-move-up-my-wedding-just-to-get-on-my-fiances-health-insurance-or-will-that-make-it-less-special-84b7412d?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-03T05:01:00+00:00",
+    "summary": "We were planning to get married next fall, but I just got laid off and lost my health coverage. What are my options?",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bearish",
+    "sentiment_score": -0.3831
+  },
+  {
+    "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
+    "link": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-03T03:30:00+00:00",
+    "summary": "“He said I’m treating a conversation we had 10 years ago as a contract.”",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Neutral",
+    "sentiment_score": -0.1779
+  },
+  {
+    "title": "Snowflake’s stock pops as blowout sales forecast outweighs earnings miss",
+    "link": "https://www.marketwatch.com/story/snowflakes-stock-pops-as-blowout-sales-forecast-outweighs-earnings-miss-d5003983?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-03T01:06:00+00:00",
+    "summary": "Snowflake accelerated product-revenue growth for a fourth straight quarter, though less profitable AI workloads weighed on earnings.",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.6712
+  },
+  {
+    "title": "Salesforce’s stock sinks as earnings stoke Wall Street’s fears about AI growth",
+    "link": "https://www.marketwatch.com/story/salesforces-stock-sinks-as-earnings-stoke-wall-streets-fears-about-ai-growth-a0e1d438?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-03T01:05:00+00:00",
+    "summary": "Salesforce beat earnings and revenue estimates but projected a fourth-quarter slowdown as acquisition tailwinds fade.",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Neutral",
+    "sentiment_score": -0.0258
+  },
+  {
     "title": "Why Warren Buffett thought Berkshire Hathaway’s stock would rise when he died",
     "link": "https://www.marketwatch.com/story/berkshire-hathaways-stock-falls-why-buffett-thought-it-would-actually-rise-after-his-passing-567864cf?mod=mw_rss_topstories",
     "source": "MarketWatch Top Stories",
@@ -22,54 +70,6 @@
     ],
     "sentiment_label": "Bullish",
     "sentiment_score": 0.6059
-  },
-  {
-    "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
-    "link": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-02T22:18:00+00:00",
-    "summary": "“He said I’m treating a conversation we had 10 years ago as a contract.”",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Neutral",
-    "sentiment_score": -0.1779
-  },
-  {
-    "title": "Snowflake’s stock pops as blowout sales forecast outweighs earnings miss",
-    "link": "https://www.marketwatch.com/story/snowflakes-stock-pops-as-blowout-sales-forecast-outweighs-earnings-miss-d5003983?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-02T21:53:00+00:00",
-    "summary": "Snowflake accelerated product-revenue growth for a fourth straight quarter, though less profitable AI workloads weighed on earnings.",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.6712
-  },
-  {
-    "title": "Salesforce’s stock sinks as earnings stoke Wall Street’s fears about AI growth",
-    "link": "https://www.marketwatch.com/story/salesforces-stock-sinks-as-earnings-stoke-wall-streets-fears-about-ai-growth-a0e1d438?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-02T21:49:00+00:00",
-    "summary": "Salesforce beat earnings and revenue estimates but projected a fourth-quarter slowdown as acquisition tailwinds fade.",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Neutral",
-    "sentiment_score": -0.0258
-  },
-  {
-    "title": "What’s at stake as Nvidia CEO Jensen Huang faces public Senate grilling on Thursday",
-    "link": "https://www.marketwatch.com/story/whats-at-stake-as-nvidia-ceo-jensen-huang-faces-public-senate-grilling-on-thursday-fa83a16e?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-02T20:33:00+00:00",
-    "summary": "Rules around access to advanced U.S. chips have been debated for years, and Huang’s testimony could drive momentum to implement more, experts say.",
-    "matched_keywords": [
-      "Chips"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.25
   },
   {
     "title": "Anthony Albanese’s reading list: which six books should the PM be reading this summer?",
@@ -96,7 +96,7 @@
     "sentiment_score": -0.6486
   },
   {
-    "title": "Australia is not in a recession, but there truly is no reason to wish for things to be any worse | Greg Jericho",
+    "title": "Enjoy Christmas, because next year you might be unemployed – for the good of the country | Greg Jericho",
     "link": "https://www.theguardian.com/business/grogonomics/2026/dec/03/australia-is-not-in-a-recession-but-there-truly-is-no-reason-to-wish-for-things-to-be-any-worse",
     "source": "The Guardian Economics",
     "published": "2026-12-02T14:00:36+00:00",
@@ -107,7 +107,7 @@
       "AI"
     ],
     "sentiment_label": "Bearish",
-    "sentiment_score": -0.9691
+    "sentiment_score": -0.872
   },
   {
     "title": "Jensen Huang's Nvidia return shows the U.S.-China AI race is about more than chips",
