@@ -1,63 +1,113 @@
 [
   {
-    "title": "Snowflake’s stock pops as blowout sales forecast outweighs earnings miss",
-    "link": "https://www.marketwatch.com/story/snowflakes-stock-pops-as-blowout-sales-forecast-outweighs-earnings-miss-d5003983?mod=mw_rss_topstories",
+    "title": "Don’t know how to respond to recent stock market swings? Here’s what most investors do.",
+    "link": "https://www.marketwatch.com/story/this-is-the-most-common-move-investors-make-when-the-stock-markets-swing-86bcba00?mod=mw_rss_topstories",
     "source": "MarketWatch Top Stories",
-    "published": "2026-12-03T11:16:00+00:00",
-    "summary": "Snowflake accelerated product-revenue growth for a fourth straight quarter, though less profitable AI workloads weighed on earnings.",
+    "published": "2026-12-03T17:55:00+00:00",
+    "summary": "Investors have kept a close eye on their portfolios this year, with 24% monitoring their investments daily — double last year’s rate, a Fidelity survey finds.",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Neutral",
+    "sentiment_score": 0.0
+  },
+  {
+    "title": "Stocks are bouncing — but bonds are still stressed out about the AI trade",
+    "link": "https://www.marketwatch.com/story/stocks-are-shrugging-off-novembers-ai-scare-but-bonds-are-still-stressed-out-6cd81fb3?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-03T17:48:00+00:00",
+    "summary": "“Credit needs to stay calm,” says one strategist. “Otherwise, the Fed becomes the Grinch as it relates to markets.”",
+    "matched_keywords": [
+      "Fed",
+      "AI"
+    ],
+    "sentiment_label": "Bearish",
+    "sentiment_score": -0.4767
+  },
+  {
+    "title": "What it’s like to study abroad — 40 years after graduating from college",
+    "link": "https://www.marketwatch.com/story/what-its-like-to-study-abroad-40-years-after-graduating-from-college-9542351c?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-03T17:43:00+00:00",
+    "summary": "University programs in places like Italy and Japan give adults a chance to be students again.",
     "matched_keywords": [
       "AI"
     ],
     "sentiment_label": "Bullish",
-    "sentiment_score": 0.6712
+    "sentiment_score": 0.7184
   },
   {
-    "title": "Cybersecurity stocks jump, bitcoin slumps, after Big Tech warns of encryption dangers",
-    "link": "https://www.marketwatch.com/story/cybersecurity-stocks-jump-bitcoin-slumps-after-big-tech-warns-on-encryption-danger-3538f69d?mod=mw_rss_topstories",
+    "title": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
+    "link": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html",
+    "source": "CNBC Finance",
+    "published": "2026-12-03T17:37:34+00:00",
+    "summary": "Gold rallied Thursday as bitcoin slid with investors weighing fresh warnings regarding security risks surrounding encryption systems.",
+    "matched_keywords": [
+      "Gold"
+    ],
+    "sentiment_label": "Bearish",
+    "sentiment_score": -0.4404
+  },
+  {
+    "title": "Why Schwab’s Liz Ann Sonders says the pace of Fed rate hikes could shape stock returns in 2027",
+    "link": "https://www.marketwatch.com/story/why-schwabs-liz-ann-sonders-says-the-pace-of-fed-rate-hikes-could-shape-stock-returns-in-2027-b9fcad6f?mod=mw_rss_topstories",
     "source": "MarketWatch Top Stories",
-    "published": "2026-12-03T10:48:00+00:00",
-    "summary": "Anthropic, Microsoft and OpenAI are among those saying organizations must beef up security now.",
+    "published": "2026-12-03T17:36:00+00:00",
+    "summary": "Schwab’s chief investment strategist explains why the economy is vulnerable if AI spending slows, why the S&amp;P 500 hides much deeper losses in the average stock and how to rebalance.",
+    "matched_keywords": [
+      "Fed",
+      "AI"
+    ],
+    "sentiment_label": "Bearish",
+    "sentiment_score": -0.6486
+  },
+  {
+    "title": "My wealthy brother and I split a $6,000 bill for our parents’ Christmas flights and hotel 50/50. Is that fair?",
+    "link": "https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-03T17:15:00+00:00",
+    "summary": "“My costs last year came to $3,000, and they went straight onto my credit card.”",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.8074
+  },
+  {
+    "title": "Why Big Tech’s encryption warning sent bitcoin down over 10%",
+    "link": "https://www.marketwatch.com/story/why-big-techs-encryption-warning-sent-bitcoin-down-over-10-77ba7697?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-03T16:40:00+00:00",
+    "summary": "The world’s largest cryptocurrency was getting hammered on Thursday after titans of the artificial-intelligence world warned that AI’s rapid advancement could leave bitcoin vulnerable to digital pickpockets.",
     "matched_keywords": [
       "AI"
     ],
     "sentiment_label": "Bearish",
-    "sentiment_score": -0.296
+    "sentiment_score": -0.6808
   },
   {
-    "title": "Should I move up my wedding just to get on my fiancé’s health insurance, or will that make it less special?",
-    "link": "https://www.marketwatch.com/story/should-i-move-up-my-wedding-just-to-get-on-my-fiances-health-insurance-or-will-that-make-it-less-special-84b7412d?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-03T05:01:00+00:00",
-    "summary": "We were planning to get married next fall, but I just got laid off and lost my health coverage. What are my options?",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bearish",
-    "sentiment_score": -0.3831
-  },
-  {
-    "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
-    "link": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-03T03:30:00+00:00",
-    "summary": "“He said I’m treating a conversation we had 10 years ago as a contract.”",
+    "title": "Major crypto political donors lend Trump Media $450 million to help repay debt",
+    "link": "https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html",
+    "source": "CNBC Finance",
+    "published": "2026-12-03T16:13:18+00:00",
+    "summary": "Coinbase and Blockchain.com collectively lent Trump Media $450 million through affiliates to help repay debt tied to its bitcoin bet.",
     "matched_keywords": [
       "AI"
     ],
     "sentiment_label": "Neutral",
-    "sentiment_score": -0.1779
+    "sentiment_score": 0.1027
   },
   {
-    "title": "Salesforce’s stock sinks as earnings stoke Wall Street’s fears about AI growth",
-    "link": "https://www.marketwatch.com/story/salesforces-stock-sinks-as-earnings-stoke-wall-streets-fears-about-ai-growth-a0e1d438?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-03T01:05:00+00:00",
-    "summary": "Salesforce beat earnings and revenue estimates but projected a fourth-quarter slowdown as acquisition tailwinds fade.",
+    "title": "Bitcoin vs. AI: Inside the high-stakes competition for capital",
+    "link": "https://www.cnbc.com/2026/12/03/bitcoin-vs-ai-inside-the-high-stakes-competition-for-capital.html",
+    "source": "CNBC Finance",
+    "published": "2026-12-03T12:00:01+00:00",
+    "summary": "Bitcoin's latest bear market may reflect a broader dynamic underway on Wall Street.",
     "matched_keywords": [
       "AI"
     ],
-    "sentiment_label": "Neutral",
-    "sentiment_score": -0.0258
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.3818
   },
   {
     "title": "Anthony Albanese’s reading list: which six books should the PM be reading this summer?",
@@ -322,53 +372,5 @@
     ],
     "sentiment_label": "Bearish",
     "sentiment_score": -0.3262
-  },
-  {
-    "title": "Prediction markets push OpenAI IPO expectations later into 2027",
-    "link": "https://www.cnbc.com/2026/11/25/openai-ipo-odds-2027-prediction-markets.html",
-    "source": "CNBC Finance",
-    "published": "2026-11-25T17:08:03+00:00",
-    "summary": "Kalshi traders have cut the odds of OpenAI confirming an IPO before June 2027, as AI stocks and related markets have weakened.",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bearish",
-    "sentiment_score": -0.5267
-  },
-  {
-    "title": "Kalshi daily volume of ‘perps’ trading begins to top its prediction markets",
-    "link": "https://www.cnbc.com/2026/11/24/kalshi-perps-volume-prediction-markets.html",
-    "source": "CNBC Finance",
-    "published": "2026-11-24T23:03:24+00:00",
-    "summary": "The product, the first one beyond event contracts, was introduced in May.",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.2023
-  },
-  {
-    "title": "Utah drops criminal charges against Kalshi founders after company suspended operations in state",
-    "link": "https://www.cnbc.com/2026/11/24/utah-drops-charges-against-kalshi-after-it-halted-operations-in-state.html",
-    "source": "CNBC Finance",
-    "published": "2026-11-24T20:45:57+00:00",
-    "summary": "Co-founders of the prediction market platform were slated to appear in a state district court in December.",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bearish",
-    "sentiment_score": -0.8225
-  },
-  {
-    "title": "Fact-checking the '£750m a week' cost to rejoin the EU – video",
-    "link": "https://www.theguardian.com/politics/video/2026/nov/24/fact-checking-750m-a-week-cost-to-rejoin-eu-video",
-    "source": "The Guardian Economics",
-    "published": "2026-11-24T15:49:10+00:00",
-    "summary": "<p>In response to Andy Burnham wanting to forge closer ties with the European Union, a campaign group called Stay Out has launched, made up of Brexit supporters who claim it will cost the UK £750m a week to rejoin the bloc. Some of their assumptions are questionable, however, and their sums do not factor in what Brexit continues to cost us. The Guardian's Brussels correspondent, Jennifer Rankin, fact-checks the claim</p><p></p><ul><li><p><a href=\"https://www.theguardian.com/politics/2026/nov/17/cost-of-rejoining-eu-vote-leave-brexit-bus-myth-again\">Is £750m a week the real cost of rejoining the EU – or the Brexit bus myth all over again?</a></p></li></ul> <a href=\"https://www.theguardian.com/politics/video/2026/nov/24/fact-checking-750m-a-week-cost-to-rejoin-eu-video\">Continue reading...</a>",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.296
   }
 ]
