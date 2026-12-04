@@ -1,10 +1,46 @@
 [
   {
-    "title": "Don’t know how to respond to recent stock market swings? Here’s what most investors do.",
-    "link": "https://www.marketwatch.com/story/this-is-the-most-common-move-investors-make-when-the-stock-markets-swing-86bcba00?mod=mw_rss_topstories",
+    "title": "Nvidia’s Jensen Huang is under fire and AI volatility is rising. Here’s how exposed the S&P 500 really is.",
+    "link": "https://www.marketwatch.com/story/nvidias-jensen-huang-is-battling-to-defend-his-stewardship-over-the-ai-ecosystem-and-heres-how-exposed-the-s-p-500-really-is-d5330984?mod=mw_rss_topstories",
     "source": "MarketWatch Top Stories",
-    "published": "2026-12-03T17:55:00+00:00",
-    "summary": "Investors have kept a close eye on their portfolios this year, with 24% monitoring their investments daily — double last year’s rate, a Fidelity survey finds.",
+    "published": "2026-12-04T00:17:00+00:00",
+    "summary": "Roughly $4 out of every $10 in the S&amp;P 500 is riding directly on the AI buildout, according to one estimate",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bearish",
+    "sentiment_score": -0.4019
+  },
+  {
+    "title": "Tesla’s annual meeting covers everything under the sun — except what investors care about most",
+    "link": "https://www.marketwatch.com/story/teslas-annual-meeting-covers-everything-under-the-sun-except-what-investors-care-about-most-867e9c4c?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-03T23:23:00+00:00",
+    "summary": "Elon Musk discusses robot hands, “magic cats” and the Cybercab, but the company doesn’t share much new detail on SpaceX merger prospects.",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.7717
+  },
+  {
+    "title": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?",
+    "link": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-03T23:00:00+00:00",
+    "summary": "“Since I didn’t spend any real money on the flights, he said I should split the rest of the trip’s costs with him 50/50.”",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.5106
+  },
+  {
+    "title": "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
+    "link": "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-03T22:46:00+00:00",
+    "summary": "“The paucity of her personal details makes it impossible to stand in judgment.”",
     "matched_keywords": [
       "AI"
     ],
@@ -12,78 +48,41 @@
     "sentiment_score": 0.0
   },
   {
-    "title": "Stocks are bouncing — but bonds are still stressed out about the AI trade",
-    "link": "https://www.marketwatch.com/story/stocks-are-shrugging-off-novembers-ai-scare-but-bonds-are-still-stressed-out-6cd81fb3?mod=mw_rss_topstories",
+    "title": "Hackers could steal your data and unlock it years later — unless a Y2K-style tech overhaul happens",
+    "link": "https://www.marketwatch.com/story/hackers-could-steal-your-data-and-unlock-it-years-later-unless-a-y2k-style-tech-overhaul-takes-place-d82e094e?mod=mw_rss_topstories",
     "source": "MarketWatch Top Stories",
-    "published": "2026-12-03T17:48:00+00:00",
-    "summary": "“Credit needs to stay calm,” says one strategist. “Otherwise, the Fed becomes the Grinch as it relates to markets.”",
+    "published": "2026-12-03T22:26:00+00:00",
+    "summary": "AI is coming for encryption, and the fix will be costly.",
     "matched_keywords": [
-      "Fed",
       "AI"
     ],
     "sentiment_label": "Bearish",
-    "sentiment_score": -0.4767
+    "sentiment_score": -0.5574
   },
   {
-    "title": "What it’s like to study abroad — 40 years after graduating from college",
-    "link": "https://www.marketwatch.com/story/what-its-like-to-study-abroad-40-years-after-graduating-from-college-9542351c?mod=mw_rss_topstories",
+    "title": "Micron’s stock is now a ‘buy’ — and more of Goldman Sachs’s new calls on the chip sector",
+    "link": "https://www.marketwatch.com/story/microns-stock-is-now-a-buy-and-more-of-goldman-sachss-new-calls-on-the-chip-sector-d31622b6?mod=mw_rss_topstories",
     "source": "MarketWatch Top Stories",
-    "published": "2026-12-03T17:43:00+00:00",
-    "summary": "University programs in places like Italy and Japan give adults a chance to be students again.",
+    "published": "2026-12-03T21:33:00+00:00",
+    "summary": "A Goldman Sachs analyst believes that Micron’s stock has been unfairly beaten down, but he’s taking a more cautious view of Seagate shares.",
     "matched_keywords": [
+      "Gold",
       "AI"
     ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.7184
+    "sentiment_label": "Neutral",
+    "sentiment_score": -0.036
   },
   {
     "title": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
     "link": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html",
     "source": "CNBC Finance",
-    "published": "2026-12-03T17:37:34+00:00",
+    "published": "2026-12-03T20:04:53+00:00",
     "summary": "Gold rallied Thursday as bitcoin slid with investors weighing fresh warnings regarding security risks surrounding encryption systems.",
     "matched_keywords": [
       "Gold"
     ],
     "sentiment_label": "Bearish",
     "sentiment_score": -0.4404
-  },
-  {
-    "title": "Why Schwab’s Liz Ann Sonders says the pace of Fed rate hikes could shape stock returns in 2027",
-    "link": "https://www.marketwatch.com/story/why-schwabs-liz-ann-sonders-says-the-pace-of-fed-rate-hikes-could-shape-stock-returns-in-2027-b9fcad6f?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-03T17:36:00+00:00",
-    "summary": "Schwab’s chief investment strategist explains why the economy is vulnerable if AI spending slows, why the S&amp;P 500 hides much deeper losses in the average stock and how to rebalance.",
-    "matched_keywords": [
-      "Fed",
-      "AI"
-    ],
-    "sentiment_label": "Bearish",
-    "sentiment_score": -0.6486
-  },
-  {
-    "title": "My wealthy brother and I split a $6,000 bill for our parents’ Christmas flights and hotel 50/50. Is that fair?",
-    "link": "https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-03T17:15:00+00:00",
-    "summary": "“My costs last year came to $3,000, and they went straight onto my credit card.”",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.8074
-  },
-  {
-    "title": "Why Big Tech’s encryption warning sent bitcoin down over 10%",
-    "link": "https://www.marketwatch.com/story/why-big-techs-encryption-warning-sent-bitcoin-down-over-10-77ba7697?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-03T16:40:00+00:00",
-    "summary": "The world’s largest cryptocurrency was getting hammered on Thursday after titans of the artificial-intelligence world warned that AI’s rapid advancement could leave bitcoin vulnerable to digital pickpockets.",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bearish",
-    "sentiment_score": -0.6808
   },
   {
     "title": "Major crypto political donors lend Trump Media $450 million to help repay debt",
