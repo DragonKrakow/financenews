@@ -3,8 +3,20 @@
     "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
     "link": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
     "source": "MarketWatch Top Stories",
-    "published": "2026-12-05T18:01:00+00:00",
+    "published": "2026-12-05T22:00:00+00:00",
     "summary": "The man once regarded as an AI kingpin seemed gray, ordinary and humbled.",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Neutral",
+    "sentiment_score": 0.0
+  },
+  {
+    "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
+    "link": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-05T19:00:00+00:00",
+    "summary": "“His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”",
     "matched_keywords": [
       "AI"
     ],
@@ -59,18 +71,6 @@
     ],
     "sentiment_label": "Bearish",
     "sentiment_score": -0.2732
-  },
-  {
-    "title": "Social Security’s full retirement age is now 67 for everyone — and it may need to change again",
-    "link": "https://www.marketwatch.com/story/social-securitys-full-retirement-age-is-now-67-for-everyone-and-it-may-need-to-change-again-0c39a605?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-05T13:16:00+00:00",
-    "summary": "The trust funds that support Social Security are expected to run out of money within the next six years.",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.8126
   },
   {
     "title": "China’s electric vehicle price war is coming to Britain, Geely boss says",
