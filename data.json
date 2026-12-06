@@ -1,5 +1,29 @@
 [
   {
+    "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
+    "link": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-05T22:00:00+00:00",
+    "summary": "The man once regarded as an AI kingpin seemed gray, ordinary and humbled.",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Neutral",
+    "sentiment_score": 0.0
+  },
+  {
+    "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
+    "link": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-05T19:00:00+00:00",
+    "summary": "“His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Neutral",
+    "sentiment_score": 0.0
+  },
+  {
     "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
     "link": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
     "source": "CNBC Finance",
@@ -10,6 +34,43 @@
     ],
     "sentiment_label": "Bullish",
     "sentiment_score": 0.6249
+  },
+  {
+    "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
+    "link": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-05T16:30:00+00:00",
+    "summary": "“He said I’m treating a conversation we had 10 years ago as a contract.”",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Neutral",
+    "sentiment_score": -0.1779
+  },
+  {
+    "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
+    "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-05T16:01:00+00:00",
+    "summary": "“Combined, our accounts generate about $4,000 a month in bond and money-market interest.”",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bearish",
+    "sentiment_score": -0.5346
+  },
+  {
+    "title": "Tired of AI whiplash? Buy these 4 ‘chokepoint’ stocks instead, according to one fund manager.",
+    "link": "https://www.marketwatch.com/story/tired-of-ai-whiplash-buy-these-4-chokepoint-stocks-instead-according-to-one-fund-manager-49d48298?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-05T13:31:00+00:00",
+    "summary": "From TSMC to two under-the-radar Japanese robotics companies, here is how one money manager is playing the physical AI buildout.",
+    "matched_keywords": [
+      "AI",
+      "Robotics"
+    ],
+    "sentiment_label": "Bearish",
+    "sentiment_score": -0.2732
   },
   {
     "title": "China’s electric vehicle price war is coming to Britain, Geely boss says",
@@ -311,66 +372,5 @@
     ],
     "sentiment_label": "Bullish",
     "sentiment_score": 0.8047
-  },
-  {
-    "title": "Prediction markets push OpenAI IPO expectations later into 2027",
-    "link": "https://www.cnbc.com/2026/11/25/openai-ipo-odds-2027-prediction-markets.html",
-    "source": "CNBC Finance",
-    "published": "2026-11-25T17:08:03+00:00",
-    "summary": "Kalshi traders have cut the odds of OpenAI confirming an IPO before June 2027, as AI stocks and related markets have weakened.",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bearish",
-    "sentiment_score": -0.5267
-  },
-  {
-    "title": "Kalshi daily volume of ‘perps’ trading begins to top its prediction markets",
-    "link": "https://www.cnbc.com/2026/11/24/kalshi-perps-volume-prediction-markets.html",
-    "source": "CNBC Finance",
-    "published": "2026-11-24T23:03:24+00:00",
-    "summary": "The product, the first one beyond event contracts, was introduced in May.",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.2023
-  },
-  {
-    "title": "Utah drops criminal charges against Kalshi founders after company suspended operations in state",
-    "link": "https://www.cnbc.com/2026/11/24/utah-drops-charges-against-kalshi-after-it-halted-operations-in-state.html",
-    "source": "CNBC Finance",
-    "published": "2026-11-24T20:45:57+00:00",
-    "summary": "Co-founders of the prediction market platform were slated to appear in a state district court in December.",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bearish",
-    "sentiment_score": -0.8225
-  },
-  {
-    "title": "Fed's John Williams indicates higher interest rates likely 'over time' to address inflation",
-    "link": "https://www.cnbc.com/2026/11/23/john-williams-fed-inflation-rate-hikes.html",
-    "source": "CNBC Finance",
-    "published": "2026-11-24T13:33:26+00:00",
-    "summary": "The influential central banker expressed confidence that inflation will get closer to the Fed's 2% target in 2027.",
-    "matched_keywords": [
-      "Interest Rates",
-      "Fed"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.8481
-  },
-  {
-    "title": "Employees at Eric Trump-backed robot startup lose health benefits as company's cash crunch deepens",
-    "link": "https://www.cnbc.com/2026/11/22/foundation-future-industries-health-benefits-payroll-base-group.html",
-    "source": "CNBC Finance",
-    "published": "2026-11-23T23:28:19+00:00",
-    "summary": "Foundation is pursuing an emergency bridge loan and has been in talks with VC firms as it waits for a $150 million investment from South Korea's Base Group.",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bearish",
-    "sentiment_score": -0.4019
   }
 ]
