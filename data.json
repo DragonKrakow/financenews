@@ -1,5 +1,18 @@
 [
   {
+    "title": "Biggest UK employers warn of jobs market slowdown amid concerns over economy",
+    "link": "https://www.theguardian.com/business/2026/dec/07/biggest-uk-employers-jobs-market-slowdown-concerns-economy",
+    "source": "The Guardian Economics",
+    "published": "2026-12-07T05:00:16+00:00",
+    "summary": "<p>Temporary recruitment fell at steepest rate in over a year last month, alongside a modest drop in permanent hiring</p><p>Britain’s largest employers are warning of a slowdown in the jobs market amid growing concerns over the economy.</p><p>Against a volatile backdrop amid fears over AI and the Iran war, the Recruitment and Employment Confederation (REC) and the accountancy firm KPMG said hiring activity fell in November and wage growth slowed.</p> <a href=\"https://www.theguardian.com/business/2026/dec/07/biggest-uk-employers-jobs-market-slowdown-concerns-economy\">Continue reading...</a>",
+    "matched_keywords": [
+      "Fed",
+      "AI"
+    ],
+    "sentiment_label": "Bearish",
+    "sentiment_score": -0.8074
+  },
+  {
     "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
     "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
     "source": "MarketWatch Top Stories",
@@ -58,18 +71,6 @@
     ],
     "sentiment_label": "Bullish",
     "sentiment_score": 0.3612
-  },
-  {
-    "title": "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
-    "link": "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-06T16:45:00+00:00",
-    "summary": "“The paucity of her personal details makes it impossible to stand in judgment.”",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Neutral",
-    "sentiment_score": 0.0
   },
   {
     "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
@@ -346,19 +347,6 @@
     "sentiment_score": -0.1779
   },
   {
-    "title": "Trump alleges ‘fake’ economic figures released before US midterms but doesn’t provide evidence",
-    "link": "https://www.theguardian.com/us-news/2026/nov/26/trump-fake-economic-figures-midterms",
-    "source": "The Guardian Economics",
-    "published": "2026-11-26T19:41:37+00:00",
-    "summary": "<p>In a bitter Thanksgiving post, president seeks investigation after blue wave of Democrats unseated Republicans</p><p><a href=\"https://www.theguardian.com/us-news/donaldtrump\">Donald Trump</a> has alleged without evidence that economic figures published by the US federal government before this month’s midterm elections were “fake” and demanded an investigation after voters roundly rejected his Republican party.</p><p>In a holiday message <a href=\"https://truthsocial.com/@realDonaldTrump/posts/117683512952489451\">on social media</a> tinged with bitterness, the US president wished a happy Thanksgiving “to even those who issued fake Economic Numbers, just prior to the Election, and corrected them yesterday, three weeks late, showing that the GDP was actually 4.3%, versus 3.4%”.</p> <a href=\"https://www.theguardian.com/us-news/2026/nov/26/trump-fake-economic-figures-midterms\">Continue reading...</a>",
-    "matched_keywords": [
-      "Election",
-      "Fed"
-    ],
-    "sentiment_label": "Bearish",
-    "sentiment_score": -0.8625
-  },
-  {
     "title": "Semiconductor chips are the new oil. Here's why",
     "link": "https://www.cnbc.com/2026/11/26/semiconductor-chips-are-the-new-oil-heres-why.html",
     "source": "CNBC Finance",
@@ -371,5 +359,17 @@
     ],
     "sentiment_label": "Neutral",
     "sentiment_score": -0.128
+  },
+  {
+    "title": "Beware higher correlation but nab high U.S. credit yields, fund managers say",
+    "link": "https://www.cnbc.com/2026/11/26/mispricing-risk-fund-managers-ai-volatility.html",
+    "source": "CNBC Finance",
+    "published": "2026-11-26T05:36:01+00:00",
+    "summary": "The AI boom could trigger a recession, but data centers remain an attractive investment opportunity, a hedge fund manager said.",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.8047
   }
 ]
