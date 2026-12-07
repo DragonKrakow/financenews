@@ -1,5 +1,79 @@
 [
   {
+    "title": "Tesla and SpaceX abandon merger talks – business live",
+    "link": "https://www.theguardian.com/business/live/2026/dec/07/uk-housing-market-subdued-prices-rise-lloyds-stock-markets-ftse-pound-latest-news-updates",
+    "source": "The Guardian Economics",
+    "published": "2026-12-07T12:06:30+00:00",
+    "summary": "<p>Rolling coverage of the latest economic and financial news, as car manufacturer and Space/AI company drop talks about a business combination</p><p><strong>The new 23-hour trading window for US stocks is proving painful for Nvidia.</strong></p><p>Shares in the chipmaking giant are down 1.3% at $136.98, as the initial rally following the reappointment of CEO <strong>Jensen</strong> <strong>Huang</strong> continues to unwind</p><p>“We have taken urgent security measures to prevent further damage and, in accordance with applicable laws and regulations, have reported the incident to the Korea Internet &amp; Security Agency (KISA). We are also separately notifying affected customers of the data exposure.”</p> <a href=\"https://www.theguardian.com/business/live/2026/dec/07/uk-housing-market-subdued-prices-rise-lloyds-stock-markets-ftse-pound-latest-news-updates\">Continue reading...</a>",
+    "matched_keywords": [
+      "Regulation",
+      "AI"
+    ],
+    "sentiment_label": "Bearish",
+    "sentiment_score": -0.7184
+  },
+  {
+    "title": "The dollar is breaking out ahead of the Fed and key inflation data. Should the stock market worry?",
+    "link": "https://www.marketwatch.com/story/u-s-dollar-rally-faces-a-major-test-as-the-fed-and-a-key-inflation-report-loom-ee34db5d?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-07T12:06:00+00:00",
+    "summary": "The dollar is at its highest level since March 2025. Here’s why the rally might not be over yet.",
+    "matched_keywords": [
+      "Fed"
+    ],
+    "sentiment_label": "Bearish",
+    "sentiment_score": -0.4404
+  },
+  {
+    "title": "Plus-size clothing sales are falling as GLP-1 use grows: ‘This is a real turning point.’",
+    "link": "https://www.marketwatch.com/story/plus-size-clothing-sales-are-falling-as-glp-1-use-grows-this-is-a-real-turning-point-841dbc74?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-07T12:00:00+00:00",
+    "summary": "“It’s very difficult for plus-size retailers to capture that demand when people are changing sizes so rapidly,” one analyst says.",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bearish",
+    "sentiment_score": -0.5984
+  },
+  {
+    "title": "Goldman Sachs says the next big AI winners won’t be tech stocks. Look at these sectors instead.",
+    "link": "https://www.marketwatch.com/story/goldman-sachs-says-the-next-big-ai-winners-wont-be-tech-stocks-look-at-these-sectors-instead-1160b4d6?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-07T10:38:00+00:00",
+    "summary": "Goldman Sachs thinks $1 trillion dollar buyback years  will become the new norm for the S&amp;P 500 and investors will increasingly focus on those corporates with the robust cash flow to  conduct them",
+    "matched_keywords": [
+      "Gold",
+      "AI"
+    ],
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.6705
+  },
+  {
+    "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
+    "link": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-07T10:30:00+00:00",
+    "summary": "The man once regarded as an AI kingpin seemed gray, ordinary and humbled.",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Neutral",
+    "sentiment_score": 0.0
+  },
+  {
+    "title": "Kanye West lists posh Calabasas condo for $2.75 million amid foreclosure lawsuit",
+    "link": "https://www.marketwatch.com/story/kanye-west-lists-posh-calabasas-condo-for-2-75-million-amid-foreclosure-lawsuit-3ab97691?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-07T09:58:00+00:00",
+    "summary": "Kanye West is attempting to sell with yet another piece of his sprawling real estate portfolio, while facing a foreclosure lawsuit over allegedly unpaid homeowners association fees.",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bearish",
+    "sentiment_score": -0.5859
+  },
+  {
     "title": "Biggest UK employers warn of jobs market slowdown amid concerns over economy",
     "link": "https://www.theguardian.com/business/2026/dec/07/biggest-uk-employers-jobs-market-slowdown-concerns-economy",
     "source": "The Guardian Economics",
@@ -11,66 +85,6 @@
     ],
     "sentiment_label": "Bearish",
     "sentiment_score": -0.8074
-  },
-  {
-    "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
-    "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-06T23:15:00+00:00",
-    "summary": "“Combined, our accounts generate about $4,000 a month in bond and money-market interest.”",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bearish",
-    "sentiment_score": -0.5346
-  },
-  {
-    "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
-    "link": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-06T22:46:00+00:00",
-    "summary": "The man once regarded as an AI kingpin seemed gray, ordinary and humbled.",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Neutral",
-    "sentiment_score": 0.0
-  },
-  {
-    "title": "The U.S. proposed the first definition of ultraprocessed foods. And it puts most whole-grain breads in the same category as soda.",
-    "link": "https://www.marketwatch.com/story/the-u-s-proposed-a-definition-of-ultraprocessed-foods-and-it-puts-most-whole-grain-breads-in-the-same-category-as-soda-473873de?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-06T18:39:00+00:00",
-    "summary": "Knowing what foods are highly processed could help Americans make healthier choices, but the proposed policy falls short",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.2457
-  },
-  {
-    "title": "My wealthy brother and I split a $6,000 bill for our parents’ Christmas flights and hotel 50/50. Is that fair?",
-    "link": "https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-06T18:30:00+00:00",
-    "summary": "“My costs last year came to $3,000, and they went straight onto my credit card.”",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.8074
-  },
-  {
-    "title": "Don’t sleep on the stock market today. Trading will go on for 23 hours.",
-    "link": "https://www.marketwatch.com/story/dont-sleep-on-the-stock-market-today-trading-will-go-on-for-23-hours-635fd7a9?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-06T17:32:00+00:00",
-    "summary": "MarketWatch looks behind the curtain for a peek at what overnight trading already looks like for individual investors.",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.3612
   },
   {
     "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
@@ -320,18 +334,6 @@
     ],
     "sentiment_label": "Bullish",
     "sentiment_score": 0.3919
-  },
-  {
-    "title": "The explosion of extreme wealth is the major problem of our time | Bernie Sanders",
-    "link": "https://www.theguardian.com/commentisfree/2026/nov/27/the-explosion-of-extreme-wealth-is-the-major-problem-of-our-time",
-    "source": "The Guardian Economics",
-    "published": "2026-11-27T22:10:08+00:00",
-    "summary": "<p>At this pivotal moment in American history, let us move forward together to take on and defeat a powerful, greedy and corrupt ruling class</p><p>We are at a pivotal moment in history. Never before in human history have so few people held so much wealth and so much power. And never before have we seen such an unprecedented level of greed, arrogance and irresponsibility on the part of the world’s ruling class.</p><p>Here is the good news: leaders from around the world are finally starting to wake up. This week, elected officials and economists from around the world – including four Nobel prize winners – came together in Paris for a “Summit Against International Oligarchy”. As the summit’s proclamation stated, “The explosion of extreme wealth is the major social fact of our time … We are sounding the alarm: billionaires are a threat to our democracies.”</p> <a href=\"https://www.theguardian.com/commentisfree/2026/nov/27/the-explosion-of-extreme-wealth-is-the-major-problem-of-our-time\">Continue reading...</a>",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.5222
   },
   {
     "title": "Liesman: Nvidia whiplash tests Kevin Warsh’s push to read market signals",
