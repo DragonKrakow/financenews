@@ -1,5 +1,69 @@
 [
   {
+    "title": "Cybersecurity stocks are having a banner year. Here’s why Michael Burry is betting against two of the biggest winners.",
+    "link": "https://www.marketwatch.com/story/cybersecurity-stocks-are-having-a-banner-year-heres-why-michael-burry-is-betting-against-two-of-the-biggest-winners-92d5b7df?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-09T11:24:00+00:00",
+    "summary": "The famed investor says postquantum fears may not be so great for cybersecurity stocks either.",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.7609
+  },
+  {
+    "title": "Microsoft runs 1 million AI agents against 200,000 employees. Its security chief says frontier AI labs won’t win the cybersecurity battle.",
+    "link": "https://www.marketwatch.com/story/microsoft-runs-1-million-ai-agents-against-200-000-employees-its-security-chief-says-frontier-ai-labs-wont-win-the-cybersecurity-battle-026aaa4e?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-09T11:08:00+00:00",
+    "summary": "Frontier artificial-intelligence labs aren’t going to win on cybersecurity, according to Microsoft’s top cybersecurity official, because they lack the understanding and ability to fully protect corporate networks.",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.902
+  },
+  {
+    "title": "Trump aide ‘emailed Fed officials urging them to cut interest rates’",
+    "link": "https://www.theguardian.com/business/2026/dec/09/trump-aide-emailed-fed-officials-interest-rates-natalie-harp",
+    "source": "The Guardian Economics",
+    "published": "2026-12-09T11:06:49+00:00",
+    "summary": "<p>Reports say Natalie Harp contacted members of central bank’s board days before vote that is expected to raise rates</p><p>An aide to Donald Trump wrote to Federal Reserve officials urging them to cut interest rates days before the central bank was due to vote on borrowing costs, according to reports.</p><p>Natalie Harp, <a href=\"https://www.theguardian.com/us-news/2026/aug/19/natalie-harp-trump-aide\">the US president’s executive assistant</a>, emailed members of the Federal Reserve’s board over the weekend, according to CNBC.</p> <a href=\"https://www.theguardian.com/business/2026/dec/09/trump-aide-emailed-fed-officials-interest-rates-natalie-harp\">Continue reading...</a>",
+    "matched_keywords": [
+      "Interest Rates",
+      "Fed",
+      "AI"
+    ],
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.4215
+  },
+  {
+    "title": "Trump reportedly emailed Fed board members — but there’s still one line he hasn’t crossed",
+    "link": "https://www.marketwatch.com/story/trump-reportedly-emailed-fed-board-members-but-theres-still-one-line-he-hasnt-crossed-62ad23ab?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-09T09:19:00+00:00",
+    "summary": "President Donald Trump reportedly took a new tack in his efforts to sway Federal Reserve interest-rate policy by directly emailing board members of his monetary-policy views.",
+    "matched_keywords": [
+      "Fed",
+      "AI"
+    ],
+    "sentiment_label": "Neutral",
+    "sentiment_score": 0.0
+  },
+  {
+    "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
+    "link": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
+    "source": "CNBC Finance",
+    "published": "2026-12-09T08:47:35+00:00",
+    "summary": "CEOs from JPMorgan Chase, Goldman Sachs and IBM are set to join JD Vance and Jay Clayton at a White House AI security roundtable.",
+    "matched_keywords": [
+      "Gold",
+      "AI"
+    ],
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.7184
+  },
+  {
     "title": "One job for every £13m: analysis raises questions over local benefits of datacentre investment",
     "link": "https://www.theguardian.com/uk-news/2026/dec/09/analysis-questions-local-benefits-datacentre-investment-scotland",
     "source": "The Guardian Economics",
@@ -23,30 +87,6 @@
     ],
     "sentiment_label": "Bearish",
     "sentiment_score": -0.5346
-  },
-  {
-    "title": "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.",
-    "link": "https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-08T22:20:00+00:00",
-    "summary": "The move comes as Silicon Valley, Wall Street and Washington, D.C., have been fixated for weeks on who may have violated U.S. export-control rules to provide China with access to restricted Nvidia chips.",
-    "matched_keywords": [
-      "Chips"
-    ],
-    "sentiment_label": "Bearish",
-    "sentiment_score": -0.8807
-  },
-  {
-    "title": "Strip out Nvidia and struggling tech stocks, and the S&P 500 actually looks fine this quarter",
-    "link": "https://www.marketwatch.com/story/aside-from-tech-u-s-stocks-are-actually-holding-up-this-quarter-a54b7bf5?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-08T22:16:00+00:00",
-    "summary": "S&amp;P 500’s tech sector has plunged this quarter as scrutiny of Nvidia, chip smuggling and the AI trade grows",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bearish",
-    "sentiment_score": -0.6249
   },
   {
     "title": "Kalshi wants the Supreme Court to punt on sports prediction markets case",
@@ -334,42 +374,5 @@
     ],
     "sentiment_label": "Neutral",
     "sentiment_score": -0.0772
-  },
-  {
-    "title": "Anthropic delays next AI model to work on safety and security, as stock markets head for worst month since March– as it happened",
-    "link": "https://www.theguardian.com/business/live/2026/nov/30/stock-markets-worst-month-since-march-tech-stocks-nasdaq-ftse100-latest-news-updates",
-    "source": "The Guardian Economics",
-    "published": "2026-11-30T16:13:36+00:00",
-    "summary": "<p>Rolling coverage of the latest economic and financial news</p><p>Now here’s a thing,</p><p><strong>Scottish Mortgage,</strong> the <strong>FTSE-100</strong> listed investment trust, appears to be the victim of a false, fraudulent, statement to the stock market.</p><p>The Company notes two fraudulent announcements published today, 30 November 2026, purporting to relate to its compulsory liquidation, suspension of listing and an asset sale.</p><p>These announcements were not issued by, or on behalf of, or in the knowledge of, the Company, are entirely false and should be disregarded in their entirety. You should take no action in respect of the Company by virtue of any matter or matters contained within these fraudulent announcements.</p><p>Our Early Warning Signal for US equity has strengthened +2.4stdev [standard deviations], and the net probability of a 5% rise rather than a 5% fall in the next month has increased from 18% to 39.7%.</p><p>Historically, readings above +1stdev have been followed by one-month SPX returns of roughly 4%. Looking across a range of volatility and positioning indicators suggest the tactical low is likely in, though volatility remains above levels that would be consistent with systematic re-risking.</p> <a href=\"https://www.theguardian.com/business/live/2026/nov/30/stock-markets-worst-month-since-march-tech-stocks-nasdaq-ftse100-latest-news-updates\">Continue reading...</a>",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bearish",
-    "sentiment_score": -0.4767
-  },
-  {
-    "title": "Labour must go further in tackling child poverty, UK voters say",
-    "link": "https://www.theguardian.com/society/2026/nov/29/labour-go-further-child-poverty-uk-voters-say",
-    "source": "The Guardian Economics",
-    "published": "2026-11-29T15:16:13+00:00",
-    "summary": "<p>Widespread support across main parties, including 87% of Green voters and 74% of Reform voters, poll finds</p><p>Most voters want Labour to go further in tackling child poverty, a survey suggests, as campaigners urge Andy Burnham to include action on the issue in his 10-year plan.</p><p>Polling of more than 2,000 people commissioned by the Child Poverty Action Group (CPAG), found that almost 80% wanted child poverty to feature in the plan, which is <a href=\"https://www.theguardian.com/politics/2026/nov/28/andy-holds-the-pen-will-burnhams-10-year-plan-live-up-to-the-hype\">expected to be published before Christmas</a>.</p> <a href=\"https://www.theguardian.com/society/2026/nov/29/labour-go-further-child-poverty-uk-voters-say\">Continue reading...</a>",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bearish",
-    "sentiment_score": -0.8176
-  },
-  {
-    "title": "Liesman: Nvidia whiplash tests Kevin Warsh’s push to read market signals",
-    "link": "https://www.cnbc.com/2026/11/25/nvidia-kevin-warsh-fed-market-signals.html",
-    "source": "CNBC Finance",
-    "published": "2026-11-27T13:29:43+00:00",
-    "summary": "The extreme market gyrations and the drama surrounding Nvidia this past week have highlighted the dilemma facing Federal Reserve Chairman Kevin Warsh.",
-    "matched_keywords": [
-      "Fed",
-      "AI"
-    ],
-    "sentiment_label": "Neutral",
-    "sentiment_score": -0.1779
   }
 ]
