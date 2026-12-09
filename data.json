@@ -1,5 +1,30 @@
 [
   {
+    "title": "One job for every £13m: analysis raises questions over local benefits of datacentre investment",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/09/analysis-questions-local-benefits-datacentre-investment-scotland",
+    "source": "The Guardian Economics",
+    "published": "2026-12-09T06:00:05+00:00",
+    "summary": "<p>Figures from Scottish Enterprise report estimate £43.8bn of investment would create just 3,240 full-time jobs by 2040</p><p>Just one direct full-time job will be created for every £13m of investment in hyperscale datacentres by 2040, newly unearthed analysis by Scotland’s national economic development agency indicates.</p><p>The analysis of a previously unseen Scottish Enterprise impact evaluation from 2025 raises fresh questions about the direct local benefit from artificial intelligence infrastructure, as the Scottish government launched a 26-week consultation on its proposed definition of <a href=\"https://www.gov.scot/publications/scotlands-national-data-centre-framework/\">a green datacentre</a>.</p> <a href=\"https://www.theguardian.com/uk-news/2026/dec/09/analysis-questions-local-benefits-datacentre-investment-scotland\">Continue reading...</a>",
+    "matched_keywords": [
+      "AI",
+      "Artificial Intelligence"
+    ],
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.9274
+  },
+  {
+    "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
+    "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-09T02:15:00+00:00",
+    "summary": "“Combined, our accounts generate about $4,000 a month in bond and money-market interest.”",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bearish",
+    "sentiment_score": -0.5346
+  },
+  {
     "title": "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.",
     "link": "https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700?mod=mw_rss_topstories",
     "source": "MarketWatch Top Stories",
@@ -22,30 +47,6 @@
     ],
     "sentiment_label": "Bearish",
     "sentiment_score": -0.6249
-  },
-  {
-    "title": "Investors are anxious ahead of the Federal Reserve’s interest-rate decision. These charts show why.",
-    "link": "https://www.marketwatch.com/story/investors-are-anxious-ahead-of-the-federal-reserves-interest-rate-decision-these-charts-show-why-825efae6?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-08T22:06:00+00:00",
-    "summary": "Stocks rose on Tuesday, but a look under the hood shows why this bounce looks so tentative.",
-    "matched_keywords": [
-      "Fed"
-    ],
-    "sentiment_label": "Neutral",
-    "sentiment_score": -0.128
-  },
-  {
-    "title": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?",
-    "link": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-08T21:15:00+00:00",
-    "summary": "“We tried emailing his uncle to ask why we didn’t get our money, but he won’t call or email us back.”",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Neutral",
-    "sentiment_score": 0.1655
   },
   {
     "title": "Kalshi wants the Supreme Court to punt on sports prediction markets case",
@@ -359,15 +360,16 @@
     "sentiment_score": -0.8176
   },
   {
-    "title": "As anxious workers battle insecurity, UK labour market risks entering the deep freeze | Heather Stewart",
-    "link": "https://www.theguardian.com/business/2026/nov/29/anxious-workers-financial-insecurity-uk-labour-market-risks-entering-deep-freeze",
-    "source": "The Guardian Economics",
-    "published": "2026-11-29T11:26:44+00:00",
-    "summary": "<p>Impact of rising energy prices and mortgage rates could eventually be felt in wider economy as people become less productive and more fearful of change</p><p>Last week’s bleak news of a <a href=\"https://www.theguardian.com/money/2026/nov/25/energy-bills-in-great-britain-to-rise-ofgem-price-cap\">26% rise in the energy price cap</a> in January, announced as a cold snap swept Britain, will have sparked anxiety in many households.</p><p>Even with John Healey’s £100 rebate, many consumers will fret about the costs of the chilly months ahead – particularly with mortgage rates set to rise.</p> <a href=\"https://www.theguardian.com/business/2026/nov/29/anxious-workers-financial-insecurity-uk-labour-market-risks-entering-deep-freeze\">Continue reading...</a>",
+    "title": "Liesman: Nvidia whiplash tests Kevin Warsh’s push to read market signals",
+    "link": "https://www.cnbc.com/2026/11/25/nvidia-kevin-warsh-fed-market-signals.html",
+    "source": "CNBC Finance",
+    "published": "2026-11-27T13:29:43+00:00",
+    "summary": "The extreme market gyrations and the drama surrounding Nvidia this past week have highlighted the dilemma facing Federal Reserve Chairman Kevin Warsh.",
     "matched_keywords": [
+      "Fed",
       "AI"
     ],
-    "sentiment_label": "Bearish",
-    "sentiment_score": -0.8516
+    "sentiment_label": "Neutral",
+    "sentiment_score": -0.1779
   }
 ]
