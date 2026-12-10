@@ -1,65 +1,104 @@
 [
   {
-    "title": "The AI buildout is proving lucrative for SpaceX — and it shows no signs of slowing down",
-    "link": "https://www.marketwatch.com/story/the-ai-buildout-is-proving-lucrative-for-spacex-and-it-shows-no-signs-of-slowing-down-4d69601f?mod=mw_rss_topstories",
+    "title": "Broadcom’s stock rises as the chip maker expects revenue to double",
+    "link": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories",
     "source": "MarketWatch Top Stories",
-    "published": "2026-12-09T17:59:00+00:00",
-    "summary": "SpaceX has made selling access to artificial-intelligence infrastructure core to its business, and demand doesn’t appear to be cooling, according to a key executive.",
+    "published": "2026-12-09T23:41:00+00:00",
+    "summary": "Broadcom issued an upbeat forecast that comes on the heels of 245% growth in its AI chip revenue for the latest quarter.",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.3818
+  },
+  {
+    "title": "Coinbase CFO plays down encryption scare, says most of its stored bitcoins are already ‘postquantum resilient’",
+    "link": "https://www.marketwatch.com/story/coinbase-cfo-plays-down-encryption-scare-says-most-of-its-stored-bitcoins-are-already-postquantum-resilient-19635b6b?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-09T23:24:00+00:00",
+    "summary": "Bitcoin’s selloff has been driven by news headlines more than real problems, Coinbase CFO Alesia Haas said.",
     "matched_keywords": [
       "AI"
     ],
     "sentiment_label": "Bearish",
-    "sentiment_score": -0.4019
+    "sentiment_score": -0.6326
   },
   {
-    "title": "Over 65? You have 2 years left to convert to a Roth with this tax break.",
-    "link": "https://www.marketwatch.com/story/over-65-you-have-2-years-left-to-convert-to-a-roth-with-this-tax-break-a7a2bf3a?mod=mw_rss_topstories",
+    "title": "Microsoft’s stock just had its worst day since June. Here’s why.",
+    "link": "https://www.marketwatch.com/story/microsofts-stock-is-having-its-worst-day-since-february-heres-why-41bf5b16?mod=mw_rss_topstories",
     "source": "MarketWatch Top Stories",
-    "published": "2026-12-09T17:47:00+00:00",
-    "summary": "The case against converting disregards an expiring tax break and what tax rates may be in the future",
+    "published": "2026-12-09T22:38:00+00:00",
+    "summary": "Analysts point to cybersecurity jitters and new cloud regulations in Europe.",
+    "matched_keywords": [
+      "Regulation"
+    ],
+    "sentiment_label": "Bearish",
+    "sentiment_score": -0.6249
+  },
+  {
+    "title": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
+    "link": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html",
+    "source": "CNBC Finance",
+    "published": "2026-12-09T22:31:06+00:00",
+    "summary": "DoubleLine CEO Jeffrey Gundlach warned of worsening credit conditions after the Fed raised rates and projected a higher 2027 policy path.",
+    "matched_keywords": [
+      "Fed",
+      "AI"
+    ],
+    "sentiment_label": "Neutral",
+    "sentiment_score": -0.0772
+  },
+  {
+    "title": "Your boss is buying lunch. Is it rude to order a $54 lobster salad?",
+    "link": "https://www.marketwatch.com/story/your-boss-is-buying-lunch-is-it-rude-to-order-a-54-lobster-salad-f3842a30?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-09T22:27:00+00:00",
+    "summary": "Nicky Hilton Rothschild went viral for complaining that her nanny picked an expensive dish. How should you handle lunch with your boss?",
     "matched_keywords": [
       "AI"
     ],
     "sentiment_label": "Bearish",
-    "sentiment_score": -0.34
+    "sentiment_score": -0.6322
   },
   {
-    "title": "Planning to pay off debt and save more in 2027? Why Wednesday’s Fed decision is critical for your financial resolutions.",
-    "link": "https://www.marketwatch.com/story/planning-to-pay-off-debt-and-save-more-in-2027-why-wednesdays-fed-decision-is-critical-for-your-financial-resolutions-76e94eb6?mod=mw_rss_topstories",
+    "title": "The Fed just raised rates for the second time in four months. Why it may take 3 more hikes to tame inflation.",
+    "link": "https://www.marketwatch.com/story/the-fed-brings-a-knife-to-the-inflation-fight-it-sees-as-many-as-three-rate-hikes-next-year-28d1ed87?mod=mw_rss_topstories",
     "source": "MarketWatch Top Stories",
-    "published": "2026-12-09T17:24:00+00:00",
-    "summary": "The Fed is expected to hike its benchmark interest rate for the second time in 2026, and experts think more hikes could follow next year.",
+    "published": "2026-12-09T22:27:00+00:00",
+    "summary": "The Federal Reserve sent a clear message to Wall Street and Main Street alike: It’s going to jack up interest rates as much as needed to bring stubborn U.S. inflation under control.",
+    "matched_keywords": [
+      "Interest Rates",
+      "Fed",
+      "AI"
+    ],
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.4404
+  },
+  {
+    "title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
+    "link": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
+    "source": "CNBC Finance",
+    "published": "2026-12-09T22:10:57+00:00",
+    "summary": "The Federal Reserve on Wednesday delivered on a quarter-percentage-point rate increase",
     "matched_keywords": [
       "Fed"
     ],
     "sentiment_label": "Bullish",
-    "sentiment_score": 0.25
+    "sentiment_score": 0.3182
   },
   {
-    "title": "These inflation numbers will be key to the Fed’s interest-rate hikes in 2027. Here’s what to know.",
-    "link": "https://www.marketwatch.com/story/these-inflation-numbers-will-be-key-to-the-feds-interest-rate-hikes-in-2027-heres-what-to-know-4b21761c?mod=mw_rss_topstories",
+    "title": "Why stocks staged a late comeback, even after the Fed warned of more rate hikes",
+    "link": "https://www.marketwatch.com/story/why-stocks-staged-a-late-comeback-even-after-the-fed-warned-of-more-rate-hikes-b440006d?mod=mw_rss_topstories",
     "source": "MarketWatch Top Stories",
-    "published": "2026-12-09T16:58:00+00:00",
-    "summary": "The consumer-price index could decline due to cheaper oil, but the problems go deeper than that.",
+    "published": "2026-12-09T22:10:00+00:00",
+    "summary": "The S&amp;P 500 mounted a late comeback Wednesday to close with a slight gain, even after the Federal Reserve said it could raise interest rates several more times in the coming months.",
     "matched_keywords": [
+      "Interest Rates",
       "Fed",
-      "Oil"
-    ],
-    "sentiment_label": "Bearish",
-    "sentiment_score": -0.5499
-  },
-  {
-    "title": "AI agents are now communicating with each other in a language humans don’t understand, Microsoft executive warns",
-    "link": "https://www.marketwatch.com/story/ai-is-veering-off-course-microsoft-executive-says-why-this-warning-is-different-8a48f829?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-09T16:30:00+00:00",
-    "summary": "Microsoft president Brad Smith is calling on Washington to act decisively on AI regulation and not to leave decisions in the hands of top AI model developers.",
-    "matched_keywords": [
-      "Regulation",
       "AI"
     ],
-    "sentiment_label": "Neutral",
-    "sentiment_score": 0.1401
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.6133
   },
   {
     "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
@@ -336,44 +375,5 @@
     ],
     "sentiment_label": "Bearish",
     "sentiment_score": -0.872
-  },
-  {
-    "title": "Jensen Huang's Nvidia return shows the U.S.-China AI race is about more than chips",
-    "link": "https://www.cnbc.com/2026/11/25/jensen-huang-nvidia-ai-talent-race.html",
-    "source": "CNBC Finance",
-    "published": "2026-12-02T13:21:54+00:00",
-    "summary": "Jensen Huang's return as Nvidia CEO demonstrates that the U.S.-China artificial intelligence race is not just about semiconductors, but tech talent too.",
-    "matched_keywords": [
-      "Semiconductors",
-      "Chips",
-      "AI",
-      "Artificial Intelligence"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.6956
-  },
-  {
-    "title": "China restricts exports of humanoid robots — and underlying tech",
-    "link": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
-    "source": "CNBC Finance",
-    "published": "2026-12-02T13:11:42+00:00",
-    "summary": "The export controls focus on the most powerful robots, and are China's latest measures aimed at restricting the country's tech from going overseas.",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bearish",
-    "sentiment_score": -0.204
-  },
-  {
-    "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
-    "link": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
-    "source": "CNBC Finance",
-    "published": "2026-12-02T01:10:27+00:00",
-    "summary": "An affable tycoon and philanthropist, Warren Buffett became one of the world's richest and most respected investors.",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.7778
   }
 ]
