@@ -1,5 +1,91 @@
 [
   {
+    "title": "One more rate hike, two or three? Wall Street economists split after Kevin Warsh’s Fed press conference.",
+    "link": "https://www.marketwatch.com/story/one-more-rate-hike-two-or-three-wall-street-economists-split-after-kevin-warshs-fed-press-conference-516939e6?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-10T12:01:00+00:00",
+    "summary": "Leading Wall Street economists were divided Thursday in how to react to the press conference from Federal Reserve Chairman Kevin Warsh after the central bank hiked interest rates and pointed toward two more rate increases next year.",
+    "matched_keywords": [
+      "Interest Rates",
+      "Fed",
+      "AI"
+    ],
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.4588
+  },
+  {
+    "title": "A $44.6 billion AI deal with Anthropic is on the line as Nvidia-backed Nscale pauses data-center construction",
+    "link": "https://www.marketwatch.com/story/a-44-6-billion-ai-deal-with-anthropic-is-on-the-line-as-nvidia-backed-nscale-pauses-data-center-construction-b6d114e1?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-10T11:50:00+00:00",
+    "summary": "Nscale announced that it would be delaying construction of the major data center in West Virginia.",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Neutral",
+    "sentiment_score": 0.0
+  },
+  {
+    "title": "Gold has plunged a third from its record high. Why Morgan Stanley and the World Gold Council still see potential for a rebound.",
+    "link": "https://www.marketwatch.com/story/gold-has-plunged-a-third-from-its-record-high-why-morgan-stanley-and-the-world-gold-council-still-see-potential-for-a-rebound-d8cd1536?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-10T10:42:00+00:00",
+    "summary": "Central bank buying, cleaner positioning and government debt concerns all favor gold, say Morgan Stanley commodity strategists.",
+    "matched_keywords": [
+      "Gold"
+    ],
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.2263
+  },
+  {
+    "title": "Modest recovery in UK housing market expected in 2027",
+    "link": "https://www.theguardian.com/business/2026/dec/10/uk-housing-market-2027-house-prices-energy-mortgage-costs-nationwide",
+    "source": "The Guardian Economics",
+    "published": "2026-12-10T10:34:45+00:00",
+    "summary": "<p>Nationwide predicts average house prices will rise by 1%, as higher energy and mortgage costs dampen demand</p><p>The UK housing market will stage only a modest recovery in 2027, with average prices rising by 1%, as higher energy and mortgage costs weigh on prospective buyers, according to Nationwide.</p><p>The UK’s largest building society said it expected a subdued market in the first few months of the year before a “gradual recovery” later on.</p> <a href=\"https://www.theguardian.com/business/2026/dec/10/uk-housing-market-2027-house-prices-energy-mortgage-costs-nationwide\">Continue reading...</a>",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.4939
+  },
+  {
+    "title": "Is AI finally catching up to Photoshop? Adobe’s weak 2027 revenue outlook sends the stock tumbling.",
+    "link": "https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-10T10:02:00+00:00",
+    "summary": "Software maker’s revenue projections, growth rate are red flags for investors.",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Neutral",
+    "sentiment_score": -0.0772
+  },
+  {
+    "title": "Broadcom’s stock rises as the chip maker expects revenue to double — as analyst says SpaceX is mystery client",
+    "link": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-10T09:28:00+00:00",
+    "summary": "Broadcom issued an upbeat forecast that comes on the heels of 245% growth in its AI-chip revenue for the latest quarter.",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.3818
+  },
+  {
+    "title": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
+    "link": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html",
+    "source": "CNBC Finance",
+    "published": "2026-12-10T07:24:51+00:00",
+    "summary": "As of Thursday, no Chinese AI model made the top 10 list on rankings from Artificial Analysis, which runs an industry intelligence benchmark.",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Neutral",
+    "sentiment_score": -0.128
+  },
+  {
     "title": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
     "link": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html",
     "source": "CNBC Finance",
@@ -285,95 +371,5 @@
     ],
     "sentiment_label": "Bearish",
     "sentiment_score": -0.6486
-  },
-  {
-    "title": "Enjoy Christmas, because next year you might be unemployed – for the good of the country | Greg Jericho",
-    "link": "https://www.theguardian.com/business/grogonomics/2026/dec/03/australia-is-not-in-a-recession-but-there-truly-is-no-reason-to-wish-for-things-to-be-any-worse",
-    "source": "The Guardian Economics",
-    "published": "2026-12-02T14:00:36+00:00",
-    "summary": "<p>A slower economy with higher unemployment will only lead to more pain for no gain</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>The <a href=\"https://www.theguardian.com/business/2026/dec/02/australia-economy-gdp-slows-interest-rates-oil-prices-consumer-spending\">September quarter GDP figures</a> released on Wednesday showed the Australian economy barely grew as households cut back on non-essential spending. And yet at the end of September the Reserve Bank caused more pain and hiked interest rates. The figures suggest the pain for workers is set to continue even as profits from AI grow.</p><p>The latest figures were not good. Growth of 0.3% is, to be clear, pathetic. And yet on Tuesday night, the governor of the RBA, Michele Bullock, <a href=\"https://www.rba.gov.au/speeches/2026/sp-gov-2026-12-01.html\">told her audience</a> at the Australian Business Economists annual dinner that “we’re going to observe slow growth in demand. We can’t have anything else.”</p> <a href=\"https://www.theguardian.com/business/grogonomics/2026/dec/03/australia-is-not-in-a-recession-but-there-truly-is-no-reason-to-wish-for-things-to-be-any-worse\">Continue reading...</a>",
-    "matched_keywords": [
-      "Interest Rates",
-      "Oil",
-      "AI"
-    ],
-    "sentiment_label": "Bearish",
-    "sentiment_score": -0.872
-  },
-  {
-    "title": "Jensen Huang's Nvidia return shows the U.S.-China AI race is about more than chips",
-    "link": "https://www.cnbc.com/2026/11/25/jensen-huang-nvidia-ai-talent-race.html",
-    "source": "CNBC Finance",
-    "published": "2026-12-02T13:21:54+00:00",
-    "summary": "Jensen Huang's return as Nvidia CEO demonstrates that the U.S.-China artificial intelligence race is not just about semiconductors, but tech talent too.",
-    "matched_keywords": [
-      "Semiconductors",
-      "Chips",
-      "AI",
-      "Artificial Intelligence"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.6956
-  },
-  {
-    "title": "China restricts exports of humanoid robots — and underlying tech",
-    "link": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
-    "source": "CNBC Finance",
-    "published": "2026-12-02T13:11:42+00:00",
-    "summary": "The export controls focus on the most powerful robots, and are China's latest measures aimed at restricting the country's tech from going overseas.",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bearish",
-    "sentiment_score": -0.204
-  },
-  {
-    "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
-    "link": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
-    "source": "CNBC Finance",
-    "published": "2026-12-02T01:10:27+00:00",
-    "summary": "An affable tycoon and philanthropist, Warren Buffett became one of the world's richest and most respected investors.",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.7778
-  },
-  {
-    "title": "UK defence spending exceeded cold war peak as it rose to £70.5bn in 2025, thinktank says",
-    "link": "https://www.theguardian.com/politics/2026/dec/01/uk-defence-spending-exceeded-cold-war-peak-rose-2025-thinktank",
-    "source": "The Guardian Economics",
-    "published": "2026-12-01T09:42:05+00:00",
-    "summary": "<p>Figure above £60.6bn in 1984 and comes after Labour under Starmer slashed aid to expand military funding</p><p>UK defence spending has already exceeded its cold war peak after Labour <a href=\"https://www.theguardian.com/politics/2025/feb/25/starmer-slashes-aid-to-fund-major-increase-in-defence-spending\">slashed</a> aid to expand military funding, <a href=\"https://transitionsecurity.org/the-raid/\">according to a report</a>.</p><p>The defence budget increased to £70.5bn last year, well above the £60.6bn it reached in 1984, according to analysis that adjusted historical spending to 2025 to account for inflation.</p> <a href=\"https://www.theguardian.com/politics/2026/dec/01/uk-defence-spending-exceeded-cold-war-peak-rose-2025-thinktank\">Continue reading...</a>",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Neutral",
-    "sentiment_score": -0.0772
-  },
-  {
-    "title": "Anthropic delays next AI model to work on safety and security, as stock markets head for worst month since March– as it happened",
-    "link": "https://www.theguardian.com/business/live/2026/nov/30/stock-markets-worst-month-since-march-tech-stocks-nasdaq-ftse100-latest-news-updates",
-    "source": "The Guardian Economics",
-    "published": "2026-11-30T16:13:36+00:00",
-    "summary": "<p>Rolling coverage of the latest economic and financial news</p><p>Now here’s a thing,</p><p><strong>Scottish Mortgage,</strong> the <strong>FTSE-100</strong> listed investment trust, appears to be the victim of a false, fraudulent, statement to the stock market.</p><p>The Company notes two fraudulent announcements published today, 30 November 2026, purporting to relate to its compulsory liquidation, suspension of listing and an asset sale.</p><p>These announcements were not issued by, or on behalf of, or in the knowledge of, the Company, are entirely false and should be disregarded in their entirety. You should take no action in respect of the Company by virtue of any matter or matters contained within these fraudulent announcements.</p><p>Our Early Warning Signal for US equity has strengthened +2.4stdev [standard deviations], and the net probability of a 5% rise rather than a 5% fall in the next month has increased from 18% to 39.7%.</p><p>Historically, readings above +1stdev have been followed by one-month SPX returns of roughly 4%. Looking across a range of volatility and positioning indicators suggest the tactical low is likely in, though volatility remains above levels that would be consistent with systematic re-risking.</p> <a href=\"https://www.theguardian.com/business/live/2026/nov/30/stock-markets-worst-month-since-march-tech-stocks-nasdaq-ftse100-latest-news-updates\">Continue reading...</a>",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bearish",
-    "sentiment_score": -0.4767
-  },
-  {
-    "title": "Liesman: Nvidia whiplash tests Kevin Warsh’s push to read market signals",
-    "link": "https://www.cnbc.com/2026/11/25/nvidia-kevin-warsh-fed-market-signals.html",
-    "source": "CNBC Finance",
-    "published": "2026-11-27T13:29:43+00:00",
-    "summary": "The extreme market gyrations and the drama surrounding Nvidia this past week have highlighted the dilemma facing Federal Reserve Chairman Kevin Warsh.",
-    "matched_keywords": [
-      "Fed",
-      "AI"
-    ],
-    "sentiment_label": "Neutral",
-    "sentiment_score": -0.1779
   }
 ]
