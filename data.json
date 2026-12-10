@@ -1,41 +1,5 @@
 [
   {
-    "title": "Broadcom’s stock rises as the chip maker expects revenue to double",
-    "link": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-09T23:41:00+00:00",
-    "summary": "Broadcom issued an upbeat forecast that comes on the heels of 245% growth in its AI chip revenue for the latest quarter.",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.3818
-  },
-  {
-    "title": "Coinbase CFO plays down encryption scare, says most of its stored bitcoins are already ‘postquantum resilient’",
-    "link": "https://www.marketwatch.com/story/coinbase-cfo-plays-down-encryption-scare-says-most-of-its-stored-bitcoins-are-already-postquantum-resilient-19635b6b?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-09T23:24:00+00:00",
-    "summary": "Bitcoin’s selloff has been driven by news headlines more than real problems, Coinbase CFO Alesia Haas said.",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bearish",
-    "sentiment_score": -0.6326
-  },
-  {
-    "title": "Microsoft’s stock just had its worst day since June. Here’s why.",
-    "link": "https://www.marketwatch.com/story/microsofts-stock-is-having-its-worst-day-since-february-heres-why-41bf5b16?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-09T22:38:00+00:00",
-    "summary": "Analysts point to cybersecurity jitters and new cloud regulations in Europe.",
-    "matched_keywords": [
-      "Regulation"
-    ],
-    "sentiment_label": "Bearish",
-    "sentiment_score": -0.6249
-  },
-  {
     "title": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
     "link": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html",
     "source": "CNBC Finance",
@@ -49,32 +13,6 @@
     "sentiment_score": -0.0772
   },
   {
-    "title": "Your boss is buying lunch. Is it rude to order a $54 lobster salad?",
-    "link": "https://www.marketwatch.com/story/your-boss-is-buying-lunch-is-it-rude-to-order-a-54-lobster-salad-f3842a30?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-09T22:27:00+00:00",
-    "summary": "Nicky Hilton Rothschild went viral for complaining that her nanny picked an expensive dish. How should you handle lunch with your boss?",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bearish",
-    "sentiment_score": -0.6322
-  },
-  {
-    "title": "The Fed just raised rates for the second time in four months. Why it may take 3 more hikes to tame inflation.",
-    "link": "https://www.marketwatch.com/story/the-fed-brings-a-knife-to-the-inflation-fight-it-sees-as-many-as-three-rate-hikes-next-year-28d1ed87?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-09T22:27:00+00:00",
-    "summary": "The Federal Reserve sent a clear message to Wall Street and Main Street alike: It’s going to jack up interest rates as much as needed to bring stubborn U.S. inflation under control.",
-    "matched_keywords": [
-      "Interest Rates",
-      "Fed",
-      "AI"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.4404
-  },
-  {
     "title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
     "link": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
     "source": "CNBC Finance",
@@ -85,20 +23,6 @@
     ],
     "sentiment_label": "Bullish",
     "sentiment_score": 0.3182
-  },
-  {
-    "title": "Why stocks staged a late comeback, even after the Fed warned of more rate hikes",
-    "link": "https://www.marketwatch.com/story/why-stocks-staged-a-late-comeback-even-after-the-fed-warned-of-more-rate-hikes-b440006d?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-09T22:10:00+00:00",
-    "summary": "The S&amp;P 500 mounted a late comeback Wednesday to close with a slight gain, even after the Federal Reserve said it could raise interest rates several more times in the coming months.",
-    "matched_keywords": [
-      "Interest Rates",
-      "Fed",
-      "AI"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.6133
   },
   {
     "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
@@ -375,5 +299,81 @@
     ],
     "sentiment_label": "Bearish",
     "sentiment_score": -0.872
+  },
+  {
+    "title": "Jensen Huang's Nvidia return shows the U.S.-China AI race is about more than chips",
+    "link": "https://www.cnbc.com/2026/11/25/jensen-huang-nvidia-ai-talent-race.html",
+    "source": "CNBC Finance",
+    "published": "2026-12-02T13:21:54+00:00",
+    "summary": "Jensen Huang's return as Nvidia CEO demonstrates that the U.S.-China artificial intelligence race is not just about semiconductors, but tech talent too.",
+    "matched_keywords": [
+      "Semiconductors",
+      "Chips",
+      "AI",
+      "Artificial Intelligence"
+    ],
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.6956
+  },
+  {
+    "title": "China restricts exports of humanoid robots — and underlying tech",
+    "link": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
+    "source": "CNBC Finance",
+    "published": "2026-12-02T13:11:42+00:00",
+    "summary": "The export controls focus on the most powerful robots, and are China's latest measures aimed at restricting the country's tech from going overseas.",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bearish",
+    "sentiment_score": -0.204
+  },
+  {
+    "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
+    "link": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+    "source": "CNBC Finance",
+    "published": "2026-12-02T01:10:27+00:00",
+    "summary": "An affable tycoon and philanthropist, Warren Buffett became one of the world's richest and most respected investors.",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.7778
+  },
+  {
+    "title": "UK defence spending exceeded cold war peak as it rose to £70.5bn in 2025, thinktank says",
+    "link": "https://www.theguardian.com/politics/2026/dec/01/uk-defence-spending-exceeded-cold-war-peak-rose-2025-thinktank",
+    "source": "The Guardian Economics",
+    "published": "2026-12-01T09:42:05+00:00",
+    "summary": "<p>Figure above £60.6bn in 1984 and comes after Labour under Starmer slashed aid to expand military funding</p><p>UK defence spending has already exceeded its cold war peak after Labour <a href=\"https://www.theguardian.com/politics/2025/feb/25/starmer-slashes-aid-to-fund-major-increase-in-defence-spending\">slashed</a> aid to expand military funding, <a href=\"https://transitionsecurity.org/the-raid/\">according to a report</a>.</p><p>The defence budget increased to £70.5bn last year, well above the £60.6bn it reached in 1984, according to analysis that adjusted historical spending to 2025 to account for inflation.</p> <a href=\"https://www.theguardian.com/politics/2026/dec/01/uk-defence-spending-exceeded-cold-war-peak-rose-2025-thinktank\">Continue reading...</a>",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Neutral",
+    "sentiment_score": -0.0772
+  },
+  {
+    "title": "Anthropic delays next AI model to work on safety and security, as stock markets head for worst month since March– as it happened",
+    "link": "https://www.theguardian.com/business/live/2026/nov/30/stock-markets-worst-month-since-march-tech-stocks-nasdaq-ftse100-latest-news-updates",
+    "source": "The Guardian Economics",
+    "published": "2026-11-30T16:13:36+00:00",
+    "summary": "<p>Rolling coverage of the latest economic and financial news</p><p>Now here’s a thing,</p><p><strong>Scottish Mortgage,</strong> the <strong>FTSE-100</strong> listed investment trust, appears to be the victim of a false, fraudulent, statement to the stock market.</p><p>The Company notes two fraudulent announcements published today, 30 November 2026, purporting to relate to its compulsory liquidation, suspension of listing and an asset sale.</p><p>These announcements were not issued by, or on behalf of, or in the knowledge of, the Company, are entirely false and should be disregarded in their entirety. You should take no action in respect of the Company by virtue of any matter or matters contained within these fraudulent announcements.</p><p>Our Early Warning Signal for US equity has strengthened +2.4stdev [standard deviations], and the net probability of a 5% rise rather than a 5% fall in the next month has increased from 18% to 39.7%.</p><p>Historically, readings above +1stdev have been followed by one-month SPX returns of roughly 4%. Looking across a range of volatility and positioning indicators suggest the tactical low is likely in, though volatility remains above levels that would be consistent with systematic re-risking.</p> <a href=\"https://www.theguardian.com/business/live/2026/nov/30/stock-markets-worst-month-since-march-tech-stocks-nasdaq-ftse100-latest-news-updates\">Continue reading...</a>",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bearish",
+    "sentiment_score": -0.4767
+  },
+  {
+    "title": "Liesman: Nvidia whiplash tests Kevin Warsh’s push to read market signals",
+    "link": "https://www.cnbc.com/2026/11/25/nvidia-kevin-warsh-fed-market-signals.html",
+    "source": "CNBC Finance",
+    "published": "2026-11-27T13:29:43+00:00",
+    "summary": "The extreme market gyrations and the drama surrounding Nvidia this past week have highlighted the dilemma facing Federal Reserve Chairman Kevin Warsh.",
+    "matched_keywords": [
+      "Fed",
+      "AI"
+    ],
+    "sentiment_label": "Neutral",
+    "sentiment_score": -0.1779
   }
 ]
