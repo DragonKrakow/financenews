@@ -1,24 +1,83 @@
 [
   {
-    "title": "One more rate hike, two or three? Wall Street economists split after Kevin Warsh’s Fed press conference.",
-    "link": "https://www.marketwatch.com/story/one-more-rate-hike-two-or-three-wall-street-economists-split-after-kevin-warshs-fed-press-conference-516939e6?mod=mw_rss_topstories",
+    "title": "Why the bull market is likely to survive the Fed’s latest interest-rate hike",
+    "link": "https://www.marketwatch.com/story/why-the-bull-market-is-likely-to-survive-the-feds-latest-interest-rate-hike-38b44967?mod=mw_rss_topstories",
     "source": "MarketWatch Top Stories",
-    "published": "2026-12-10T12:01:00+00:00",
-    "summary": "Leading Wall Street economists were divided Thursday in how to react to the press conference from Federal Reserve Chairman Kevin Warsh after the central bank hiked interest rates and pointed toward two more rate increases next year.",
+    "published": "2026-12-10T17:46:00+00:00",
+    "summary": "You may be surprised by the stock market’s average return in the wake of past rate hikes",
     "matched_keywords": [
-      "Interest Rates",
-      "Fed",
-      "AI"
+      "Fed"
     ],
     "sentiment_label": "Bullish",
-    "sentiment_score": 0.4588
+    "sentiment_score": 0.2263
+  },
+  {
+    "title": "Healey refuses to pledge public sector pay rises in line with inflation next year",
+    "link": "https://www.theguardian.com/politics/2026/dec/10/healey-refuses-to-pledge-public-sector-pay-rises-in-line-with-inflation-next-year",
+    "source": "The Guardian Economics",
+    "published": "2026-12-10T17:35:49+00:00",
+    "summary": "<p>Chancellor says he is confident of beating growth forecasts but there will be no more money for Whitehall departments</p><p>John Healey has refused to guarantee that the government can afford pay rises for millions of public sector workers in line with inflation next year, saying departments will have to make tough choices about what to prioritise.</p><p>The chancellor said he was confident of beating growth forecasts next year but also confirmed the Treasury would not be providing any more money to departments before next year’s spending review.</p> <a href=\"https://www.theguardian.com/politics/2026/dec/10/healey-refuses-to-pledge-public-sector-pay-rises-in-line-with-inflation-next-year\">Continue reading...</a>",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Neutral",
+    "sentiment_score": 0.09
+  },
+  {
+    "title": "US stocks tumble amid fears over AI overspending and higher interest rates",
+    "link": "https://www.theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise",
+    "source": "The Guardian Economics",
+    "published": "2026-12-10T17:20:41+00:00",
+    "summary": "<p>New data showed inflation remained stubbornly high in November as economy saw annual inflation rise to 3.7% </p><p>US stocks took a tumble on Thursday amid renewed fears of AI overspending and higher interest rates, as new data showed inflation remained stubbornly elevated in November.<strong>.</strong></p><p>The S&amp;P was down 1.8% by Thursday morning, while the Dow was down 2.23%, or over 1,000 points. Investors seemed particularly spooked by news that Nscale, an Nvidia-backed data center construction company, <a href=\"https://www.theguardian.com/business/2026/dec/10/uk-nscale-halts-work-anthropic-datacentre-financing\">halted work</a> at a key US site for Anthropic citing trouble with financing.</p> <a href=\"https://www.theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise\">Continue reading...</a>",
+    "matched_keywords": [
+      "Interest Rates",
+      "AI"
+    ],
+    "sentiment_label": "Bearish",
+    "sentiment_score": -0.7269
+  },
+  {
+    "title": "Is tax-loss harvesting worth it as markets dip? Here’s when this tax play makes sense.",
+    "link": "https://www.marketwatch.com/story/is-tax-loss-harvesting-worth-it-as-markets-dip-heres-when-this-tax-play-makes-sense-17fa8fcf?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-10T17:09:00+00:00",
+    "summary": "As the year ends, stock investors are taking a tougher look at the artificial-intelligence buildout, bracing for higher interest rates — and hoping income-tax rules can soften 2026’s rocky finish.",
+    "matched_keywords": [
+      "Interest Rates"
+    ],
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.8689
+  },
+  {
+    "title": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?",
+    "link": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-10T17:00:00+00:00",
+    "summary": "“We tried emailing his uncle to ask why we didn’t get our money, but he won’t call or email us back.”",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Neutral",
+    "sentiment_score": 0.1655
+  },
+  {
+    "title": "Planning to pay off debt and save more in 2027? What more Fed rate hikes mean for your financial resolutions.",
+    "link": "https://www.marketwatch.com/story/planning-to-pay-off-debt-and-save-more-in-2027-why-wednesdays-fed-decision-is-critical-for-your-financial-resolutions-76e94eb6?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-10T16:17:00+00:00",
+    "summary": "The Fed hiked its benchmark interest rate for the second time in 2026, and signaled more rate increases for next year",
+    "matched_keywords": [
+      "Fed"
+    ],
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.5106
   },
   {
     "title": "A $44.6 billion AI deal with Anthropic is on the line as Nvidia-backed Nscale pauses data-center construction",
     "link": "https://www.marketwatch.com/story/a-44-6-billion-ai-deal-with-anthropic-is-on-the-line-as-nvidia-backed-nscale-pauses-data-center-construction-b6d114e1?mod=mw_rss_topstories",
     "source": "MarketWatch Top Stories",
-    "published": "2026-12-10T11:50:00+00:00",
-    "summary": "Nscale announced that it would be delaying construction of the major data center in West Virginia.",
+    "published": "2026-12-10T15:23:00+00:00",
+    "summary": "Nscale announced it would be delaying construction of a major data center in West Virginia.",
     "matched_keywords": [
       "AI"
     ],
@@ -26,52 +85,28 @@
     "sentiment_score": 0.0
   },
   {
-    "title": "Gold has plunged a third from its record high. Why Morgan Stanley and the World Gold Council still see potential for a rebound.",
-    "link": "https://www.marketwatch.com/story/gold-has-plunged-a-third-from-its-record-high-why-morgan-stanley-and-the-world-gold-council-still-see-potential-for-a-rebound-d8cd1536?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-10T10:42:00+00:00",
-    "summary": "Central bank buying, cleaner positioning and government debt concerns all favor gold, say Morgan Stanley commodity strategists.",
+    "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
+    "link": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
+    "source": "CNBC Finance",
+    "published": "2026-12-10T15:04:52+00:00",
+    "summary": "A new measure signed into law by President Donald Trump could speed up the federal permitting timeline. These groups are likely to benefit from it.",
     "matched_keywords": [
-      "Gold"
+      "Fed"
     ],
     "sentiment_label": "Bullish",
-    "sentiment_score": 0.2263
+    "sentiment_score": 0.6249
   },
   {
     "title": "Modest recovery in UK housing market expected in 2027",
     "link": "https://www.theguardian.com/business/2026/dec/10/uk-housing-market-2027-house-prices-energy-mortgage-costs-nationwide",
     "source": "The Guardian Economics",
     "published": "2026-12-10T10:34:45+00:00",
-    "summary": "<p>Nationwide predicts average house prices will rise by 1%, as higher energy and mortgage costs dampen demand</p><p>The UK housing market will stage only a modest recovery in 2027, with average prices rising by 1%, as higher energy and mortgage costs weigh on prospective buyers, according to Nationwide.</p><p>The UK’s largest building society said it expected a subdued market in the first few months of the year before a “gradual recovery” later on.</p> <a href=\"https://www.theguardian.com/business/2026/dec/10/uk-housing-market-2027-house-prices-energy-mortgage-costs-nationwide\">Continue reading...</a>",
+    "summary": "<p>Nationwide predicts average house prices will rise by 1% as higher energy and mortgage costs dampen demand</p><p>The UK housing market will stage only a modest recovery in 2027, with average prices rising by 1%, as higher energy and mortgage costs weigh on prospective buyers, according to Nationwide.</p><p>The UK’s largest building society said it expected a subdued market in the first few months of the year before a “gradual recovery” later on.</p> <a href=\"https://www.theguardian.com/business/2026/dec/10/uk-housing-market-2027-house-prices-energy-mortgage-costs-nationwide\">Continue reading...</a>",
     "matched_keywords": [
       "AI"
     ],
     "sentiment_label": "Bullish",
     "sentiment_score": 0.4939
-  },
-  {
-    "title": "Is AI finally catching up to Photoshop? Adobe’s weak 2027 revenue outlook sends the stock tumbling.",
-    "link": "https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-10T10:02:00+00:00",
-    "summary": "Software maker’s revenue projections, growth rate are red flags for investors.",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Neutral",
-    "sentiment_score": -0.0772
-  },
-  {
-    "title": "Broadcom’s stock rises as the chip maker expects revenue to double — as analyst says SpaceX is mystery client",
-    "link": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-10T09:28:00+00:00",
-    "summary": "Broadcom issued an upbeat forecast that comes on the heels of 245% growth in its AI-chip revenue for the latest quarter.",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.3818
   },
   {
     "title": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
@@ -239,18 +274,6 @@
     "sentiment_score": -0.8074
   },
   {
-    "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
-    "link": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
-    "source": "CNBC Finance",
-    "published": "2026-12-05T16:58:33+00:00",
-    "summary": "A new measure signed into law by President Donald Trump could speed up the federal permitting timeline. These groups are likely to benefit from it.",
-    "matched_keywords": [
-      "Fed"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.6249
-  },
-  {
     "title": "China’s electric vehicle price war is coming to Britain, Geely boss says",
     "link": "https://www.theguardian.com/business/2026/dec/05/china-electric-vehicle-price-war-coming-to-uk-geely-boss-says",
     "source": "The Guardian Economics",
@@ -347,29 +370,5 @@
     ],
     "sentiment_label": "Bullish",
     "sentiment_score": 0.3818
-  },
-  {
-    "title": "Anthony Albanese’s reading list: which six books should the PM be reading this summer?",
-    "link": "https://www.theguardian.com/books/ng-interactive/2026/dec/03/anthony-albanese-summer-reading-list-ntwnfb",
-    "source": "The Guardian Economics",
-    "published": "2026-12-02T20:16:04+00:00",
-    "summary": "<p>At the end of each year, the Grattan Institute compiles a list of must-reads for the prime minister. Here are the titles it recommends in 2026</p><p>For the summer holidays, many of us – the prime minister included – will be looking for some good reads to help us make sense of the world we are living in, and there is no doubt we are living through turbulent times.</p><p>This year’s list invites readers to take a broader view, outwards from Australia and back over the long course of human history. The books grapple with the big forces that are buffeting Australia: fractured global relationships, populism, information overload, and the rise and rise of artificial intelligence. But the list also keeps its focus on the human: our capacity to care for each other and our continual ingenuity.</p> <a href=\"https://www.theguardian.com/books/ng-interactive/2026/dec/03/anthony-albanese-summer-reading-list-ntwnfb\">Continue reading...</a>",
-    "matched_keywords": [
-      "Artificial Intelligence"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.8808
-  },
-  {
-    "title": "Warren Buffett’s stockpicking skills were matched by his killer zingers",
-    "link": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/02/warren-buffett-remembered-zingers-economic-prowess",
-    "source": "The Guardian Economics",
-    "published": "2026-12-02T16:48:36+00:00",
-    "summary": "<p>Berkshire Hathaway boss’s annual shareholder letters contained gems that would be quoted for years</p><p>When Warren Buffett’s annual letter to Berkshire Hathaway’s shareholders dropped each February, the first journalistic job was to find the zinger – the often earthy, but always crafted, gem that would be quoted for years. There was always a zinger.</p><p>“You only find out who is swimming naked when the tide goes out,” was Buffett’s famous verdict, in <a href=\"https://www.berkshirehathaway.com/letters/2001pdf.pdf\">his letter covering 2001</a>, on the dotcom crash and the exposure of the undercapitalised and overhyped losers.</p> <a href=\"https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/02/warren-buffett-remembered-zingers-economic-prowess\">Continue reading...</a>",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bearish",
-    "sentiment_score": -0.6486
   }
 ]
