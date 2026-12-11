@@ -1,5 +1,108 @@
 [
   {
+    "title": "Nvidia has lost nearly $1 trillion in market cap since Jensen Huang’s return",
+    "link": "https://www.marketwatch.com/story/nvidia-has-lost-nearly-1-trillion-in-market-cap-since-jensen-huangs-return-61f70ce4?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-11T12:04:00+00:00",
+    "summary": "The chip maker’s stock has basically erased all of the gains it racked up following its CEO’s reinstatement.",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Neutral",
+    "sentiment_score": 0.0258
+  },
+  {
+    "title": "Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so.",
+    "link": "https://www.marketwatch.com/story/did-the-fed-just-go-too-far-in-hiking-rates-cracks-in-ai-debt-and-riskier-credit-say-so-e97fa3da?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-11T11:51:00+00:00",
+    "summary": "Wall Street just logged its ugliest day more than a month. A hawkish Fed is starting to choke off AI’s debt lifeline.",
+    "matched_keywords": [
+      "Fed",
+      "AI"
+    ],
+    "sentiment_label": "Bearish",
+    "sentiment_score": -0.9022
+  },
+  {
+    "title": "Investors hiding in Walmart, Apple and Costco could be walking into a recession trap, Bank of America warns",
+    "link": "https://www.marketwatch.com/story/investors-hiding-out-in-walmart-apple-and-costco-could-be-walking-into-a-recession-trap-bank-of-america-warns-d6d80c98?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-11T11:47:00+00:00",
+    "summary": "Recession risks are still underpriced by the market — and a simple collection of nine stocks that has thrived as the broader stock market has tumbled since its October peak are ripe for faltering, said a team of Wall Street strategists on Friday.",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bearish",
+    "sentiment_score": -0.891
+  },
+  {
+    "title": "UK economy stagnated in October despite AI growth boost; oil price hits lowest since August – business live",
+    "link": "https://www.theguardian.com/business/live/2026/dec/11/uk-gdp-economy-october-stock-markets-ai-latest-news-updates",
+    "source": "The Guardian Economics",
+    "published": "2026-12-11T11:39:07+00:00",
+    "summary": "<p>UK GDP unchanged in October, while hopes of Iran war de-escalation have pushed Brent crude down to $87 a barrel</p><ul><li><p><strong>Full story: </strong><a href=\"https://www.theguardian.com/business/2026/dec/11/uk-economy-stalled-october-higher-energy-costs\"><strong>UK economy stalled in October as consumers faced higher energy costs</strong></a></p><p></p></li><li><p><a href=\"https://www.theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise\">US stocks tumble amid fears over AI overspending and higher interest rates</a></p></li></ul><p><br /></p><p><strong>The oil price has dropped to its lowest level since late August, as hopes of de-escalation in the Iran conflict rise.</strong></p><p>Two factors have pushed down the cost of oil – the ousting of <strong>Benjamin Netanyahu </strong>as Israel’s prime minister, and a new push by US politicians to end the war.</p> <a href=\"https://www.theguardian.com/business/live/2026/dec/11/uk-gdp-economy-october-stock-markets-ai-latest-news-updates\">Continue reading...</a>",
+    "matched_keywords": [
+      "Interest Rates",
+      "Oil",
+      "AI"
+    ],
+    "sentiment_label": "Bearish",
+    "sentiment_score": -0.9089
+  },
+  {
+    "title": "The stock market is sliding on a ‘buyers’ strike,’ and history says a 95% win rate could follow",
+    "link": "https://www.marketwatch.com/story/the-stock-market-is-sliding-on-a-buyers-strike-and-history-says-a-95-win-rate-could-follow-9ef45e46?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-11T11:24:00+00:00",
+    "summary": "Fundstrat’s Tom Lee says investors are wary of buying stocks due to worries about AI financing, a hawkish Federal Reserve, cyberattacks and parallels with 2018.",
+    "matched_keywords": [
+      "Fed",
+      "AI"
+    ],
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.25
+  },
+  {
+    "title": "AI is about to bestow income inequality we’ve never seen before",
+    "link": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
+    "source": "The Guardian Economics",
+    "published": "2026-12-11T11:00:04+00:00",
+    "summary": "<p>It’s becoming apparent that the distribution of income in the AI era will be shaped in a battle of workers v machines</p><p>Are Americans ready for the wave of inequality that is about to overcome them?</p><p>The burst in income inequality that artificial intelligence is about to bestow on the economy will not look like the inequality we have come to know so well, between different ends of the labor market. While it is early to fully grasp how AI will affect different sets of workers, it’s becoming apparent that the distribution of income in our new era will be shaped in a battle between workers and machines.</p> <a href=\"https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy\">Continue reading...</a>",
+    "matched_keywords": [
+      "AI",
+      "Artificial Intelligence"
+    ],
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.2573
+  },
+  {
+    "title": "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war",
+    "link": "https://www.theguardian.com/business/2026/dec/11/oil-prices-drop-iran-war-stock-markets-us-interest-rates",
+    "source": "The Guardian Economics",
+    "published": "2026-12-11T10:10:35+00:00",
+    "summary": "<p>Global stock markets fall over fears US will continue to raise interest rates</p><ul><li><p><a href=\"https://www.theguardian.com/business/live/2026/dec/11/uk-gdp-economy-october-stock-markets-ai-latest-news-updates\">Business live – latest updates</a></p></li></ul><p>Oil prices fell to their lowest level since August on hopes of a de-escalation of the Iran conflict, after a new push by US politicians and the ousting of Benjamin Netanyahu as Israel’s prime minister.</p><p>The US House of Representatives approved a resolution on Thursday <a href=\"https://www.theguardian.com/us-news/2026/dec/10/us-house-passes-fourth-war-powers-resolution\">for a fourth time</a> seeking to stop the US-Israeli war on Iran unless Congress authorises hostilities.</p> <a href=\"https://www.theguardian.com/business/2026/dec/11/oil-prices-drop-iran-war-stock-markets-us-interest-rates\">Continue reading...</a>",
+    "matched_keywords": [
+      "Interest Rates",
+      "Oil",
+      "AI"
+    ],
+    "sentiment_label": "Bearish",
+    "sentiment_score": -0.875
+  },
+  {
+    "title": "UK economy stalled in October as consumers faced higher energy costs",
+    "link": "https://www.theguardian.com/business/2026/dec/11/uk-economy-stalled-october-higher-energy-costs",
+    "source": "The Guardian Economics",
+    "published": "2026-12-11T07:01:21+00:00",
+    "summary": "<p>ONS figures show Britain’s GDP remained flat after modest increase in previous month</p><ul><li><p><a href=\"https://www.theguardian.com/business/live/2026/dec/11/uk-gdp-economy-october-stock-markets-ai-latest-news-updates\">Business live – latest updates</a></p></li></ul><p>Britain’s economy unexpectedly stalled in October as households come under mounting pressure from energy costs amid the fallout from the war in the Middle East.</p><p>Figures from the <a href=\"https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthlyestimateuk/october2026\">Office for National Statistics (ONS)</a> showed monthly growth in gross domestic product (GDP) slowed from 0.2% in September to 0% in that month, falling short of City economists’ forecasts for growth of 0.1%.</p> <a href=\"https://www.theguardian.com/business/2026/dec/11/uk-economy-stalled-october-higher-energy-costs\">Continue reading...</a>",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bearish",
+    "sentiment_score": -0.4019
+  },
+  {
     "title": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
     "link": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html",
     "source": "CNBC Finance",
@@ -36,43 +139,6 @@
     "sentiment_score": 0.09
   },
   {
-    "title": "Nvidia has lost nearly $1 trillion in market cap since Jensen Huang’s return",
-    "link": "https://www.marketwatch.com/story/nvidia-has-lost-nearly-1-trillion-in-market-cap-since-jensen-huangs-return-61f70ce4?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-10T22:41:00+00:00",
-    "summary": "The chip maker’s stock has basically erased all of the gains it racked up following its CEO’s reinstatement.",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Neutral",
-    "sentiment_score": 0.0258
-  },
-  {
-    "title": "Private equity in your 401(k)? Trump says yes. Warren Buffett said no.",
-    "link": "https://www.marketwatch.com/story/private-equity-in-your-401-k-trump-says-yes-warren-buffett-said-no-e6565327?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-10T22:26:00+00:00",
-    "summary": "Many 401(k) already offer hedge funds, gold and crypto. Few take the option to buy them — usually for good reason.",
-    "matched_keywords": [
-      "Gold",
-      "AI"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.6808
-  },
-  {
-    "title": "Jensen Huang outlines new plan to stop Nvidia chip smuggling as he appears before Congress once more",
-    "link": "https://www.marketwatch.com/story/jensen-huang-outlines-new-plan-to-stop-nvidia-chip-smuggling-as-he-appears-before-congress-once-more-3dfd17f4?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-10T22:25:00+00:00",
-    "summary": "Huang’s prepared remarks for House appearance reveal plans for a system that “would have addressed the diversion concerns raised about Megaspeed” had they been in place earlier.",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bearish",
-    "sentiment_score": -0.4804
-  },
-  {
     "title": "US stocks tumble amid fears over AI overspending and higher interest rates",
     "link": "https://www.theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise",
     "source": "The Guardian Economics",
@@ -84,19 +150,6 @@
     ],
     "sentiment_label": "Bearish",
     "sentiment_score": -0.8442
-  },
-  {
-    "title": "Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so.",
-    "link": "https://www.marketwatch.com/story/did-the-fed-just-go-too-far-in-hiking-rates-cracks-in-ai-debt-and-riskier-credit-say-so-e97fa3da?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-10T21:39:00+00:00",
-    "summary": "Wall Street just logged its ugliest day more than a month. A hawkish Fed is starting to choke off AI’s debt lifeline.",
-    "matched_keywords": [
-      "Fed",
-      "AI"
-    ],
-    "sentiment_label": "Bearish",
-    "sentiment_score": -0.9022
   },
   {
     "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
@@ -324,53 +377,5 @@
     ],
     "sentiment_label": "Bullish",
     "sentiment_score": 0.9381
-  },
-  {
-    "title": "World’s economy faces threat of AI-driven market crash and fallout from Middle East war, OECD warns",
-    "link": "https://www.theguardian.com/business/2026/dec/04/world-economy-ai-stock-market-middle-east-oecd",
-    "source": "The Guardian Economics",
-    "published": "2026-12-04T10:00:42+00:00",
-    "summary": "<p>Organisation says energy price shocks sparked by Iran war and possible stock market crash could cut global growth</p><p>The global economy is at growing risk of an AI-related stock market crash and the fallout from the war in the Middle East, the Organisation for Economic Co-operation<em><strong> </strong></em>and Development has warned.</p><p>Against a febrile backdrop in markets, the Paris-based group of leading industrialised nations said the world economy had defied predictions for a slowdown this year despite the energy price shock from the Iran war.</p> <a href=\"https://www.theguardian.com/business/2026/dec/04/world-economy-ai-stock-market-middle-east-oecd\">Continue reading...</a>",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bearish",
-    "sentiment_score": -0.9834
-  },
-  {
-    "title": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
-    "link": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html",
-    "source": "CNBC Finance",
-    "published": "2026-12-03T20:04:53+00:00",
-    "summary": "Gold rallied Thursday as bitcoin slid with investors weighing fresh warnings regarding security risks surrounding encryption systems.",
-    "matched_keywords": [
-      "Gold"
-    ],
-    "sentiment_label": "Bearish",
-    "sentiment_score": -0.4404
-  },
-  {
-    "title": "Major crypto political donors lend Trump Media $450 million to help repay debt",
-    "link": "https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html",
-    "source": "CNBC Finance",
-    "published": "2026-12-03T16:13:18+00:00",
-    "summary": "Coinbase and Blockchain.com collectively lent Trump Media $450 million through affiliates to help repay debt tied to its bitcoin bet.",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Neutral",
-    "sentiment_score": 0.1027
-  },
-  {
-    "title": "Bitcoin vs. AI: Inside the high-stakes competition for capital",
-    "link": "https://www.cnbc.com/2026/12/03/bitcoin-vs-ai-inside-the-high-stakes-competition-for-capital.html",
-    "source": "CNBC Finance",
-    "published": "2026-12-03T12:00:01+00:00",
-    "summary": "Bitcoin's latest bear market may reflect a broader dynamic underway on Wall Street.",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.3818
   }
 ]
