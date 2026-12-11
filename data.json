@@ -1,46 +1,71 @@
 [
   {
-    "title": "Nvidia has lost nearly $1 trillion in market cap since Jensen Huang’s return",
-    "link": "https://www.marketwatch.com/story/nvidia-has-lost-nearly-1-trillion-in-market-cap-since-jensen-huangs-return-61f70ce4?mod=mw_rss_topstories",
+    "title": "What made the Fed change its tune on inflation — and start talking tough about raising rates",
+    "link": "https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories",
     "source": "MarketWatch Top Stories",
-    "published": "2026-12-11T12:04:00+00:00",
-    "summary": "The chip maker’s stock has basically erased all of the gains it racked up following its CEO’s reinstatement.",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Neutral",
-    "sentiment_score": 0.0258
-  },
-  {
-    "title": "Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so.",
-    "link": "https://www.marketwatch.com/story/did-the-fed-just-go-too-far-in-hiking-rates-cracks-in-ai-debt-and-riskier-credit-say-so-e97fa3da?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-11T11:51:00+00:00",
-    "summary": "Wall Street just logged its ugliest day more than a month. A hawkish Fed is starting to choke off AI’s debt lifeline.",
+    "published": "2026-12-11T18:01:00+00:00",
+    "summary": "Why are Federal Reserve officials suddenly talking and acting so aggressively after more than a year of stubbornly high U.S. inflation? In two words, spillover effects.",
     "matched_keywords": [
       "Fed",
       "AI"
     ],
     "sentiment_label": "Bearish",
-    "sentiment_score": -0.9022
+    "sentiment_score": -0.7088
   },
   {
-    "title": "Investors hiding in Walmart, Apple and Costco could be walking into a recession trap, Bank of America warns",
-    "link": "https://www.marketwatch.com/story/investors-hiding-out-in-walmart-apple-and-costco-could-be-walking-into-a-recession-trap-bank-of-america-warns-d6d80c98?mod=mw_rss_topstories",
+    "title": "Is tax-loss harvesting worth it as markets dip? Here’s when this tax play makes sense.",
+    "link": "https://www.marketwatch.com/story/is-tax-loss-harvesting-worth-it-as-markets-dip-heres-when-this-tax-play-makes-sense-17fa8fcf?mod=mw_rss_topstories",
     "source": "MarketWatch Top Stories",
-    "published": "2026-12-11T11:47:00+00:00",
-    "summary": "Recession risks are still underpriced by the market — and a simple collection of nine stocks that has thrived as the broader stock market has tumbled since its October peak are ripe for faltering, said a team of Wall Street strategists on Friday.",
+    "published": "2026-12-11T17:49:00+00:00",
+    "summary": "As the year ends, stock investors are taking a tougher look at the artificial-intelligence buildout, bracing for higher interest rates — and hoping income-tax rules can soften 2026’s rocky finish.",
+    "matched_keywords": [
+      "Interest Rates"
+    ],
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.8689
+  },
+  {
+    "title": "Millions of Anthropic shares are set to land in ‘Trump accounts,’ following SpaceX’s lead",
+    "link": "https://www.marketwatch.com/story/millions-of-anthropic-shares-are-set-to-land-in-trump-accounts-following-spacexs-lead-d9a58258?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-11T17:24:00+00:00",
+    "summary": "Anthropic co-founder Tom Brown said he and his wife would give some of their stock to nearly 20 million American children through the tax-deferred investment accounts.",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.296
+  },
+  {
+    "title": "Medicaid work-rule ‘grace period’ allows millions to keep health insurance for now",
+    "link": "https://www.marketwatch.com/story/medicaid-work-rule-grace-period-allows-millions-to-keep-health-insurance-for-now-bb24b5e4?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-11T17:24:00+00:00",
+    "summary": "At least 29 states and the District of Columbia will delay work requirements for Medicaid coverage, getting more time to sort through administrative burdens and educate the public about the new rules.",
     "matched_keywords": [
       "AI"
     ],
     "sentiment_label": "Bearish",
-    "sentiment_score": -0.891
+    "sentiment_score": -0.5859
   },
   {
-    "title": "UK economy stagnated in October despite AI growth boost; oil price hits lowest since August – business live",
+    "title": "Chicago Fed President Goolsbee worries that inflation is 'getting worse'",
+    "link": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
+    "source": "CNBC Finance",
+    "published": "2026-12-11T16:23:44+00:00",
+    "summary": "Goolsbee cited services inflation and items that are tied to the artificial intelligence buildout as worrying areas.",
+    "matched_keywords": [
+      "Fed",
+      "Artificial Intelligence"
+    ],
+    "sentiment_label": "Bearish",
+    "sentiment_score": -0.6369
+  },
+  {
+    "title": "Hargreaves Lansdown may face class action over cyber-attack; markets hit by AI and rate rise fears – as it happened",
     "link": "https://www.theguardian.com/business/live/2026/dec/11/uk-gdp-economy-october-stock-markets-ai-latest-news-updates",
     "source": "The Guardian Economics",
-    "published": "2026-12-11T11:39:07+00:00",
+    "published": "2026-12-11T15:17:55+00:00",
     "summary": "<p>UK GDP unchanged in October, while hopes of Iran war de-escalation have pushed Brent crude down to $87 a barrel</p><ul><li><p><strong>Full story: </strong><a href=\"https://www.theguardian.com/business/2026/dec/11/uk-economy-stalled-october-higher-energy-costs\"><strong>UK economy stalled in October as consumers faced higher energy costs</strong></a></p><p></p></li><li><p><a href=\"https://www.theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise\">US stocks tumble amid fears over AI overspending and higher interest rates</a></p></li></ul><p><br /></p><p><strong>The oil price has dropped to its lowest level since late August, as hopes of de-escalation in the Iran conflict rise.</strong></p><p>Two factors have pushed down the cost of oil – the ousting of <strong>Benjamin Netanyahu </strong>as Israel’s prime minister, and a new push by US politicians to end the war.</p> <a href=\"https://www.theguardian.com/business/live/2026/dec/11/uk-gdp-economy-october-stock-markets-ai-latest-news-updates\">Continue reading...</a>",
     "matched_keywords": [
       "Interest Rates",
@@ -48,20 +73,7 @@
       "AI"
     ],
     "sentiment_label": "Bearish",
-    "sentiment_score": -0.9089
-  },
-  {
-    "title": "The stock market is sliding on a ‘buyers’ strike,’ and history says a 95% win rate could follow",
-    "link": "https://www.marketwatch.com/story/the-stock-market-is-sliding-on-a-buyers-strike-and-history-says-a-95-win-rate-could-follow-9ef45e46?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-11T11:24:00+00:00",
-    "summary": "Fundstrat’s Tom Lee says investors are wary of buying stocks due to worries about AI financing, a hawkish Federal Reserve, cyberattacks and parallels with 2018.",
-    "matched_keywords": [
-      "Fed",
-      "AI"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.25
+    "sentiment_score": -0.8481
   },
   {
     "title": "AI is about to bestow income inequality we’ve never seen before",
@@ -81,7 +93,7 @@
     "link": "https://www.theguardian.com/business/2026/dec/11/oil-prices-drop-iran-war-stock-markets-us-interest-rates",
     "source": "The Guardian Economics",
     "published": "2026-12-11T10:10:35+00:00",
-    "summary": "<p>Global stock markets fall over fears US will continue to raise interest rates</p><ul><li><p><a href=\"https://www.theguardian.com/business/live/2026/dec/11/uk-gdp-economy-october-stock-markets-ai-latest-news-updates\">Business live – latest updates</a></p></li></ul><p>Oil prices fell to their lowest level since August on hopes of a de-escalation of the Iran conflict, after a new push by US politicians and the ousting of Benjamin Netanyahu as Israel’s prime minister.</p><p>The US House of Representatives approved a resolution on Thursday <a href=\"https://www.theguardian.com/us-news/2026/dec/10/us-house-passes-fourth-war-powers-resolution\">for a fourth time</a> seeking to stop the US-Israeli war on Iran unless Congress authorises hostilities.</p> <a href=\"https://www.theguardian.com/business/2026/dec/11/oil-prices-drop-iran-war-stock-markets-us-interest-rates\">Continue reading...</a>",
+    "summary": "<p>Global stock markets fall over fears US will continue to raise interest rates</p><p>Oil prices fell to their lowest level since August on hopes of a de-escalation of the Iran conflict, after a new push by US politicians and the ousting of Benjamin Netanyahu as Israel’s prime minister.</p><p>The US House of Representatives approved a resolution on Thursday <a href=\"https://www.theguardian.com/us-news/2026/dec/10/us-house-passes-fourth-war-powers-resolution\">for a fourth time</a> seeking to stop the US-Israeli war on Iran unless Congress authorises hostilities.</p> <a href=\"https://www.theguardian.com/business/2026/dec/11/oil-prices-drop-iran-war-stock-markets-us-interest-rates\">Continue reading...</a>",
     "matched_keywords": [
       "Interest Rates",
       "Oil",
@@ -95,12 +107,12 @@
     "link": "https://www.theguardian.com/business/2026/dec/11/uk-economy-stalled-october-higher-energy-costs",
     "source": "The Guardian Economics",
     "published": "2026-12-11T07:01:21+00:00",
-    "summary": "<p>ONS figures show Britain’s GDP remained flat after modest increase in previous month</p><ul><li><p><a href=\"https://www.theguardian.com/business/live/2026/dec/11/uk-gdp-economy-october-stock-markets-ai-latest-news-updates\">Business live – latest updates</a></p></li></ul><p>Britain’s economy unexpectedly stalled in October as households come under mounting pressure from energy costs amid the fallout from the war in the Middle East.</p><p>Figures from the <a href=\"https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthlyestimateuk/october2026\">Office for National Statistics (ONS)</a> showed monthly growth in gross domestic product (GDP) slowed from 0.2% in September to 0% in that month, falling short of City economists’ forecasts for growth of 0.1%.</p> <a href=\"https://www.theguardian.com/business/2026/dec/11/uk-economy-stalled-october-higher-energy-costs\">Continue reading...</a>",
+    "summary": "<p>ONS figures show Britain’s GDP remained flat after modest increase in previous month</p><p>Britain’s economy unexpectedly stalled in October despite a boom in AI-related activity, as households come under pressure amid the fallout from the war in the Middle East.</p><p>Figures from the <a href=\"https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthlyestimateuk/october2026\">Office for National Statistics (ONS)</a> showed monthly growth in gross domestic product (GDP) slowed from 0.2% in September to 0% in that month, falling short of City economists’ forecasts for growth of 0.1%.</p> <a href=\"https://www.theguardian.com/business/2026/dec/11/uk-economy-stalled-october-higher-energy-costs\">Continue reading...</a>",
     "matched_keywords": [
       "AI"
     ],
     "sentiment_label": "Bearish",
-    "sentiment_score": -0.4019
+    "sentiment_score": -0.5859
   },
   {
     "title": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
@@ -113,18 +125,6 @@
     ],
     "sentiment_label": "Neutral",
     "sentiment_score": -0.128
-  },
-  {
-    "title": "Costco says it’s using tariff refunds to cut prices on steaks and coffee, but the benefits could be running out",
-    "link": "https://www.marketwatch.com/story/costco-says-its-using-tariff-refunds-to-cut-prices-on-steaks-and-coffee-but-the-benefits-could-be-running-out-9269682d?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-10T23:32:00+00:00",
-    "summary": "Costco said it had received $489 million so far in refunds from Trump’s emergency-powers tariffs, or 90% of the refunds expected.",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.431
   },
   {
     "title": "Healey refuses to pledge public sector pay rises in line with inflation next year",
