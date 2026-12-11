@@ -1,5 +1,29 @@
 [
   {
+    "title": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
+    "link": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html",
+    "source": "CNBC Finance",
+    "published": "2026-12-11T01:35:49+00:00",
+    "summary": "As of Thursday, no Chinese AI model made the top 10 list on rankings from Artificial Analysis, which runs an industry intelligence benchmark.",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Neutral",
+    "sentiment_score": -0.128
+  },
+  {
+    "title": "Costco says it’s using tariff refunds to cut prices on steaks and coffee, but the benefits could be running out",
+    "link": "https://www.marketwatch.com/story/costco-says-its-using-tariff-refunds-to-cut-prices-on-steaks-and-coffee-but-the-benefits-could-be-running-out-9269682d?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-10T23:32:00+00:00",
+    "summary": "Costco said it had received $489 million so far in refunds from Trump’s emergency-powers tariffs, or 90% of the refunds expected.",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.431
+  },
+  {
     "title": "Healey refuses to pledge public sector pay rises in line with inflation next year",
     "link": "https://www.theguardian.com/politics/2026/dec/10/healey-refuses-to-pledge-public-sector-pay-rises-in-line-with-inflation-next-year",
     "source": "The Guardian Economics",
@@ -10,6 +34,43 @@
     ],
     "sentiment_label": "Neutral",
     "sentiment_score": 0.09
+  },
+  {
+    "title": "Nvidia has lost nearly $1 trillion in market cap since Jensen Huang’s return",
+    "link": "https://www.marketwatch.com/story/nvidia-has-lost-nearly-1-trillion-in-market-cap-since-jensen-huangs-return-61f70ce4?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-10T22:41:00+00:00",
+    "summary": "The chip maker’s stock has basically erased all of the gains it racked up following its CEO’s reinstatement.",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Neutral",
+    "sentiment_score": 0.0258
+  },
+  {
+    "title": "Private equity in your 401(k)? Trump says yes. Warren Buffett said no.",
+    "link": "https://www.marketwatch.com/story/private-equity-in-your-401-k-trump-says-yes-warren-buffett-said-no-e6565327?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-10T22:26:00+00:00",
+    "summary": "Many 401(k) already offer hedge funds, gold and crypto. Few take the option to buy them — usually for good reason.",
+    "matched_keywords": [
+      "Gold",
+      "AI"
+    ],
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.6808
+  },
+  {
+    "title": "Jensen Huang outlines new plan to stop Nvidia chip smuggling as he appears before Congress once more",
+    "link": "https://www.marketwatch.com/story/jensen-huang-outlines-new-plan-to-stop-nvidia-chip-smuggling-as-he-appears-before-congress-once-more-3dfd17f4?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-10T22:25:00+00:00",
+    "summary": "Huang’s prepared remarks for House appearance reveal plans for a system that “would have addressed the diversion concerns raised about Megaspeed” had they been in place earlier.",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bearish",
+    "sentiment_score": -0.4804
   },
   {
     "title": "US stocks tumble amid fears over AI overspending and higher interest rates",
@@ -23,6 +84,19 @@
     ],
     "sentiment_label": "Bearish",
     "sentiment_score": -0.8442
+  },
+  {
+    "title": "Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so.",
+    "link": "https://www.marketwatch.com/story/did-the-fed-just-go-too-far-in-hiking-rates-cracks-in-ai-debt-and-riskier-credit-say-so-e97fa3da?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-10T21:39:00+00:00",
+    "summary": "Wall Street just logged its ugliest day more than a month. A hawkish Fed is starting to choke off AI’s debt lifeline.",
+    "matched_keywords": [
+      "Fed",
+      "AI"
+    ],
+    "sentiment_label": "Bearish",
+    "sentiment_score": -0.9022
   },
   {
     "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
@@ -47,18 +121,6 @@
     ],
     "sentiment_label": "Bullish",
     "sentiment_score": 0.4939
-  },
-  {
-    "title": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
-    "link": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html",
-    "source": "CNBC Finance",
-    "published": "2026-12-10T07:24:51+00:00",
-    "summary": "As of Thursday, no Chinese AI model made the top 10 list on rankings from Artificial Analysis, which runs an industry intelligence benchmark.",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Neutral",
-    "sentiment_score": -0.128
   },
   {
     "title": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
@@ -310,68 +372,5 @@
     ],
     "sentiment_label": "Bullish",
     "sentiment_score": 0.3818
-  },
-  {
-    "title": "Anthony Albanese’s reading list: which six books should the PM be reading this summer?",
-    "link": "https://www.theguardian.com/books/ng-interactive/2026/dec/03/anthony-albanese-summer-reading-list-ntwnfb",
-    "source": "The Guardian Economics",
-    "published": "2026-12-02T20:16:04+00:00",
-    "summary": "<p>At the end of each year, the Grattan Institute compiles a list of must-reads for the prime minister. Here are the titles it recommends in 2026</p><p>For the summer holidays, many of us – the prime minister included – will be looking for some good reads to help us make sense of the world we are living in, and there is no doubt we are living through turbulent times.</p><p>This year’s list invites readers to take a broader view, outwards from Australia and back over the long course of human history. The books grapple with the big forces that are buffeting Australia: fractured global relationships, populism, information overload, and the rise and rise of artificial intelligence. But the list also keeps its focus on the human: our capacity to care for each other and our continual ingenuity.</p> <a href=\"https://www.theguardian.com/books/ng-interactive/2026/dec/03/anthony-albanese-summer-reading-list-ntwnfb\">Continue reading...</a>",
-    "matched_keywords": [
-      "Artificial Intelligence"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.8808
-  },
-  {
-    "title": "Warren Buffett’s stockpicking skills were matched by his killer zingers",
-    "link": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/02/warren-buffett-remembered-zingers-economic-prowess",
-    "source": "The Guardian Economics",
-    "published": "2026-12-02T16:48:36+00:00",
-    "summary": "<p>Berkshire Hathaway boss’s annual shareholder letters contained gems that would be quoted for years</p><p>When Warren Buffett’s annual letter to Berkshire Hathaway’s shareholders dropped each February, the first journalistic job was to find the zinger – the often earthy, but always crafted, gem that would be quoted for years. There was always a zinger.</p><p>“You only find out who is swimming naked when the tide goes out,” was Buffett’s famous verdict, in <a href=\"https://www.berkshirehathaway.com/letters/2001pdf.pdf\">his letter covering 2001</a>, on the dotcom crash and the exposure of the undercapitalised and overhyped losers.</p> <a href=\"https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/02/warren-buffett-remembered-zingers-economic-prowess\">Continue reading...</a>",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bearish",
-    "sentiment_score": -0.6486
-  },
-  {
-    "title": "Jensen Huang's Nvidia return shows the U.S.-China AI race is about more than chips",
-    "link": "https://www.cnbc.com/2026/11/25/jensen-huang-nvidia-ai-talent-race.html",
-    "source": "CNBC Finance",
-    "published": "2026-12-02T13:21:54+00:00",
-    "summary": "Jensen Huang's return as Nvidia CEO demonstrates that the U.S.-China artificial intelligence race is not just about semiconductors, but tech talent too.",
-    "matched_keywords": [
-      "Semiconductors",
-      "Chips",
-      "AI",
-      "Artificial Intelligence"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.6956
-  },
-  {
-    "title": "China restricts exports of humanoid robots — and underlying tech",
-    "link": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
-    "source": "CNBC Finance",
-    "published": "2026-12-02T13:11:42+00:00",
-    "summary": "The export controls focus on the most powerful robots, and are China's latest measures aimed at restricting the country's tech from going overseas.",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bearish",
-    "sentiment_score": -0.204
-  },
-  {
-    "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
-    "link": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
-    "source": "CNBC Finance",
-    "published": "2026-12-02T01:10:27+00:00",
-    "summary": "An affable tycoon and philanthropist, Warren Buffett became one of the world's richest and most respected investors.",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.7778
   }
 ]
