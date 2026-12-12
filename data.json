@@ -1,41 +1,40 @@
 [
   {
-    "title": "Nvidia is changing the way it supplies its new chips. Here’s what that could mean for revenue.",
-    "link": "https://www.marketwatch.com/story/nvidia-is-changing-the-way-it-supplies-its-new-chips-heres-what-that-could-mean-for-revenue-08c2ddaa?mod=mw_rss_topstories",
+    "title": "Is tax-loss harvesting worth it as markets dip? Here’s when this tax play makes sense.",
+    "link": "https://www.marketwatch.com/story/is-tax-loss-harvesting-worth-it-as-markets-dip-heres-when-this-tax-play-makes-sense-17fa8fcf?mod=mw_rss_topstories",
     "source": "MarketWatch Top Stories",
-    "published": "2026-12-11T22:27:00+00:00",
-    "summary": "The chip maker is aiming to crack down on chip diversion, and one analyst expects a “modest” hit for fiscal year 2028.",
+    "published": "2026-12-12T17:00:00+00:00",
+    "summary": "As the year ends, stock investors are taking a tougher look at the artificial-intelligence buildout, bracing for higher interest rates — and hoping income-tax rules can soften 2026’s rocky finish.",
     "matched_keywords": [
-      "Chips",
-      "AI"
-    ],
-    "sentiment_label": "Neutral",
-    "sentiment_score": 0.0
-  },
-  {
-    "title": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?",
-    "link": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-11T22:00:00+00:00",
-    "summary": "“We tried emailing his uncle to ask why we didn’t get our money, but he won’t call or email us back.”",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Neutral",
-    "sentiment_score": 0.1655
-  },
-  {
-    "title": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
-    "link": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-11T21:41:00+00:00",
-    "summary": "The 10-year Treasury yield now sits below the September level when the Fed raised rates for the first time in three years — suggesting the rate peaked",
-    "matched_keywords": [
-      "Fed",
-      "AI"
+      "Interest Rates"
     ],
     "sentiment_label": "Bullish",
-    "sentiment_score": 0.2263
+    "sentiment_score": 0.8689
+  },
+  {
+    "title": "Britons keep gambling over their mortgages. They need help to get better odds | Phillip Inman",
+    "link": "https://www.theguardian.com/business/2026/dec/12/britons-mortgage-interest-rates-government-bank-of-england",
+    "source": "The Guardian Economics",
+    "published": "2026-12-12T16:00:38+00:00",
+    "summary": "<p>Only joint action from the government and Bank of England can ease the squeeze of variable rate finance</p><p>Britain has a gambling problem. And, as a nation of gamblers, we are running out of time and money with every throw of the dice.</p><p>Across parts of the economy – from fixed energy tariffs to home loans – industries have been built around consumers’ desire to bet on a deal coming good. Consumers look to price comparison websites and artificial intelligence as they attempt to make informed decisions on deals staked on future market moves.</p> <a href=\"https://www.theguardian.com/business/2026/dec/12/britons-mortgage-interest-rates-government-bank-of-england\">Continue reading...</a>",
+    "matched_keywords": [
+      "AI",
+      "Artificial Intelligence"
+    ],
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.9349
+  },
+  {
+    "title": "Your boss is buying lunch. Is it rude to order a $54 lobster salad?",
+    "link": "https://www.marketwatch.com/story/your-boss-is-buying-lunch-is-it-rude-to-order-a-54-lobster-salad-f3842a30?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-12T15:33:00+00:00",
+    "summary": "Nicky Hilton Rothschild has apologized for complaining about her nanny’s order in ‘lobster salad gate.’ It still raises the question: how should you handle lunch with your boss?",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bearish",
+    "sentiment_score": -0.4329
   },
   {
     "title": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
