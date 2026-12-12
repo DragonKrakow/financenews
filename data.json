@@ -1,58 +1,47 @@
 [
   {
-    "title": "What made the Fed change its tune on inflation — and start talking tough about raising rates",
-    "link": "https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories",
+    "title": "Nvidia is changing the way it supplies its new chips. Here’s what that could mean for revenue.",
+    "link": "https://www.marketwatch.com/story/nvidia-is-changing-the-way-it-supplies-its-new-chips-heres-what-that-could-mean-for-revenue-08c2ddaa?mod=mw_rss_topstories",
     "source": "MarketWatch Top Stories",
-    "published": "2026-12-11T18:01:00+00:00",
-    "summary": "Why are Federal Reserve officials suddenly talking and acting so aggressively after more than a year of stubbornly high U.S. inflation? In two words, spillover effects.",
+    "published": "2026-12-11T22:27:00+00:00",
+    "summary": "The chip maker is aiming to crack down on chip diversion, and one analyst expects a “modest” hit for fiscal year 2028.",
+    "matched_keywords": [
+      "Chips",
+      "AI"
+    ],
+    "sentiment_label": "Neutral",
+    "sentiment_score": 0.0
+  },
+  {
+    "title": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?",
+    "link": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-11T22:00:00+00:00",
+    "summary": "“We tried emailing his uncle to ask why we didn’t get our money, but he won’t call or email us back.”",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Neutral",
+    "sentiment_score": 0.1655
+  },
+  {
+    "title": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
+    "link": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-11T21:41:00+00:00",
+    "summary": "The 10-year Treasury yield now sits below the September level when the Fed raised rates for the first time in three years — suggesting the rate peaked",
     "matched_keywords": [
       "Fed",
       "AI"
     ],
-    "sentiment_label": "Bearish",
-    "sentiment_score": -0.7088
-  },
-  {
-    "title": "Is tax-loss harvesting worth it as markets dip? Here’s when this tax play makes sense.",
-    "link": "https://www.marketwatch.com/story/is-tax-loss-harvesting-worth-it-as-markets-dip-heres-when-this-tax-play-makes-sense-17fa8fcf?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-11T17:49:00+00:00",
-    "summary": "As the year ends, stock investors are taking a tougher look at the artificial-intelligence buildout, bracing for higher interest rates — and hoping income-tax rules can soften 2026’s rocky finish.",
-    "matched_keywords": [
-      "Interest Rates"
-    ],
     "sentiment_label": "Bullish",
-    "sentiment_score": 0.8689
+    "sentiment_score": 0.2263
   },
   {
-    "title": "Millions of Anthropic shares are set to land in ‘Trump accounts,’ following SpaceX’s lead",
-    "link": "https://www.marketwatch.com/story/millions-of-anthropic-shares-are-set-to-land-in-trump-accounts-following-spacexs-lead-d9a58258?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-11T17:24:00+00:00",
-    "summary": "Anthropic co-founder Tom Brown said he and his wife would give some of their stock to nearly 20 million American children through the tax-deferred investment accounts.",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.296
-  },
-  {
-    "title": "Medicaid work-rule ‘grace period’ allows millions to keep health insurance for now",
-    "link": "https://www.marketwatch.com/story/medicaid-work-rule-grace-period-allows-millions-to-keep-health-insurance-for-now-bb24b5e4?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-11T17:24:00+00:00",
-    "summary": "At least 29 states and the District of Columbia will delay work requirements for Medicaid coverage, getting more time to sort through administrative burdens and educate the public about the new rules.",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bearish",
-    "sentiment_score": -0.5859
-  },
-  {
-    "title": "Chicago Fed President Goolsbee worries that inflation is 'getting worse'",
+    "title": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
     "link": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
     "source": "CNBC Finance",
-    "published": "2026-12-11T16:23:44+00:00",
+    "published": "2026-12-11T19:52:02+00:00",
     "summary": "Goolsbee cited services inflation and items that are tied to the artificial intelligence buildout as worrying areas.",
     "matched_keywords": [
       "Fed",
@@ -80,13 +69,13 @@
     "link": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
     "source": "The Guardian Economics",
     "published": "2026-12-11T11:00:04+00:00",
-    "summary": "<p>It’s becoming apparent that the distribution of income in the AI era will be shaped in a battle of workers v machines</p><p>Are Americans ready for the wave of inequality that is about to overcome them?</p><p>The burst in income inequality that artificial intelligence is about to bestow on the economy will not look like the inequality we have come to know so well, between different ends of the labor market. While it is early to fully grasp how AI will affect different sets of workers, it’s becoming apparent that the distribution of income in our new era will be shaped in a battle between workers and machines.</p> <a href=\"https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy\">Continue reading...</a>",
+    "summary": "<p>It’s becoming apparent that the distribution of income in the AI era will be shaped in a battle of workers v machines</p><p>Are Americans ready for the wave of inequality that is about to overcome them?</p><p>The burst in income inequality that artificial intelligence is about to bestow on the economy will not look like the inequality we have come to know so well, between different ends of the labor market. While it is early to fully grasp how AI will affect different sets of workers, it’s becoming apparent that the distribution of income in our new era will be shaped in a battle between workers and machines.</p><p>Eduardo Porter is a journalist focused on economics and politics. He writes the newsletter <a href=\"https://eduardoelreportero.substack.com/\">Being There</a> on Substack</p> <a href=\"https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy\">Continue reading...</a>",
     "matched_keywords": [
       "AI",
       "Artificial Intelligence"
     ],
     "sentiment_label": "Bullish",
-    "sentiment_score": 0.2573
+    "sentiment_score": 0.562
   },
   {
     "title": "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war",
@@ -377,5 +366,17 @@
     ],
     "sentiment_label": "Bullish",
     "sentiment_score": 0.9381
+  },
+  {
+    "title": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
+    "link": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html",
+    "source": "CNBC Finance",
+    "published": "2026-12-03T20:04:53+00:00",
+    "summary": "Gold rallied Thursday as bitcoin slid with investors weighing fresh warnings regarding security risks surrounding encryption systems.",
+    "matched_keywords": [
+      "Gold"
+    ],
+    "sentiment_label": "Bearish",
+    "sentiment_score": -0.4404
   }
 ]
