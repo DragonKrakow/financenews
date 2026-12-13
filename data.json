@@ -1,5 +1,55 @@
 [
   {
+    "title": "What made the Fed change its tune on inflation — and start talking tough about raising rates",
+    "link": "https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-13T15:56:00+00:00",
+    "summary": "Why are Federal Reserve officials suddenly talking and acting so aggressively after more than a year of stubbornly high U.S. inflation? In two words, spillover effects.",
+    "matched_keywords": [
+      "Fed",
+      "AI"
+    ],
+    "sentiment_label": "Bearish",
+    "sentiment_score": -0.7088
+  },
+  {
+    "title": "Bank of England expected to raise interest rates for second month in row",
+    "link": "https://www.theguardian.com/business/2026/dec/13/bank-of-england-expected-to-raise-interest-rates-for-second-month-in-row",
+    "source": "The Guardian Economics",
+    "published": "2026-12-13T15:00:07+00:00",
+    "summary": "<p>Decision amid concerns about entrenched inflation comes as households also face steep rise in energy bills</p><p>The Bank of England is expected to raise interest rates for a second time in as many months on Thursday for fear that inflation triggered by the war in the Middle East could become entrenched.</p><p>In the run-up to a critical week for the UK economy, City traders predict the Bank will raise its base rate by a quarter of a percentage point to 4.25% in an effort to dampen growing inflationary pressures.</p> <a href=\"https://www.theguardian.com/business/2026/dec/13/bank-of-england-expected-to-raise-interest-rates-for-second-month-in-row\">Continue reading...</a>",
+    "matched_keywords": [
+      "Interest Rates",
+      "AI"
+    ],
+    "sentiment_label": "Neutral",
+    "sentiment_score": -0.1531
+  },
+  {
+    "title": "Markets fear tighter Fed policy will choke economic growth. These gauges show it’s already happening.",
+    "link": "https://www.marketwatch.com/story/markets-fear-tighter-fed-policy-will-choke-economic-growth-these-gauges-show-its-already-happening-d8c20cd4?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-13T14:00:00+00:00",
+    "summary": "Financial markets are flashing several warning signs about the U.S. economy’s resilience.",
+    "matched_keywords": [
+      "Fed"
+    ],
+    "sentiment_label": "Bearish",
+    "sentiment_score": -0.7579
+  },
+  {
+    "title": "‘Vitamin Valley’: the European firm taking a stand against Chinese dominance",
+    "link": "https://www.theguardian.com/business/2026/dec/13/vitamin-valley-european-china-germany-switzerland-imports",
+    "source": "The Guardian Economics",
+    "published": "2026-12-13T13:00:07+00:00",
+    "summary": "<p>China dominates global vitamin production squeezing our European producers</p><p>Are you buying vitamins in London, Paris or Berlin? Chances are what you will bring home is a product from China.</p><p>“Made in China” will not be on the label because the raw ingredients of those tablets, capsules, drinks or fortified cereals are assembled in Europe.</p> <a href=\"https://www.theguardian.com/business/2026/dec/13/vitamin-valley-european-china-germany-switzerland-imports\">Continue reading...</a>",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.6124
+  },
+  {
     "title": "Can we afford to stop growing?",
     "link": "https://www.theguardian.com/books/2026/dec/13/can-we-afford-to-stop-growing",
     "source": "The Guardian Economics",
@@ -35,18 +85,6 @@
     ],
     "sentiment_label": "Bearish",
     "sentiment_score": -0.34
-  },
-  {
-    "title": "Medicaid work-rule ‘grace period’ allows millions to keep health insurance for now",
-    "link": "https://www.marketwatch.com/story/medicaid-work-rule-grace-period-allows-millions-to-keep-health-insurance-for-now-bb24b5e4?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-12T18:28:00+00:00",
-    "summary": "At least 29 states and the District of Columbia will delay work requirements for Medicaid coverage, getting more time to sort through administrative burdens and educate the public about the new rules.",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bearish",
-    "sentiment_score": -0.5859
   },
   {
     "title": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
@@ -339,42 +377,5 @@
     ],
     "sentiment_label": "Neutral",
     "sentiment_score": -0.1779
-  },
-  {
-    "title": "Biggest UK employers warn of jobs market slowdown amid concerns over economy",
-    "link": "https://www.theguardian.com/business/2026/dec/07/biggest-uk-employers-jobs-market-slowdown-concerns-economy",
-    "source": "The Guardian Economics",
-    "published": "2026-12-07T05:00:16+00:00",
-    "summary": "<p>Temporary recruitment fell at steepest rate in over a year last month, alongside a modest drop in permanent hiring</p><p>Britain’s largest employers are warning of a slowdown in the jobs market amid growing concerns over the economy.</p><p>Against a volatile backdrop amid fears over AI and the Iran war, the Recruitment and Employment Confederation (REC) and the accountancy firm KPMG said hiring activity fell in November and wage growth slowed.</p> <a href=\"https://www.theguardian.com/business/2026/dec/07/biggest-uk-employers-jobs-market-slowdown-concerns-economy\">Continue reading...</a>",
-    "matched_keywords": [
-      "Fed",
-      "AI"
-    ],
-    "sentiment_label": "Bearish",
-    "sentiment_score": -0.8074
-  },
-  {
-    "title": "China’s electric vehicle price war is coming to Britain, Geely boss says",
-    "link": "https://www.theguardian.com/business/2026/dec/05/china-electric-vehicle-price-war-coming-to-uk-geely-boss-says",
-    "source": "The Guardian Economics",
-    "published": "2026-12-05T11:00:24+00:00",
-    "summary": "<p>Chinese exporters see UK as attractive because it is one of wealthiest car markets and has not imposed steep tariffs</p><p>New Chinese entrants to the British car market could prompt manufacturers to drop prices, as they export their home country’s brutal electric vehicle price war, according to the UK boss of one brand.</p><p>Michael Yang, the UK managing director of Geely Auto, said he believed newer manufacturers would offer lower-priced models in the UK with “more price competition”.</p> <a href=\"https://www.theguardian.com/business/2026/dec/05/china-electric-vehicle-price-war-coming-to-uk-geely-boss-says\">Continue reading...</a>",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bearish",
-    "sentiment_score": -0.8261
-  },
-  {
-    "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
-    "link": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
-    "source": "CNBC Finance",
-    "published": "2026-12-04T22:49:18+00:00",
-    "summary": "Huang faced tough questions from both sides of the aisle over his relationship with former Megaspeed executive Alice Huang.",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Neutral",
-    "sentiment_score": -0.128
   }
 ]
