@@ -1,5 +1,18 @@
 [
   {
+    "title": "Can we afford to stop growing?",
+    "link": "https://www.theguardian.com/books/2026/dec/13/can-we-afford-to-stop-growing",
+    "source": "The Guardian Economics",
+    "published": "2026-12-13T12:00:03+00:00",
+    "summary": "<p>Whether to embrace economic growth is a question that’s divided the left since the industrial revolution. But without it progressive politics becomes much harder</p><p>This winter, 80% of English house­holds&nbsp;will get £100 off their energy bills. Andy Burnham has promised to prioritise the cost of living, giving ordinary people “breathing space” after the spikes in food, energy and housing costs of the past decade.</p><p>But why is breathing space needed at all? The immediate causes are, of course, oil and gas prices responding to the combined impacts of Russia’s full-scale invasion of Ukraine, and Trump’s Iran war. Zoom out a bit, however, and Britain’s cost of living crisis looks more like a growth crisis: people’s incomes have simply failed to keep pace with inflation, largely stagnating in real terms since the financial crisis.</p> <a href=\"https://www.theguardian.com/books/2026/dec/13/can-we-afford-to-stop-growing\">Continue reading...</a>",
+    "matched_keywords": [
+      "Oil",
+      "AI"
+    ],
+    "sentiment_label": "Bearish",
+    "sentiment_score": -0.6279
+  },
+  {
     "title": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
     "link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
     "source": "MarketWatch Top Stories",
@@ -363,19 +376,5 @@
     ],
     "sentiment_label": "Neutral",
     "sentiment_score": -0.128
-  },
-  {
-    "title": "AI and the power to transform society",
-    "link": "https://www.theguardian.com/technology/2026/dec/04/ai-and-the-power-to-transform-society",
-    "source": "The Guardian Economics",
-    "published": "2026-12-04T17:30:44+00:00",
-    "summary": "<p><strong>Phil Godsiff and Cathy Mulligan </strong>say<strong> </strong>solving the Riemann hypothesis and determining what constitutes a just society are fundamentally different endeavours. Plus letters from <strong>Lewis M Lewin </strong>and <strong>Charles Walker</strong></p><p>Your editorial on artificial intelligence and the Riemann hypothesis (<a href=\"https://www.theguardian.com/commentisfree/2026/nov/27/the-guardian-view-on-ai-and-the-riemann-hypothesis-a-triumph-of-intelligence-a-test-of-democracy\">27 November</a>) rightly raises questions about democracy and the concentration of power. Yet the problem may lie less in the growing intelligence of machines than in a fundamental transformation of our&nbsp;economic system.</p><p>We are witnessing the emergence of an economy in which human knowledge, creativity, relationships and everyday experiences increasingly constitute the raw materials of production. Unlike conventional labour, much of this contribution goes unrecognised and uncompensated. We may be witnessing the transition from a purely capitalist economy to one driven as much by data.</p> <a href=\"https://www.theguardian.com/technology/2026/dec/04/ai-and-the-power-to-transform-society\">Continue reading...</a>",
-    "matched_keywords": [
-      "Mining",
-      "AI",
-      "Artificial Intelligence"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.7605
   }
 ]
