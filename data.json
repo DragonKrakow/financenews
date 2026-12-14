@@ -1,22 +1,23 @@
 [
   {
-    "title": "Investment platform AJ Bell hit by cyber-attack – business live",
-    "link": "https://www.theguardian.com/business/live/2026/dec/14/bp-exits-north-sea-deal-meta-outages-facebook-instagram-whatsapp-latest-news-updates",
+    "title": "White House holds hearing on Lisa Cook as bid to oust Fed governor continues",
+    "link": "https://www.theguardian.com/business/2026/dec/14/white-house-hearing-lisa-cook-firing",
     "source": "The Guardian Economics",
-    "published": "2026-12-14T12:10:38+00:00",
-    "summary": "<p>Rolling coverage of the latest economic and financial news</p><ul><li><p><a href=\"https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia\">Is Meta down? Instagram, Facebook and WhatsApp outage reported by users in US and Australia</a></p></li></ul><p><br /></p><p><strong>Britain’s Co-op, the member-owned group that runs food retail to funerals, has a new chief executive.</strong></p><p>Co-op has appointed Carol Welch as its new CEO. She’s the former UK and Ireland managing director of <strong>Odeon</strong> <strong>Cinemas</strong>, and has also held senior roles at <strong>Costa</strong> <strong>Coffee</strong>, <strong>Associated</strong> <strong>British</strong> <strong>Foods</strong>, <strong>Cadbury</strong> <strong>Schweppes</strong> and <strong>PepsiCo</strong>, as well as CEO of distribution firm <strong>A.F. Blakemore &amp; Son.</strong></p><p>“Carol is an outstanding leader with a proven track record of transforming and growing complex consumer-facing businesses. She combines strong commercial acumen with a deep understanding of the importance of customers, colleagues and communities. Her experience, values and leadership style make her the ideal person to lead the Co-op into its next chapter.”</p> <a href=\"https://www.theguardian.com/business/live/2026/dec/14/bp-exits-north-sea-deal-meta-outages-facebook-instagram-whatsapp-latest-news-updates\">Continue reading...</a>",
+    "published": "2026-12-14T17:21:14+00:00",
+    "summary": "<p>White House continues investigation of Fed governor despite supreme court ruling Trump’s firing of her illegal</p><p>Donald Trump’s battle to oust US Federal Reserve governor Lisa Cook from her seat is continuing Monday, with White House officials conducting a closed-door hearing over whether to move forward with her termination.</p><p>Trump abruptly fired Cook from the Fed’s rate-setting board in 2025, levying allegations of mortgage fraud against her. In June, the US supreme court ruled that Cook’s firing was illegal because the president did not offer her “procedural protections” at the time.</p> <a href=\"https://www.theguardian.com/business/2026/dec/14/white-house-hearing-lisa-cook-firing\">Continue reading...</a>",
     "matched_keywords": [
+      "Fed",
       "AI"
     ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.9442
+    "sentiment_label": "Bearish",
+    "sentiment_score": -0.9495
   },
   {
-    "title": "The quiet period on Anthropic is over. How Wall Street banks are valuing the AI giant.",
+    "title": "The Anthropic post-IPO quiet period is over. Here’s how Wall Street banks are valuing the AI giant.",
     "link": "https://www.marketwatch.com/story/the-quiet-period-on-anthropic-is-over-how-wall-street-banks-are-valuing-the-ai-giant-ce1d67a5?mod=mw_rss_topstories",
     "source": "MarketWatch Top Stories",
-    "published": "2026-12-14T12:07:00+00:00",
-    "summary": "The Wall Street banks that underwrote Anthropic’s stock-market offering are now giving one word of advice now that the post-IPO quiet period is over: buy.",
+    "published": "2026-12-14T16:11:00+00:00",
+    "summary": "The Wall Street banks that underwrote Anthropic’s stock-market offering are giving one word of advice now that the post-IPO quiet period is over: buy.",
     "matched_keywords": [
       "AI"
     ],
@@ -24,28 +25,76 @@
     "sentiment_score": 0.5859
   },
   {
-    "title": "Bill Ackman is steering clear of Nvidia’s stock — and says these three tech giants are much easier to bet on",
-    "link": "https://www.marketwatch.com/story/bill-ackman-is-steering-clear-of-nvidias-stock-and-says-these-three-tech-giants-are-much-easier-to-bet-on-d4c0de1c?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-14T11:15:00+00:00",
-    "summary": "The billionaire hedge fund manager said predicting Nvidia’s gross margin over the next five years is likely to become challenging.",
+    "title": "Investment platform AJ Bell hit by cyber-attack – as it happened",
+    "link": "https://www.theguardian.com/business/live/2026/dec/14/bp-exits-north-sea-deal-meta-outages-facebook-instagram-whatsapp-latest-news-updates",
+    "source": "The Guardian Economics",
+    "published": "2026-12-14T15:28:57+00:00",
+    "summary": "<p>Rolling coverage of the latest economic and financial news</p><ul><li><p><a href=\"https://www.theguardian.com/business/2026/dec/14/aj-bell-investment-platform-cyber-attack-hack-hargreaves-lansdown\"><strong>AJ Bell investment platform says customers’ data accessed in cyber-attack</strong></a></p><p></p></li><li><p><a href=\"https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia\">Is Meta down? Instagram, Facebook and WhatsApp outage reported by users in US and Australia</a></p></li></ul><p><br /></p><p><strong>Britain’s Co-op, the member-owned group that runs food retail to funerals, has a new chief executive.</strong></p><p>Co-op has appointed Carol Welch as its new CEO. She’s the former UK and Ireland managing director of <strong>Odeon</strong> <strong>Cinemas</strong>, and has also held senior roles at <strong>Costa</strong> <strong>Coffee</strong>, <strong>Associated</strong> <strong>British</strong> <strong>Foods</strong>, <strong>Cadbury</strong> <strong>Schweppes</strong> and <strong>PepsiCo</strong>, as well as CEO of distribution firm <strong>A.F. Blakemore &amp; Son.</strong></p><p>“Carol is an outstanding leader with a proven track record of transforming and growing complex consumer-facing businesses. She combines strong commercial acumen with a deep understanding of the importance of customers, colleagues and communities. Her experience, values and leadership style make her the ideal person to lead the Co-op into its next chapter.”</p> <a href=\"https://www.theguardian.com/business/live/2026/dec/14/bp-exits-north-sea-deal-meta-outages-facebook-instagram-whatsapp-latest-news-updates\">Continue reading...</a>",
     "matched_keywords": [
       "AI"
     ],
     "sentiment_label": "Bullish",
-    "sentiment_score": 0.4404
+    "sentiment_score": 0.9442
   },
   {
-    "title": "Morgan Stanley strategist says peak hawkishness is serving up a second ‘fat pitch’ for stocks",
-    "link": "https://www.marketwatch.com/story/morgan-stanley-strategist-says-peak-hawkishness-is-serving-up-a-second-fat-pitch-for-stocks-e6f6bc9e?mod=mw_rss_topstories",
+    "title": "The ‘stunning’ failure of a stroke-prevention drug is rippling across several biopharma stocks",
+    "link": "https://www.marketwatch.com/story/the-stunning-failure-of-a-stroke-prevention-drug-is-rippling-across-several-biopharma-stocks-bf93c94e?mod=mw_rss_topstories",
     "source": "MarketWatch Top Stories",
-    "published": "2026-12-14T11:04:00+00:00",
-    "summary": "Morgan Stanley’s Mike Wilson  thinks he can already see signs, from falling 2-year yields to reserve banking operations, that suggest the top is in for hawkish Fed expectations.",
+    "published": "2026-12-14T15:00:00+00:00",
+    "summary": "Shares of Bristol-Myers Squibb and Johnson & Johnson were down on Monday morning.",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bearish",
+    "sentiment_score": -0.2732
+  },
+  {
+    "title": "Inside Marc Benioff’s race to save Salesforce from existential software doom",
+    "link": "https://www.marketwatch.com/story/inside-marc-benioffs-race-to-save-salesforce-from-existential-software-doom-822cb488?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-14T14:55:00+00:00",
+    "summary": "‘We are bigger and better’: As the AI labs threaten traditional enterprise software, Benioff is reshaping his business.",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bearish",
+    "sentiment_score": -0.2732
+  },
+  {
+    "title": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
+    "link": "https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html",
+    "source": "CNBC Finance",
+    "published": "2026-12-14T14:35:08+00:00",
+    "summary": "JPMorgan global M&amp;A chief Charlie Bouckaert said AI infrastructure spending will likely hit \"maximum velocity\" in 2027 before plateauing as constraints set in.",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Neutral",
+    "sentiment_score": 0.0
+  },
+  {
+    "title": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
+    "link": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
+    "source": "CNBC Finance",
+    "published": "2026-12-14T14:31:33+00:00",
+    "summary": "Musalem spoke Monday to CNBC and voiced a hawkish tone on inflation.",
     "matched_keywords": [
       "Fed"
     ],
     "sentiment_label": "Neutral",
-    "sentiment_score": 0.0516
+    "sentiment_score": 0.0
+  },
+  {
+    "title": "Can Andy Burnham’s 10-year plan fix the cost of living crisis? | Politics Weekly",
+    "link": "https://www.theguardian.com/politics/video/2026/dec/14/can-andy-burnhams-10-year-plan-fix-the-cost-of-living-crisis-politics-weekly",
+    "source": "The Guardian Economics",
+    "published": "2026-12-14T13:09:11+00:00",
+    "summary": "<p>This week Andy Burnham is setting out his 10-year plan, which he hopes can put the country back on track and 'end 40 years of neoliberalism'. What does that really mean, and is it the right thing to do?</p><p></p><p>Kiran Stacey speaks to the economist and journalist Liam Halligan, and the political strategist and director of the Progressive Policy Institute, Claire Ainsley</p> <a href=\"https://www.theguardian.com/politics/video/2026/dec/14/can-andy-burnhams-10-year-plan-fix-the-cost-of-living-crisis-politics-weekly\">Continue reading...</a>",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bearish",
+    "sentiment_score": -0.3939
   },
   {
     "title": "Bank of England expected to raise interest rates for second month in row",
@@ -325,56 +374,5 @@
     ],
     "sentiment_label": "Neutral",
     "sentiment_score": 0.128
-  },
-  {
-    "title": "FTSE 100 hits new all-time high; US trade deficit widens – as it happened",
-    "link": "https://www.theguardian.com/business/live/2026/dec/08/ai-demand-china-trade-surplus-record-high-us-europe-oil-ftse-100-pound-latest-news-updates",
-    "source": "The Guardian Economics",
-    "published": "2026-12-08T15:45:53+00:00",
-    "summary": "<p>Rolling coverage of the latest economic and financial news</p><ul><li><p><a href=\"https://www.theguardian.com/technology/2026/dec/07/ai-is-raising-concerns-over-digital-security-tell-us-how-you-are-responding\">AI is raising concerns over digital security: tell us how you are responding</a></p></li></ul><p><strong>Other European stock indices are also higher this morning, lifting the pan-European Stoxx 600 up 0.45%.</strong></p><p><strong>Dan Coatsworth, </strong>head of markets at<strong> AJ Bell</strong>, says European and Asian markets have a spring in their step:</p><p>“This suggests investors are embracing the festive spirit and not dwelling on the multitude of concerns around AI that have dogged the tech sector in recent months. Whether this positivity is sustained remains an unknown, particularly as futures prices imply another bad day on Wall Street.</p><p>“The FTSE 100 enjoyed broad-based gains, with consumer-facing stocks being the exception. British American Tobacco fell on a disappointing update, while supermarkets fell after Worldpanel data implied sluggish sales volumes in the lead up to Christmas. The prospect of a sharp rise in energy prices next month is likely to be weighing on consumers’ minds and they might be tightening their purse strings in advance.</p> <a href=\"https://www.theguardian.com/business/live/2026/dec/08/ai-demand-china-trade-surplus-record-high-us-europe-oil-ftse-100-pound-latest-news-updates\">Continue reading...</a>",
-    "matched_keywords": [
-      "Oil",
-      "AI"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.7783
-  },
-  {
-    "title": "Grand Theft Auto VI helps drive UK card spending to next level",
-    "link": "https://www.theguardian.com/business/2026/dec/08/grand-theft-auto-vi-uk-card-spending-november-barclays-transactions",
-    "source": "The Guardian Economics",
-    "published": "2026-12-08T06:00:51+00:00",
-    "summary": "<p>Barclays figures show transactions rose 2.6% year on year in November to reach highest level since April last year</p><p>Britain’s retailers have reported a sales increase driven by <a href=\"https://www.theguardian.com/games/2026/nov/18/grand-theft-auto-vi-gta-6-review-playstation-rockstar\">Grand Theft Auto VI</a> after card spending rose to the highest level for more than a year and a half in November.</p><p>In a snapshot of the Black Friday promotional period, figures from Barclays showed card transactions rose 2.6% year on year, up from 2.3% in October, to reach the highest level since April 2025.</p> <a href=\"https://www.theguardian.com/business/2026/dec/08/grand-theft-auto-vi-uk-card-spending-november-barclays-transactions\">Continue reading...</a>",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.7964
-  },
-  {
-    "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
-    "link": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
-    "source": "CNBC Finance",
-    "published": "2026-12-07T20:42:19+00:00",
-    "summary": "Raising rates might be the easiest decision the Fed will have to make for a while.",
-    "matched_keywords": [
-      "Fed",
-      "AI"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.8591
-  },
-  {
-    "title": "Tesla and SpaceX’s shares both fall after Elon Musk’s planned mega-merger collapses – as it happened",
-    "link": "https://www.theguardian.com/business/live/2026/dec/07/uk-housing-market-subdued-prices-rise-lloyds-stock-markets-ftse-pound-latest-news-updates",
-    "source": "The Guardian Economics",
-    "published": "2026-12-07T15:04:32+00:00",
-    "summary": "<p>Car manufacturer and Space/AI company drop talks about a business combination</p><ul><li><p><a href=\"https://www.theguardian.com/technology/2026/dec/07/ai-is-raising-concerns-over-digital-security-tell-us-how-you-are-responding\"><strong>AI is raising concerns over digital security: tell us how you are responding</strong></a></p></li></ul><p><strong>The new 23-hour trading window for US stocks is proving painful for Nvidia.</strong></p><p>Shares in the chipmaking giant are down 1.3% at $136.98, as the initial rally following the reappointment of CEO <strong>Jensen</strong> <strong>Huang</strong> continues to unwind</p><p>“We have taken urgent security measures to prevent further damage and, in accordance with applicable laws and regulations, have reported the incident to the Korea Internet &amp; Security Agency (KISA). We are also separately notifying affected customers of the data exposure.”</p> <a href=\"https://www.theguardian.com/business/live/2026/dec/07/uk-housing-market-subdued-prices-rise-lloyds-stock-markets-ftse-pound-latest-news-updates\">Continue reading...</a>",
-    "matched_keywords": [
-      "Regulation",
-      "AI"
-    ],
-    "sentiment_label": "Neutral",
-    "sentiment_score": -0.1779
   }
 ]
