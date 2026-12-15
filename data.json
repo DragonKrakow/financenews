@@ -1,28 +1,100 @@
 [
   {
-    "title": "White House holds hearing on Lisa Cook as bid to oust Fed governor continues",
+    "title": "Why Oracle’s earnings beat could bring good news for the AI trade",
+    "link": "https://www.marketwatch.com/story/why-oracles-earnings-beat-could-bring-good-news-for-the-ai-trade-43988288?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-15T00:07:00+00:00",
+    "summary": "Oracle’s second-quarter results showed investors that the company is executing quickly on building and bringing data centers online",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.4404
+  },
+  {
+    "title": "Coalition of 24 states seek to halt federal regulator’s prediction market rule",
+    "link": "https://www.cnbc.com/2026/12/14/24-states-challenge-cftcs-prediction-market-rule.html",
+    "source": "CNBC Finance",
+    "published": "2026-12-15T00:06:26+00:00",
+    "summary": "It comes after the Commodity Futures Trading Commission finalized a rule related to prediction markets earlier this month.",
+    "matched_keywords": [
+      "Fed"
+    ],
+    "sentiment_label": "Neutral",
+    "sentiment_score": 0.0
+  },
+  {
+    "title": "What really makes people happy? After analysing 1m data points, these researchers think they know",
+    "link": "https://www.theguardian.com/environment/2026/dec/14/what-makes-people-happy-research",
+    "source": "The Guardian Economics",
+    "published": "2026-12-14T23:30:04+00:00",
+    "summary": "<p>By prioritising human needs rather than economic growth, countries can increase wellbeing, Lausanne team say</p><p>Lea Tamberg was 19 when she read The Limits to Growth, a seminal 1972 report by the Club of Rome thinktank that found the Earth could not sustain present rates of economic and population growth past 2100.</p><p>It set her off on an intellectual quest. How could we guarantee a good standard of living for all, without trashing the environment?</p> <a href=\"https://www.theguardian.com/environment/2026/dec/14/what-makes-people-happy-research\">Continue reading...</a>",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.9667
+  },
+  {
+    "title": "A new Social Security proposal would raise taxes — but also benefits for the ‘most vulnerable’",
+    "link": "https://www.marketwatch.com/story/a-new-social-security-proposal-would-raise-taxes-but-also-benefits-for-the-most-vulnerable-ce97e2b9?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-14T22:12:00+00:00",
+    "summary": "Sen. Jeff Merkley’s proposal could extend program’s solvency another 50 years, one analysis says",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.6652
+  },
+  {
+    "title": "Boeing’s turnaround hits turbulence as an engine fix threatens cash-flow ramp",
+    "link": "https://www.marketwatch.com/story/boeings-turnaround-hits-turbulence-as-an-engine-fix-threatens-cash-flow-ramp-30984bb0?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-14T21:39:00+00:00",
+    "summary": "Fresh production delays are in stock for Boeing, this time impacting a new model of one of its most storied, and massive, airplanes.",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Neutral",
+    "sentiment_score": -0.0772
+  },
+  {
+    "title": "Oracle’s shares jump after earnings beat and new cloud deals",
+    "link": "https://www.marketwatch.com/story/oracles-shares-jump-after-earnings-beat-and-new-cloud-deals-4f4eb981?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-14T21:30:00+00:00",
+    "summary": "New cloud contracts with Google and Meta are giving investors confidence in Oracle’s AI push",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.7845
+  },
+  {
+    "title": "Storks and kingfishers to feature on redesigned euro banknotes",
+    "link": "https://www.theguardian.com/environment/2026/dec/14/storks-kingfishers-european-wildlife-redesigned-new-euro-banknotes",
+    "source": "The Guardian Economics",
+    "published": "2026-12-14T18:13:02+00:00",
+    "summary": "<p>Wildlife-themed design wins European Central Bank contest, with new notes expected by 2031</p><p>White storks, kingfishers and northern gannets soaring over European waterways will grace new euro banknotes expected to enter into circulation by 2031, after a wildlife-themed design won a contest organised by the European Central Bank.</p><p>The design – which features birds and rivers on one side of the notes and the buildings of the EU’s main political, legal and financial institutions on the other – was the “overwhelming choice” of the almost 10 million people who took part in a survey, the ECB’s president, Christine Lagarde, said on Monday.</p> <a href=\"https://www.theguardian.com/environment/2026/dec/14/storks-kingfishers-european-wildlife-redesigned-new-euro-banknotes\">Continue reading...</a>",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.8934
+  },
+  {
+    "title": "White House holds hearing on Lisa Cook in latest effort to oust Fed governor",
     "link": "https://www.theguardian.com/business/2026/dec/14/white-house-hearing-lisa-cook-firing",
     "source": "The Guardian Economics",
     "published": "2026-12-14T17:21:14+00:00",
-    "summary": "<p>White House continues investigation of Fed governor despite supreme court ruling Trump’s firing of her illegal</p><p>Donald Trump’s battle to oust US Federal Reserve governor Lisa Cook from her seat is continuing Monday, with White House officials conducting a closed-door hearing over whether to move forward with her termination.</p><p>Trump abruptly fired Cook from the Fed’s rate-setting board in 2025, levying allegations of mortgage fraud against her. In June, the US supreme court ruled that Cook’s firing was illegal because the president did not offer her “procedural protections” at the time.</p> <a href=\"https://www.theguardian.com/business/2026/dec/14/white-house-hearing-lisa-cook-firing\">Continue reading...</a>",
+    "summary": "<p>White House continues investigation of Fed governor despite supreme court ruling Trump’s firing of her illegal</p><p>Donald Trump’s battle to oust the US Federal Reserve governor Lisa Cook from her seat continued on Monday, with White House officials conducting a closed-door hearing over whether to move forward with her termination.</p><p>Trump abruptly fired Cook from the Fed’s rate-setting board in 2025, leveling allegations of mortgage fraud against her. In June, the US supreme court ruled that Cook’s firing was illegal because the president did not offer her “procedural protections” at the time.</p> <a href=\"https://www.theguardian.com/business/2026/dec/14/white-house-hearing-lisa-cook-firing\">Continue reading...</a>",
     "matched_keywords": [
       "Fed",
       "AI"
     ],
     "sentiment_label": "Bearish",
     "sentiment_score": -0.9495
-  },
-  {
-    "title": "The Anthropic post-IPO quiet period is over. Here’s how Wall Street banks are valuing the AI giant.",
-    "link": "https://www.marketwatch.com/story/the-quiet-period-on-anthropic-is-over-how-wall-street-banks-are-valuing-the-ai-giant-ce1d67a5?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-14T16:11:00+00:00",
-    "summary": "The Wall Street banks that underwrote Anthropic’s stock-market offering are giving one word of advice now that the post-IPO quiet period is over: buy.",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.5859
   },
   {
     "title": "Investment platform AJ Bell hit by cyber-attack – as it happened",
@@ -35,30 +107,6 @@
     ],
     "sentiment_label": "Bullish",
     "sentiment_score": 0.9442
-  },
-  {
-    "title": "The ‘stunning’ failure of a stroke-prevention drug is rippling across several biopharma stocks",
-    "link": "https://www.marketwatch.com/story/the-stunning-failure-of-a-stroke-prevention-drug-is-rippling-across-several-biopharma-stocks-bf93c94e?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-14T15:00:00+00:00",
-    "summary": "Shares of Bristol-Myers Squibb and Johnson & Johnson were down on Monday morning.",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bearish",
-    "sentiment_score": -0.2732
-  },
-  {
-    "title": "Inside Marc Benioff’s race to save Salesforce from existential software doom",
-    "link": "https://www.marketwatch.com/story/inside-marc-benioffs-race-to-save-salesforce-from-existential-software-doom-822cb488?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-14T14:55:00+00:00",
-    "summary": "‘We are bigger and better’: As the AI labs threaten traditional enterprise software, Benioff is reshaping his business.",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bearish",
-    "sentiment_score": -0.2732
   },
   {
     "title": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
@@ -323,56 +371,5 @@
     ],
     "sentiment_label": "Bullish",
     "sentiment_score": 0.7184
-  },
-  {
-    "title": "Trump aide Natalie Harp ‘emailed Fed officials urging them to cut interest rates’",
-    "link": "https://www.theguardian.com/business/2026/dec/09/trump-aide-emailed-fed-officials-interest-rates-natalie-harp",
-    "source": "The Guardian Economics",
-    "published": "2026-12-09T11:06:49+00:00",
-    "summary": "<p>Reports say Harp contacted members of central bank’s board days before vote that is expected to raise rates</p><p>An aide to Donald Trump wrote to Federal Reserve officials urging them to cut interest rates days before the central bank was due to vote on borrowing costs, according to reports.</p><p>Natalie Harp, <a href=\"https://www.theguardian.com/us-news/2026/aug/19/natalie-harp-trump-aide\">the US president’s executive assistant</a>, emailed members of the Federal Reserve’s board over the weekend, according to CNBC.</p> <a href=\"https://www.theguardian.com/business/2026/dec/09/trump-aide-emailed-fed-officials-interest-rates-natalie-harp\">Continue reading...</a>",
-    "matched_keywords": [
-      "Interest Rates",
-      "Fed",
-      "AI"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.4215
-  },
-  {
-    "title": "One job for every £13m: analysis raises questions over local benefits of datacentre investment",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/09/analysis-questions-local-benefits-datacentre-investment-scotland",
-    "source": "The Guardian Economics",
-    "published": "2026-12-09T06:00:05+00:00",
-    "summary": "<p>Figures from Scottish Enterprise report estimate £43.8bn of investment would create just 3,240 full-time jobs by 2040</p><p>Just one direct full-time job will be created for every £13m of investment in hyperscale datacentres by 2040, newly unearthed analysis by Scotland’s national economic development agency indicates.</p><p>The analysis of a previously unseen Scottish Enterprise impact evaluation from 2025 raises fresh questions about the direct local benefit from artificial intelligence infrastructure, as the Scottish government launched a 26-week consultation on its proposed definition of <a href=\"https://www.gov.scot/publications/scotlands-national-data-centre-framework/\">a green datacentre</a>.</p> <a href=\"https://www.theguardian.com/uk-news/2026/dec/09/analysis-questions-local-benefits-datacentre-investment-scotland\">Continue reading...</a>",
-    "matched_keywords": [
-      "AI",
-      "Artificial Intelligence"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.9274
-  },
-  {
-    "title": "Kalshi wants the Supreme Court to punt on sports prediction markets case",
-    "link": "https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html",
-    "source": "CNBC Finance",
-    "published": "2026-12-08T17:01:51+00:00",
-    "summary": "The event contract platform said in a brief on Monday that lower courts need to reconsider previous decisions based on new rules from regulators.",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.34
-  },
-  {
-    "title": "Kalshi and Wall Street are building sports indexes, claiming that hedging helps manage risk",
-    "link": "https://www.cnbc.com/2026/12/08/sports-indexes-kalshi-cme-nba.html",
-    "source": "CNBC Finance",
-    "published": "2026-12-08T16:48:19+00:00",
-    "summary": "Kalshi and S&amp;P are building indexes tied to the 30 NBA teams, while the CME is also expanding  sports futures offerings.",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Neutral",
-    "sentiment_score": 0.128
   }
 ]
