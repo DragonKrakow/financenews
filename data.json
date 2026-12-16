@@ -1,28 +1,91 @@
 [
   {
-    "title": "Why there is still time for a Santa Claus rally despite an 11% S&P 500 pullback, according to this veteran strategist",
-    "link": "https://www.marketwatch.com/story/why-there-is-still-time-for-a-santa-claus-rally-despite-an-11-s-p-500-pullback-according-to-this-veteran-strategist-a70e86b8?mod=mw_rss_topstories",
+    "title": "How AI helped us plan a trip to Italy on our Social Security budget — and save hundreds of dollars",
+    "link": "https://www.marketwatch.com/story/how-ai-helped-us-plan-a-trip-to-italy-on-our-social-security-budget-and-save-hundreds-of-dollars-e9d73e0d?mod=mw_rss_topstories",
     "source": "MarketWatch Top Stories",
-    "published": "2026-12-16T10:28:00+00:00",
-    "summary": "Traders’ worries regarding the artificial-intelligence trade and a hawkish Federal Reserve are overstated, according to Yardeni Research.",
+    "published": "2026-12-16T18:04:00+00:00",
+    "summary": "Using AI to hammer out accommodations, transportation, activities, tours and restaurants.",
     "matched_keywords": [
+      "AI",
+      "Transport"
+    ],
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.6808
+  },
+  {
+    "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
+    "link": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
+    "source": "CNBC Finance",
+    "published": "2026-12-16T18:01:01+00:00",
+    "summary": "Two bank ETFs fell for 12 straight sessions through Tuesday’s close as investors weighed a flattening Treasury yield curve and cybersecurity risks.",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bearish",
+    "sentiment_score": -0.624
+  },
+  {
+    "title": "US homebuilders’ confidence falls to 15-year low in warning for 2027 economy",
+    "link": "https://www.theguardian.com/business/2026/dec/16/us-homebuilders-confidence-falls",
+    "source": "The Guardian Economics",
+    "published": "2026-12-16T17:28:12+00:00",
+    "summary": "<p>NAHB says confidence is at lowest level since December 2011 due to ‘high mortgage rates and economic uncertainty’ </p><p>US homebuilder sentiment reached its 15-year low in December, missing analysts’ expectations, despite the dip in mortgage interest rates. The National Association of Home ‌Builders/Wells Fargo Housing Market Index released on Wednesday showed builder confidence falling one point to 24 this month, the lowest level since December 2011.</p><p>Analysts had forecast the index would remain unchanged ​at 25. The scale runs from 0 to 100, with 50 as the neutral threshold that signals negative conditions. A year ago, in December 2025, the index stood at 39.</p> <a href=\"https://www.theguardian.com/business/2026/dec/16/us-homebuilders-confidence-falls\">Continue reading...</a>",
+    "matched_keywords": [
+      "Interest Rates",
+      "AI"
+    ],
+    "sentiment_label": "Bearish",
+    "sentiment_score": -0.4588
+  },
+  {
+    "title": "Micron’s stock pops as the company reveals an $8.5 billion chip deal with Apple",
+    "link": "https://www.marketwatch.com/story/microns-stock-zooms-higher-as-the-company-reveals-an-8-5-billion-chip-deal-with-apple-1fe7bc7a?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-16T16:54:00+00:00",
+    "summary": "The iPhone maker has said that rising memory-chip costs have weighed on profitability.",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.2732
+  },
+  {
+    "title": "Fed rate hikes may not quickly bring down inflation — and could damage the economy instead",
+    "link": "https://www.marketwatch.com/story/fed-rate-hikes-may-not-quickly-bring-down-inflation-and-could-damage-the-economy-instead-6c5a892a?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-16T16:42:00+00:00",
+    "summary": "The policy cannot act on the supply factors — military conflicts, trade wars, resource shortages — behind inflationary pressures.",
+    "matched_keywords": [
+      "Trade War",
       "Fed"
     ],
     "sentiment_label": "Bearish",
-    "sentiment_score": -0.4215
+    "sentiment_score": -0.9062
   },
   {
-    "title": "The 2027 market surprises that could catch investors off guard: $50 oil, surging silver and a Japanese bond boom",
-    "link": "https://www.marketwatch.com/story/the-2027-market-surprises-that-could-catch-investors-off-guard-50-oil-surging-silver-and-a-japanese-bond-boom-685d7084?mod=mw_rss_topstories",
+    "title": "Salesforce’s stock could trail its rivals as AI worries turn into financial reality, analyst warns",
+    "link": "https://www.marketwatch.com/story/salesforces-stock-could-trail-its-rivals-as-ai-worries-turn-into-financial-reality-analyst-warns-f7a1cb55?mod=mw_rss_topstories",
     "source": "MarketWatch Top Stories",
-    "published": "2026-12-16T10:11:00+00:00",
-    "summary": "With the unpredictability of geopolitics and markets’ reaction to them in mind, Indosuez Wealth Management outlined a list of potential surprises that might wrongfoot investors in 2027.",
+    "published": "2026-12-16T16:41:00+00:00",
+    "summary": "An analyst worries that IT teams could shift budget dollars away from Salesforce as they look to fund AI investments and meet growing cybersecurity needs.",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bearish",
+    "sentiment_score": -0.6486
+  },
+  {
+    "title": "Let’s take a look back at the disastrous economic year that was – what horrors loom on the horizon in 2027? | Greg Jericho",
+    "link": "https://www.theguardian.com/business/grogonomics/2026/dec/17/australia-economy-2026-2027-rba-inflation-oil-ai-boom-unemployment",
+    "source": "The Guardian Economics",
+    "published": "2026-12-16T14:00:42+00:00",
+    "summary": "<p>The past 12 months were prosperous and highly profitable – if you’re a fossil fuel company</p><p>\n <br />\n As we leave 2026 behind us, let us look back at the economic stories of the year.\n</p><p>Aside from causing human destruction and tragedy, the Israel and US attack on Iran sent oil prices soaring 60% in less than a month:</p> <a href=\"https://www.theguardian.com/business/grogonomics/2026/dec/17/australia-economy-2026-2027-rba-inflation-oil-ai-boom-unemployment\">Continue reading...</a>",
     "matched_keywords": [
       "Oil",
-      "Silver"
+      "AI"
     ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.7184
+    "sentiment_label": "Bearish",
+    "sentiment_score": -0.9393
   },
   {
     "title": "Burnham’s growth plans implausible without Heathrow expansion, says ex-NatWest chair",
@@ -35,21 +98,6 @@
     ],
     "sentiment_label": "Neutral",
     "sentiment_score": -0.0258
-  },
-  {
-    "title": "Did New York Fed President John Williams just tip the central bank’s hand? Goldman Sachs thinks so.",
-    "link": "https://www.marketwatch.com/story/did-new-york-fed-president-john-williams-just-tip-the-central-banks-hand-goldman-sachs-thinks-so-865311a8?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-16T09:23:00+00:00",
-    "summary": "The Goldman Sachs economics team stood nearly alone among its Wall Street rivals in insisting the Federal Reserve would raise interest rates just once more next year, even as the central bank’s own members projected two or possibly three more increases.",
-    "matched_keywords": [
-      "Interest Rates",
-      "Fed",
-      "Gold",
-      "AI"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.6369
   },
   {
     "title": "UK inflation holds at 3.6% despite pressure from fuel and energy prices",
@@ -324,58 +372,5 @@
     ],
     "sentiment_label": "Bearish",
     "sentiment_score": -0.6369
-  },
-  {
-    "title": "Hargreaves Lansdown may face class action over cyber-attack; markets hit by AI and rate rise fears – as it happened",
-    "link": "https://www.theguardian.com/business/live/2026/dec/11/uk-gdp-economy-october-stock-markets-ai-latest-news-updates",
-    "source": "The Guardian Economics",
-    "published": "2026-12-11T15:17:55+00:00",
-    "summary": "<p>UK GDP unchanged in October, while hopes of Iran war de-escalation have pushed Brent crude down to $87 a barrel</p><ul><li><p><strong>Full story: </strong><a href=\"https://www.theguardian.com/business/2026/dec/11/uk-economy-stalled-october-higher-energy-costs\"><strong>UK economy stalled in October as consumers faced higher energy costs</strong></a></p><p></p></li><li><p><a href=\"https://www.theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise\">US stocks tumble amid fears over AI overspending and higher interest rates</a></p></li></ul><p><br /></p><p><strong>The oil price has dropped to its lowest level since late August, as hopes of de-escalation in the Iran conflict rise.</strong></p><p>Two factors have pushed down the cost of oil – the ousting of <strong>Benjamin Netanyahu </strong>as Israel’s prime minister, and a new push by US politicians to end the war.</p> <a href=\"https://www.theguardian.com/business/live/2026/dec/11/uk-gdp-economy-october-stock-markets-ai-latest-news-updates\">Continue reading...</a>",
-    "matched_keywords": [
-      "Interest Rates",
-      "Oil",
-      "AI"
-    ],
-    "sentiment_label": "Bearish",
-    "sentiment_score": -0.8481
-  },
-  {
-    "title": "AI is about to bestow income inequality we’ve never seen before",
-    "link": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
-    "source": "The Guardian Economics",
-    "published": "2026-12-11T11:00:04+00:00",
-    "summary": "<p>It’s becoming apparent that the distribution of income in the AI era will be shaped in a battle of workers v machines</p><p>Are Americans ready for the wave of inequality that is about to overcome them?</p><p>The burst in income inequality that artificial intelligence is about to bestow on the economy will not look like the inequality we have come to know so well, between different ends of the labor market. While it is early to fully grasp how AI will affect different sets of workers, it’s becoming apparent that the distribution of income in our new era will be shaped in a battle between workers and machines.</p><p>Eduardo Porter is a journalist focused on economics and politics. He writes the newsletter <a href=\"https://eduardoelreportero.substack.com/\">Being There</a> on Substack</p> <a href=\"https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy\">Continue reading...</a>",
-    "matched_keywords": [
-      "AI",
-      "Artificial Intelligence"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.562
-  },
-  {
-    "title": "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war",
-    "link": "https://www.theguardian.com/business/2026/dec/11/oil-prices-drop-iran-war-stock-markets-us-interest-rates",
-    "source": "The Guardian Economics",
-    "published": "2026-12-11T10:10:35+00:00",
-    "summary": "<p>Global stock markets fall over fears US will continue to raise interest rates</p><p>Oil prices fell to their lowest level since August on hopes of a de-escalation of the Iran conflict, after a new push by US politicians and the ousting of Benjamin Netanyahu as Israel’s prime minister.</p><p>The US House of Representatives approved a resolution on Thursday <a href=\"https://www.theguardian.com/us-news/2026/dec/10/us-house-passes-fourth-war-powers-resolution\">for a fourth time</a> seeking to stop the US-Israeli war on Iran unless Congress authorises hostilities.</p> <a href=\"https://www.theguardian.com/business/2026/dec/11/oil-prices-drop-iran-war-stock-markets-us-interest-rates\">Continue reading...</a>",
-    "matched_keywords": [
-      "Interest Rates",
-      "Oil",
-      "AI"
-    ],
-    "sentiment_label": "Bearish",
-    "sentiment_score": -0.875
-  },
-  {
-    "title": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
-    "link": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html",
-    "source": "CNBC Finance",
-    "published": "2026-12-11T01:35:49+00:00",
-    "summary": "As of Thursday, no Chinese AI model made the top 10 list on rankings from Artificial Analysis, which runs an industry intelligence benchmark.",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Neutral",
-    "sentiment_score": -0.128
   }
 ]
