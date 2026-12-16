@@ -1,15 +1,52 @@
 [
   {
-    "title": "Trump talks up nuclear fusion’s ‘tremendous potential’ a day after Trump Media shareholders OK fusion-company merger",
+    "title": "Rand Paul’s new proposal: No Social Security for the children of rich people",
+    "link": "https://www.marketwatch.com/story/rand-pauls-new-proposal-no-social-security-for-the-children-of-rich-people-a6220556?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-15T21:44:00+00:00",
+    "summary": "The Kentucky senator said some children, such as those from low-income households or who have disabilities, would be exempt.",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Neutral",
+    "sentiment_score": 0.1935
+  },
+  {
+    "title": "Trump talks up fusion’s ‘tremendous potential’ a day after Trump Media shareholders OK fusion-company merger",
     "link": "https://www.marketwatch.com/story/trump-talks-up-nuclear-fusions-tremendous-potential-a-day-after-trump-media-shareholders-ok-fusion-company-merger-0d5f6af8?mod=mw_rss_topstories",
     "source": "MarketWatch Top Stories",
-    "published": "2026-12-15T17:52:00+00:00",
+    "published": "2026-12-15T21:24:00+00:00",
     "summary": "In a discussion with the president, Energy Secretary Chris Wright said the fusion industry is “going to be huge.”",
     "matched_keywords": [
       "AI"
     ],
     "sentiment_label": "Bullish",
     "sentiment_score": 0.6166
+  },
+  {
+    "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
+    "link": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
+    "source": "CNBC Finance",
+    "published": "2026-12-15T20:34:26+00:00",
+    "summary": "Williams expressed confidence that inflation will continue to drift lower, but sees the central bank needing to continue to hike.",
+    "matched_keywords": [
+      "Fed",
+      "AI"
+    ],
+    "sentiment_label": "Neutral",
+    "sentiment_score": 0.1406
+  },
+  {
+    "title": "The Guardian view on Andy Burnham’s 10-year plan: taking back control of the cost of living | Editorial",
+    "link": "https://www.theguardian.com/commentisfree/2026/dec/15/the-guardian-view-on-andy-burnhams-10-year-plan-taking-back-control-of-the-cost-of-living",
+    "source": "The Guardian Economics",
+    "published": "2026-12-15T18:30:09+00:00",
+    "summary": "<p>Since the pandemic, water and energy bills have risen nearly twice as fast as wages. Isabella Weber explains why governments needn’t be powerless</p><p>Ahead of this week’s publication of Andy Burnham’s 10-year plan, the BBC <a href=\"https://www.bbc.co.uk/iplayer/episode/m0035xwg/political-thinking-with-nick-robinson-series-3-andy-burnham\">asked</a> him which sectors needed to be publicly controlled. Energy, water, housing, care, buses and rail, he replied. That was revealing. Since the eve of the pandemic, <a href=\"https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/earningsandworkinghours/timeseries/kai7/lms\">average wages</a> have risen by 39%. But <a href=\"https://www.ons.gov.uk/economy/inflationandpriceindices/timeseries/l7fz/mm23\">bus and coach fares</a> have risen by more than half, as have <a href=\"https://www.ons.gov.uk/economy/inflationandpriceindices/timeseries/l7j8/mm23\">residential care</a> charges, while <a href=\"https://www.ons.gov.uk/economy/inflationandpriceindices/timeseries/d7dr/mm23\">water</a> and <a href=\"https://www.ons.gov.uk/economy/inflationandpriceindices/timeseries/d7ch/mm23\">energy bills</a> have gone up by about 70%. What do these services have in common? All are necessities. All have been largely privatised. All have clearly risen in price faster than wages since the pandemic.</p><p>What then might Mr Burnham mean by public control? The latest book by Isabella Weber, <a href=\"https://www.penguin.co.uk/books/476377/anti-fascist-economics-by-weber-isabella/9780241796757\">Anti-Fascist Economics</a>, offers an answer. Prof Weber argued during the <a href=\"https://www.theguardian.com/business/commentisfree/2021/dec/29/inflation-price-controls-time-we-use-it\">pandemic</a> that interest rate rises wouldn’t curb inflation driven by supply bottlenecks and profiteering. She instead proposed targeted, temporary price controls. What seemed <a href=\"https://www.newyorker.com/news/persons-of-interest/what-if-were-thinking-about-inflation-all-wrong\">heretical</a> became <a href=\"https://www.theguardian.com/business/2026/oct/16/isabella-weber-anti-fascist-economics\">acceptable</a>. Notably, the interest rate cure made housing dearer. Since 2022, UK <a href=\"https://www.ons.gov.uk/economy/inflationandpriceindices/timeseries/kyhj/mm23\">rents</a> and <a href=\"https://www.ons.gov.uk/economy/inflationandpriceindices/timeseries/dobq\">mortgage costs</a> have outpaced wages.</p> <a href=\"https://www.theguardian.com/commentisfree/2026/dec/15/the-guardian-view-on-andy-burnhams-10-year-plan-taking-back-control-of-the-cost-of-living\">Continue reading...</a>",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.9211
   },
   {
     "title": "Trump’s side hustles turn G20 into deal-making bazaar focused on US interests",
@@ -22,43 +59,6 @@
     ],
     "sentiment_label": "Bullish",
     "sentiment_score": 0.7845
-  },
-  {
-    "title": "Broadcom’s stock is this analyst’s top chip pick as Anthropic and OpenAI spend enormous amounts",
-    "link": "https://www.marketwatch.com/story/broadcoms-stock-is-this-analysts-top-chip-pick-as-anthropic-and-openai-spend-enormous-amounts-b2405818?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-15T15:28:00+00:00",
-    "summary": "Investors are worried about future AI spending, but one analyst sees Broadcom being sustained by two major customers",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Neutral",
-    "sentiment_score": -0.0516
-  },
-  {
-    "title": "Why Oracle’s earnings beat could bring good news for the AI trade",
-    "link": "https://www.marketwatch.com/story/why-oracles-earnings-beat-could-bring-good-news-for-the-ai-trade-43988288?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-15T15:23:00+00:00",
-    "summary": "Oracle’s second-quarter results showed investors that the company is executing quickly on building and bringing data centers online",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.4404
-  },
-  {
-    "title": "Nvidia reportedly gives Amazon extra time to pay billions for chips — testing the AI boom",
-    "link": "https://www.marketwatch.com/story/nvidia-reportedly-gives-amazon-extra-time-to-pay-billions-for-ai-chips-testing-the-ai-boom-0b94a813?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-15T15:22:00+00:00",
-    "summary": "The chip giant gave Amazon 364 days to pay for deliveries of its graphics processing units, according to a published report.",
-    "matched_keywords": [
-      "Chips",
-      "AI"
-    ],
-    "sentiment_label": "Neutral",
-    "sentiment_score": 0.1531
   },
   {
     "title": "UK motor finance compensation scheme abandoned in ‘absolute shambles’ after watchdog’s data errors – as it happened",
@@ -77,7 +77,7 @@
     "link": "https://www.theguardian.com/business/2026/dec/15/uk-wage-growth-unemployment-interest-rates",
     "source": "The Guardian Economics",
     "published": "2026-12-15T08:24:26+00:00",
-    "summary": "<p>Data comes in week Bank of England is expected to raise interest rates to combat rising inflation</p><ul><li><p><a href=\"https://www.theguardian.com/business/live/2026/dec/15/uk-unemployment-rises-real-wages-stagnate-stock-markets-motor-finance-scheme-latest-news-updates\">Business live – latest updates</a></p></li></ul><p>Wage growth after inflation has ground to a halt and unemployment has risen, underlining the tough winter ahead for the UK’s consumers, according to the latest official snapshot of the jobs market.</p><p>Figures from the Office for National Statistics (ONS) show average growth in total earnings, including bonuses, fell to 3.3% in the three months to October, down from 3.6% in the three months to September.</p> <a href=\"https://www.theguardian.com/business/2026/dec/15/uk-wage-growth-unemployment-interest-rates\">Continue reading...</a>",
+    "summary": "<p>Data comes in week Bank of England is expected to raise interest rates to combat rising inflation</p><p>Wage growth after inflation has ground to a halt and unemployment has risen, underlining the tough winter ahead for the UK’s consumers, according to the latest official snapshot of the jobs market.</p><p>Figures from the Office for National Statistics (ONS) show average growth in total earnings, including bonuses, fell to 3.3% in the three months to October, down from 3.6% in the three months to September.</p> <a href=\"https://www.theguardian.com/business/2026/dec/15/uk-wage-growth-unemployment-interest-rates\">Continue reading...</a>",
     "matched_keywords": [
       "Interest Rates",
       "AI"
