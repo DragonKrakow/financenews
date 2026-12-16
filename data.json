@@ -1,5 +1,30 @@
 [
   {
+    "title": "Burnham’s growth plans implausible without Heathrow expansion, says ex-NatWest chair",
+    "link": "https://www.theguardian.com/business/2026/dec/16/burnham-growth-plan-implausible-without-heathrow-expansion-says-city-grandee",
+    "source": "The Guardian Economics",
+    "published": "2026-12-16T06:00:30+00:00",
+    "summary": "<p>Exclusive: Sir Howard Davies urges PM to ‘grip these big infrastructure things’ and bring down welfare spending</p><p>Andy Burnham’s growth agenda risks being undermined if he delays welfare reform and fails to press ahead with a third runway at Heathrow, according to the City grandee who previously advised the government on the airport’s expansion.</p><p>As the prime minister prepares to set out his 10-year plan on Thursday, <a href=\"https://www.theguardian.com/business/2022/may/21/natwests-sir-howard-davies-im-quite-pessimistic-brexit-was-a-significant-mistake\">Sir Howard Davies</a> urged him to back the construction of a third runway at the UK’s biggest airport.</p> <a href=\"https://www.theguardian.com/business/2026/dec/16/burnham-growth-plan-implausible-without-heathrow-expansion-says-city-grandee\">Continue reading...</a>",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Neutral",
+    "sentiment_score": -0.0258
+  },
+  {
+    "title": "As aggressive AI tech threatens to hack global systems, is the worst yet to come – and can we stop it?",
+    "link": "https://www.theguardian.com/technology/2026/dec/16/ai-hacking-australia-cyber-attacks-explained",
+    "source": "The Guardian Economics",
+    "published": "2026-12-16T03:48:29+00:00",
+    "summary": "<p>While dozens of Australian companies have suffered cyber-attacks, developing threats to encryption technology could pose an even bigger risk</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>The unprecedented scale of cyber breaches in the last fortnight has left the data of millions of people exposed, with Woolworths’ online services still down a week after its second reported hack this month.</p><p>As disruptive as the incidents have been, industry and experts are warning the current outages may pale in comparison with the security turmoil posed by developing threats to encryption technology, which could unlock previously inaccessible data, such as credit card details.</p> <a href=\"https://www.theguardian.com/technology/2026/dec/16/ai-hacking-australia-cyber-attacks-explained\">Continue reading...</a>",
+    "matched_keywords": [
+      "Oil",
+      "AI"
+    ],
+    "sentiment_label": "Bearish",
+    "sentiment_score": -0.9654
+  },
+  {
     "title": "Rand Paul’s new proposal: No Social Security for the children of rich people",
     "link": "https://www.marketwatch.com/story/rand-pauls-new-proposal-no-social-security-for-the-children-of-rich-people-a6220556?mod=mw_rss_topstories",
     "source": "MarketWatch Top Stories",
@@ -334,31 +359,6 @@
     ],
     "sentiment_label": "Neutral",
     "sentiment_score": -0.128
-  },
-  {
-    "title": "Healey refuses to pledge public sector pay rises in line with inflation next year",
-    "link": "https://www.theguardian.com/politics/2026/dec/10/healey-refuses-to-pledge-public-sector-pay-rises-in-line-with-inflation-next-year",
-    "source": "The Guardian Economics",
-    "published": "2026-12-10T23:21:48+00:00",
-    "summary": "<p>Chancellor says he is confident of beating growth forecasts but there will be no more money for Whitehall departments</p><p>John Healey has refused to guarantee that the government can afford pay rises for millions of public sector workers in line with inflation next year, saying departments will have to make tough choices about what to prioritise.</p><p>The chancellor said he was confident of beating growth forecasts but also confirmed the Treasury would not be providing any more money to departments before next year’s spending review.</p> <a href=\"https://www.theguardian.com/politics/2026/dec/10/healey-refuses-to-pledge-public-sector-pay-rises-in-line-with-inflation-next-year\">Continue reading...</a>",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Neutral",
-    "sentiment_score": 0.09
-  },
-  {
-    "title": "US stocks tumble amid fears over AI overspending and higher interest rates",
-    "link": "https://www.theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise",
-    "source": "The Guardian Economics",
-    "published": "2026-12-10T22:02:47+00:00",
-    "summary": "<p>New data shows inflation remained stubbornly high in November as prices increased at an annual rate of 3.7%</p><p>US stocks took a tumble on Thursday amid renewed fears of AI overspending and higher interest rates, as new data showed inflation remained stubbornly elevated in November.</p><p>The S&amp;P fell 2.9% Thursday, while the Dow closed at 3.1%, or over 1,500 points, and the tech-heavy Nasdaq index was down 3.03%. Investors seemed particularly spooked by news that Nscale, an Nvidia-backed datacenter construction company, <a href=\"https://www.theguardian.com/business/2026/dec/10/uk-nscale-halts-work-anthropic-datacentre-financing\">halted work</a> at a key US site for Anthropic, citing trouble with financing. It was among the worst days for the stock market in the past six months.</p> <a href=\"https://www.theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise\">Continue reading...</a>",
-    "matched_keywords": [
-      "Interest Rates",
-      "AI"
-    ],
-    "sentiment_label": "Bearish",
-    "sentiment_score": -0.8442
   },
   {
     "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
