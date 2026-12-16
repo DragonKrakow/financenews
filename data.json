@@ -1,15 +1,69 @@
 [
   {
+    "title": "Why there is still time for a Santa Claus rally despite an 11% S&P 500 pullback, according to this veteran strategist",
+    "link": "https://www.marketwatch.com/story/why-there-is-still-time-for-a-santa-claus-rally-despite-an-11-s-p-500-pullback-according-to-this-veteran-strategist-a70e86b8?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-16T10:28:00+00:00",
+    "summary": "Traders’ worries regarding the artificial-intelligence trade and a hawkish Federal Reserve are overstated, according to Yardeni Research.",
+    "matched_keywords": [
+      "Fed"
+    ],
+    "sentiment_label": "Bearish",
+    "sentiment_score": -0.4215
+  },
+  {
+    "title": "The 2027 market surprises that could catch investors off guard: $50 oil, surging silver and a Japanese bond boom",
+    "link": "https://www.marketwatch.com/story/the-2027-market-surprises-that-could-catch-investors-off-guard-50-oil-surging-silver-and-a-japanese-bond-boom-685d7084?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-16T10:11:00+00:00",
+    "summary": "With the unpredictability of geopolitics and markets’ reaction to them in mind, Indosuez Wealth Management outlined a list of potential surprises that might wrongfoot investors in 2027.",
+    "matched_keywords": [
+      "Oil",
+      "Silver"
+    ],
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.7184
+  },
+  {
     "title": "Burnham’s growth plans implausible without Heathrow expansion, says ex-NatWest chair",
     "link": "https://www.theguardian.com/business/2026/dec/16/burnham-growth-plan-implausible-without-heathrow-expansion-says-city-grandee",
     "source": "The Guardian Economics",
-    "published": "2026-12-16T06:00:30+00:00",
-    "summary": "<p>Exclusive: Sir Howard Davies urges PM to ‘grip these big infrastructure things’ and bring down welfare spending</p><p>Andy Burnham’s growth agenda risks being undermined if he delays welfare reform and fails to press ahead with a third runway at Heathrow, according to the City grandee who previously advised the government on the airport’s expansion.</p><p>As the prime minister prepares to set out his 10-year plan on Thursday, <a href=\"https://www.theguardian.com/business/2022/may/21/natwests-sir-howard-davies-im-quite-pessimistic-brexit-was-a-significant-mistake\">Sir Howard Davies</a> urged him to back the construction of a third runway at the UK’s biggest airport.</p> <a href=\"https://www.theguardian.com/business/2026/dec/16/burnham-growth-plan-implausible-without-heathrow-expansion-says-city-grandee\">Continue reading...</a>",
+    "published": "2026-12-16T10:06:32+00:00",
+    "summary": "<p>Exclusive: Sir Howard Davies urges PM to ‘grip these big infrastructure things’ and bring down welfare spending</p><p>Andy Burnham’s growth agenda risks being undermined if he delays welfare changes and fails to press ahead with a third runway at Heathrow, according to the City grandee who previously advised the government on the airport’s expansion.</p><p>As the prime minister prepares to set out his 10-year plan on Thursday, <a href=\"https://www.theguardian.com/business/2022/may/21/natwests-sir-howard-davies-im-quite-pessimistic-brexit-was-a-significant-mistake\">Sir Howard Davies</a> urged him to back the construction of a third runway at the UK’s biggest airport.</p> <a href=\"https://www.theguardian.com/business/2026/dec/16/burnham-growth-plan-implausible-without-heathrow-expansion-says-city-grandee\">Continue reading...</a>",
     "matched_keywords": [
       "AI"
     ],
     "sentiment_label": "Neutral",
     "sentiment_score": -0.0258
+  },
+  {
+    "title": "Did New York Fed President John Williams just tip the central bank’s hand? Goldman Sachs thinks so.",
+    "link": "https://www.marketwatch.com/story/did-new-york-fed-president-john-williams-just-tip-the-central-banks-hand-goldman-sachs-thinks-so-865311a8?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-16T09:23:00+00:00",
+    "summary": "The Goldman Sachs economics team stood nearly alone among its Wall Street rivals in insisting the Federal Reserve would raise interest rates just once more next year, even as the central bank’s own members projected two or possibly three more increases.",
+    "matched_keywords": [
+      "Interest Rates",
+      "Fed",
+      "Gold",
+      "AI"
+    ],
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.6369
+  },
+  {
+    "title": "UK inflation holds at 3.6% despite pressure from fuel and energy prices",
+    "link": "https://www.theguardian.com/business/2026/dec/16/uk-inflation-steady-fuel-and-energy-prices-cpi-interest-rates",
+    "source": "The Guardian Economics",
+    "published": "2026-12-16T08:27:48+00:00",
+    "summary": "<p>Latest CPI figure comes before Bank of England officials meet to decide whether to raise interest rates</p><ul><li><p><a href=\"https://www.theguardian.com/business/live/2026/dec/16/uk-inflation-interest-rate-economy-energy-prices-business-live-news-latest-updates\">Business live – latest updates</a></p></li></ul><p>Inflation remained steady at 3.6% in November despite pressure from rising fuel and energy prices over the last year.</p><p>The annual rate of prices growth as measured by the consumer prices index (CPI) was in line with <a href=\"https://www.theguardian.com/business/2026/nov/18/uk-inflation-rises-energy-prices-iran-war-oil\">October’s reading</a>, and was below the expectations of City economists, who had forecast a rise to 3.7%.</p> <a href=\"https://www.theguardian.com/business/2026/dec/16/uk-inflation-steady-fuel-and-energy-prices-cpi-interest-rates\">Continue reading...</a>",
+    "matched_keywords": [
+      "Interest Rates",
+      "Oil",
+      "AI"
+    ],
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.8904
   },
   {
     "title": "As aggressive AI tech threatens to hack global systems, is the worst yet to come – and can we stop it?",
@@ -23,30 +77,6 @@
     ],
     "sentiment_label": "Bearish",
     "sentiment_score": -0.9654
-  },
-  {
-    "title": "Rand Paul’s new proposal: No Social Security for the children of rich people",
-    "link": "https://www.marketwatch.com/story/rand-pauls-new-proposal-no-social-security-for-the-children-of-rich-people-a6220556?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-15T21:44:00+00:00",
-    "summary": "The Kentucky senator said some children, such as those from low-income households or who have disabilities, would be exempt.",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Neutral",
-    "sentiment_score": 0.1935
-  },
-  {
-    "title": "Trump talks up fusion’s ‘tremendous potential’ a day after Trump Media shareholders OK fusion-company merger",
-    "link": "https://www.marketwatch.com/story/trump-talks-up-nuclear-fusions-tremendous-potential-a-day-after-trump-media-shareholders-ok-fusion-company-merger-0d5f6af8?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-15T21:24:00+00:00",
-    "summary": "In a discussion with the president, Energy Secretary Chris Wright said the fusion industry is “going to be huge.”",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.6166
   },
   {
     "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
@@ -337,18 +367,6 @@
     "sentiment_score": -0.875
   },
   {
-    "title": "UK economy stalled in October as consumers faced higher energy costs",
-    "link": "https://www.theguardian.com/business/2026/dec/11/uk-economy-stalled-october-higher-energy-costs",
-    "source": "The Guardian Economics",
-    "published": "2026-12-11T07:01:21+00:00",
-    "summary": "<p>ONS figures show Britain’s GDP remained flat after modest increase in previous month</p><p>Britain’s economy unexpectedly stalled in October despite a boom in AI-related activity, as households come under pressure amid the fallout from the war in the Middle East.</p><p>Figures from the <a href=\"https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthlyestimateuk/october2026\">Office for National Statistics (ONS)</a> showed monthly growth in gross domestic product (GDP) slowed from 0.2% in September to 0% in that month, falling short of City economists’ forecasts for growth of 0.1%.</p> <a href=\"https://www.theguardian.com/business/2026/dec/11/uk-economy-stalled-october-higher-energy-costs\">Continue reading...</a>",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bearish",
-    "sentiment_score": -0.5859
-  },
-  {
     "title": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
     "link": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html",
     "source": "CNBC Finance",
@@ -359,17 +377,5 @@
     ],
     "sentiment_label": "Neutral",
     "sentiment_score": -0.128
-  },
-  {
-    "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
-    "link": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
-    "source": "CNBC Finance",
-    "published": "2026-12-10T15:04:52+00:00",
-    "summary": "A new measure signed into law by President Donald Trump could speed up the federal permitting timeline. These groups are likely to benefit from it.",
-    "matched_keywords": [
-      "Fed"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.6249
   }
 ]
