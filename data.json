@@ -1,64 +1,142 @@
 [
   {
-    "title": "Bank of England holds interest rates at 4%, but hints at rate rise in February – business live",
-    "link": "https://www.theguardian.com/business/live/2026/dec/17/bank-of-england-interest-rates-european-central-bank-water-industry-latest-news-updates",
-    "source": "The Guardian Economics",
-    "published": "2026-12-17T12:08:08+00:00",
-    "summary": "<p>Bank of England has made a ‘knife-edge’ decision on whether to raise borrowing costs, with policymakers voting 5-4 to leave rates on hold</p><p><strong>Andy Burnham’s pledge to cap train ticket prices has hit the share price of booking site Trainline hard.</strong></p><p><strong>Trainline</strong> are down 15% this morning, after the PM pledged to bring in a 60p-a-mile cap for long-distance “anytime” train tickets, even if booked at the last minute – a move that would hit its revenues.</p> <a href=\"https://www.theguardian.com/business/live/2026/dec/17/bank-of-england-interest-rates-european-central-bank-water-industry-latest-news-updates\">Continue reading...</a>",
+    "title": "Lutnick hit with bipartisan backlash as he defends his handling of Nvidia’s advanced chips at Senate hearing",
+    "link": "https://www.marketwatch.com/story/lutnick-defends-his-handling-of-nvidias-advanced-chips-at-senate-hearing-touting-his-much-much-stronger-rules-dfeff4d5?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-17T17:47:00+00:00",
+    "summary": "Commerce secretary says an indictment is coming “very soon” for former Megaspeed executive Alice Huang.",
     "matched_keywords": [
-      "Interest Rates",
-      "AI"
+      "Chips"
     ],
     "sentiment_label": "Bullish",
-    "sentiment_score": 0.5423
+    "sentiment_score": 0.25
+  },
+  {
+    "title": "How will Andy Burnham pay for his 10-year plan for Britain?",
+    "link": "https://www.theguardian.com/politics/2026/dec/17/how-will-andy-burnham-pay-for-his-10-year-plan-for-britain",
+    "source": "The Guardian Economics",
+    "published": "2026-12-17T17:39:14+00:00",
+    "summary": "<p>While the PM has costed some measures, such as increasing council house building, headroom for higher public spending is very limited</p><ul><li><p><a href=\"https://www.theguardian.com/politics/live/2026/dec/17/andy-burnham-10-year-plan-for-britain-trains-bus-house-building-water-ownership-latest-news-updates\"><strong>UK politics live – latest updates</strong></a></p></li></ul> <a href=\"https://www.theguardian.com/politics/2026/dec/17/how-will-andy-burnham-pay-for-his-10-year-plan-for-britain\">Continue reading...</a>",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Neutral",
+    "sentiment_score": -0.1027
+  },
+  {
+    "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+    "link": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
+    "source": "CNBC Finance",
+    "published": "2026-12-17T16:27:31+00:00",
+    "summary": "The policymaker noted there are growing signs that price increases from energy and tariffs are beginning to wane.",
+    "matched_keywords": [
+      "Fed",
+      "AI"
+    ],
+    "sentiment_label": "Bearish",
+    "sentiment_score": -0.6249
   },
   {
     "title": "Bank of England leaves interest rates on hold at 4%",
     "link": "https://www.theguardian.com/business/2026/dec/17/bank-of-england-interest-rates-hold-uk-economy",
     "source": "The Guardian Economics",
-    "published": "2026-12-17T12:00:49+00:00",
-    "summary": "<p>MPC vote wrongfoots City predictions of rise and underlines fears over strength of UK economy</p><ul><li><p><a href=\"https://www.theguardian.com/business/live/2026/dec/17/bank-of-england-interest-rates-european-central-bank-water-industry-latest-news-updates\">Business live – latest updates</a></p></li></ul><p>The Bank of England has kept interest rates on hold at 4%, underscoring concerns over the strength of the UK economy as households brace for a winter rise in energy bills fuelled by the conflict in the Middle East.</p><p>In a decision wrongfooting City predictions for a rise in borrowing costs, the Bank’s monetary policy committee (MPC) voted by a majority to keep the base rate unchanged at 4%.</p> <a href=\"https://www.theguardian.com/business/2026/dec/17/bank-of-england-interest-rates-hold-uk-economy\">Continue reading...</a>",
+    "published": "2026-12-17T16:19:44+00:00",
+    "summary": "<p>MPC vote wrongfoots City predictions of rise and underlines fears over strength of UK economy</p><ul><li><p><a href=\"https://www.theguardian.com/business/live/2026/dec/17/bank-of-england-interest-rates-european-central-bank-water-industry-latest-news-updates\">Business live – latest updates</a></p></li></ul><p>The Bank of England has kept interest rates on hold at 4%, underscoring concerns over the strength of the UK economy as households brace for higher winter energy bills fuelled by the conflict in the Middle East.</p><p>In a decision wrongfooting City predictions for a rise, the Bank’s monetary policy committee (MPC) voted by a narrow majority of five to four to hold its critical base rate unchanged, with the governor, Andrew Bailey, casting the deciding vote.</p> <a href=\"https://www.theguardian.com/business/2026/dec/17/bank-of-england-interest-rates-hold-uk-economy\">Continue reading...</a>",
     "matched_keywords": [
-      "Interest Rates"
+      "Interest Rates",
+      "AI"
     ],
     "sentiment_label": "Bullish",
-    "sentiment_score": 0.8555
+    "sentiment_score": 0.7964
   },
   {
-    "title": "Bond investors aren’t getting paid enough for deficit risks and the AI debt market is ‘shaky,’ warns the founder of a $21 billion hedge fund",
-    "link": "https://www.marketwatch.com/story/bond-investors-arent-getting-paid-enough-for-deficit-risks-and-the-ai-debt-market-is-shaky-warns-the-founder-of-a-21-billion-hedge-fund-4b7120b9?mod=mw_rss_topstories",
+    "title": "Gen Z and millennials are saving in their 401(k)s earlier than any generation before them. So why are they raiding them?",
+    "link": "https://www.marketwatch.com/story/gen-z-and-millennials-are-saving-in-their-401-k-s-earlier-than-any-generation-before-them-so-why-are-they-raiding-them-ab4a207e?mod=mw_rss_topstories",
     "source": "MarketWatch Top Stories",
-    "published": "2026-12-17T11:26:00+00:00",
-    "summary": "Investors in bonds are getting far too little compensation for the risks they’re taking given ballooning deficits and sticky inflation, the founder of a $21 billion hedge-fund manager says.",
+    "published": "2026-12-17T16:00:00+00:00",
+    "summary": "Everyday costs and shorter-term goals make saving for the future difficult for Gen Z and millennials",
     "matched_keywords": [
       "AI"
     ],
     "sentiment_label": "Bearish",
-    "sentiment_score": -0.8316
+    "sentiment_score": -0.3612
   },
   {
-    "title": "Amazon’s CEO says AWS can become a $1 trillion business — if it can stomach a $220 billion bill first",
-    "link": "https://www.marketwatch.com/story/amazons-ceo-says-aws-can-become-a-1-trillion-business-if-it-can-stomach-a-220-billion-bill-first-5507d5e1?mod=mw_rss_topstories",
+    "title": "AI boom is driving up the cost of critical U.S. imports at the fastest pace on record",
+    "link": "https://www.marketwatch.com/story/ai-boom-is-driving-up-the-cost-of-critical-u-s-imports-at-the-fastest-pace-on-record-fc3c0416?mod=mw_rss_topstories",
     "source": "MarketWatch Top Stories",
-    "published": "2026-12-17T11:26:00+00:00",
-    "summary": "Andy Jassy, chief executive of Amazon said AWS and the company’s retail business could both deliver annual revenue of $1 trillion in the next 10 to 20 years.",
+    "published": "2026-12-17T15:57:00+00:00",
+    "summary": "The roots of the current inflation surge trace back to the Trump administration tariffs in 2025 and a spike in oil prices last spring after the start of the war with Iran. Now a historic investment boom in artificial intelligence is making inflation worse.",
+    "matched_keywords": [
+      "Oil",
+      "AI",
+      "Artificial Intelligence"
+    ],
+    "sentiment_label": "Bearish",
+    "sentiment_score": -0.7351
+  },
+  {
+    "title": "Bank of England holds interest rates at 4%, but hints at rate rise in February – as it happened",
+    "link": "https://www.theguardian.com/business/live/2026/dec/17/bank-of-england-interest-rates-european-central-bank-water-industry-latest-news-updates",
+    "source": "The Guardian Economics",
+    "published": "2026-12-17T15:46:03+00:00",
+    "summary": "<p>Bank of England policymakers voted 5-4 to leave rates on hold, in a ‘knife-edge’ decision</p><ul><li><p><a href=\"https://www.theguardian.com/business/2026/dec/17/bank-of-england-interest-rates-hold-uk-economy\"><strong>Bank of England leaves interest rates on hold at 4%</strong></a></p></li></ul><p><strong>Andy Burnham’s pledge to cap train ticket prices has hit the share price of booking site Trainline hard.</strong></p><p><strong>Trainline</strong> are down 15% this morning, after the PM pledged to bring in a 60p-a-mile cap for long-distance “anytime” train tickets, even if booked at the last minute – a move that would hit its revenues.</p> <a href=\"https://www.theguardian.com/business/live/2026/dec/17/bank-of-england-interest-rates-european-central-bank-water-industry-latest-news-updates\">Continue reading...</a>",
+    "matched_keywords": [
+      "Interest Rates",
+      "AI"
+    ],
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.8176
+  },
+  {
+    "title": "Nvidia’s stock heads for its biggest gain since the day of Jensen Huang’s return",
+    "link": "https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-17T15:35:00+00:00",
+    "summary": "Shares of Nvidia climbed on reports of a new Anthropic chip deal along with general semiconductor enthusiasm.",
     "matched_keywords": [
       "AI"
     ],
-    "sentiment_label": "Neutral",
-    "sentiment_score": 0.1779
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.8176
   },
   {
-    "title": "The stock market is pricing in almost double the recession risk that Wall Street economists see",
-    "link": "https://www.marketwatch.com/story/the-stock-market-is-pricing-in-almost-double-the-recession-risk-that-wall-street-economists-see-f448220a?mod=mw_rss_topstories",
+    "title": "We planned a trip to Italy on our Social Security budget — and saved hundreds of dollars by using AI",
+    "link": "https://www.marketwatch.com/story/how-ai-helped-us-plan-a-trip-to-italy-on-our-social-security-budget-and-save-hundreds-of-dollars-e9d73e0d?mod=mw_rss_topstories",
     "source": "MarketWatch Top Stories",
-    "published": "2026-12-17T09:51:00+00:00",
-    "summary": "JPMorgan strategists led by Nikolaos Panigirtzoglou say the decline in bank and other cyclical stocks have raised questions about how much recession risk markets are currently pricing in.",
+    "published": "2026-12-17T15:30:00+00:00",
+    "summary": "Artificial intelligence helped us hammer out accommodations, transportation, activities, tours and restaurants",
+    "matched_keywords": [
+      "AI",
+      "Artificial Intelligence",
+      "Transport"
+    ],
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.8074
+  },
+  {
+    "title": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
+    "link": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
+    "source": "CNBC Finance",
+    "published": "2026-12-17T14:30:01+00:00",
+    "summary": "JPMorgan is giving each of its nearly 11,000 wealth advisors more than 25 AI agents from a system designed to mimic the behaviors of top bankers.",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.875
+  },
+  {
+    "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
+    "link": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
+    "source": "CNBC Finance",
+    "published": "2026-12-17T13:51:23+00:00",
+    "summary": "Smaller firms are developing solutions to prevent breaches that target business software instead of just infrastructure, says Threat Point's Zulfikar Ramzan.",
     "matched_keywords": [
       "AI"
     ],
     "sentiment_label": "Bearish",
-    "sentiment_score": -0.8194
+    "sentiment_score": -0.6369
   },
   {
     "title": "Thursday briefing: Britain struggles to stick to 10-year plans, so why do we bother?",
@@ -96,30 +174,6 @@
     ],
     "sentiment_label": "Bearish",
     "sentiment_score": -0.6662
-  },
-  {
-    "title": "‘We were basically flying blind’ — Schwab customers bristle as popular Thinkorswim desktop platform hit with outage",
-    "link": "https://www.marketwatch.com/story/we-were-basically-flying-blind-schwab-customers-bristle-as-popular-thinkorswim-desktop-platform-hit-with-outage-ee7b726a?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-16T23:27:00+00:00",
-    "summary": "Options traders who favor the platform said the outage made it difficult to manage their positions",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.4588
-  },
-  {
-    "title": "Salesforce’s stock could trail its rivals as AI worries turn into financial reality, analyst warns",
-    "link": "https://www.marketwatch.com/story/salesforces-stock-could-trail-its-rivals-as-ai-worries-turn-into-financial-reality-analyst-warns-f7a1cb55?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-16T22:48:00+00:00",
-    "summary": "An analyst worries that IT teams could shift budget dollars away from Salesforce as they look to fund AI investments and meet growing cybersecurity needs.",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bearish",
-    "sentiment_score": -0.6486
   },
   {
     "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
@@ -320,53 +374,5 @@
     ],
     "sentiment_label": "Bearish",
     "sentiment_score": -0.9495
-  },
-  {
-    "title": "Investment platform AJ Bell hit by cyber-attack – as it happened",
-    "link": "https://www.theguardian.com/business/live/2026/dec/14/bp-exits-north-sea-deal-meta-outages-facebook-instagram-whatsapp-latest-news-updates",
-    "source": "The Guardian Economics",
-    "published": "2026-12-14T15:28:57+00:00",
-    "summary": "<p>Rolling coverage of the latest economic and financial news</p><ul><li><p><a href=\"https://www.theguardian.com/business/2026/dec/14/aj-bell-investment-platform-cyber-attack-hack-hargreaves-lansdown\"><strong>AJ Bell investment platform says customers’ data accessed in cyber-attack</strong></a></p><p></p></li><li><p><a href=\"https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia\">Is Meta down? Instagram, Facebook and WhatsApp outage reported by users in US and Australia</a></p></li></ul><p><br /></p><p><strong>Britain’s Co-op, the member-owned group that runs food retail to funerals, has a new chief executive.</strong></p><p>Co-op has appointed Carol Welch as its new CEO. She’s the former UK and Ireland managing director of <strong>Odeon</strong> <strong>Cinemas</strong>, and has also held senior roles at <strong>Costa</strong> <strong>Coffee</strong>, <strong>Associated</strong> <strong>British</strong> <strong>Foods</strong>, <strong>Cadbury</strong> <strong>Schweppes</strong> and <strong>PepsiCo</strong>, as well as CEO of distribution firm <strong>A.F. Blakemore &amp; Son.</strong></p><p>“Carol is an outstanding leader with a proven track record of transforming and growing complex consumer-facing businesses. She combines strong commercial acumen with a deep understanding of the importance of customers, colleagues and communities. Her experience, values and leadership style make her the ideal person to lead the Co-op into its next chapter.”</p> <a href=\"https://www.theguardian.com/business/live/2026/dec/14/bp-exits-north-sea-deal-meta-outages-facebook-instagram-whatsapp-latest-news-updates\">Continue reading...</a>",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.9442
-  },
-  {
-    "title": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
-    "link": "https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html",
-    "source": "CNBC Finance",
-    "published": "2026-12-14T14:35:08+00:00",
-    "summary": "JPMorgan global M&amp;A chief Charlie Bouckaert said AI infrastructure spending will likely hit \"maximum velocity\" in 2027 before plateauing as constraints set in.",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Neutral",
-    "sentiment_score": 0.0
-  },
-  {
-    "title": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
-    "link": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
-    "source": "CNBC Finance",
-    "published": "2026-12-14T14:31:33+00:00",
-    "summary": "Musalem spoke Monday to CNBC and voiced a hawkish tone on inflation.",
-    "matched_keywords": [
-      "Fed"
-    ],
-    "sentiment_label": "Neutral",
-    "sentiment_score": 0.0
-  },
-  {
-    "title": "Can Andy Burnham’s 10-year plan fix the cost of living crisis? | Politics Weekly",
-    "link": "https://www.theguardian.com/politics/video/2026/dec/14/can-andy-burnhams-10-year-plan-fix-the-cost-of-living-crisis-politics-weekly",
-    "source": "The Guardian Economics",
-    "published": "2026-12-14T13:09:11+00:00",
-    "summary": "<p>This week Andy Burnham is setting out his 10-year plan, which he hopes can put the country back on track and 'end 40 years of neoliberalism'. What does that really mean, and is it the right thing to do?</p><p></p><p>Kiran Stacey speaks to the economist and journalist Liam Halligan, and the political strategist and director of the Progressive Policy Institute, Claire Ainsley</p> <a href=\"https://www.theguardian.com/politics/video/2026/dec/14/can-andy-burnhams-10-year-plan-fix-the-cost-of-living-crisis-politics-weekly\">Continue reading...</a>",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bearish",
-    "sentiment_score": -0.3939
   }
 ]
