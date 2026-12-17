@@ -1,5 +1,29 @@
 [
   {
+    "title": "Small businesses are betting against their own losses. Here’s how it could pay off",
+    "link": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
+    "source": "CNBC Finance",
+    "published": "2026-12-17T05:07:40+00:00",
+    "summary": "Small businesses are increasingly using prediction markets to hedge operating risks, but low liquidity, wide spreads and basis risk can limit the upsides.",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bearish",
+    "sentiment_score": -0.7845
+  },
+  {
+    "title": "Australia’s unemployment rate drops to 4.8%, reversing recent run of job losses",
+    "link": "https://www.theguardian.com/business/2026/dec/17/australia-unemployment-rate-figures-december-economy-jobs-interest-rates-cost-of-living",
+    "source": "The Guardian Economics",
+    "published": "2026-12-17T04:29:22+00:00",
+    "summary": "<p>Australian Bureau of Statistics figures offer hope labour market has stabilised heading into the new year</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>The unemployment rate has dropped to 4.8% in November from 4.9%, reversing a recent run of job losses and offering some hope that the labour market has stabilised heading into the new year.</p><p>The number of employed Australians climbed by 17,900 people in the month, after two consecutive declines and amid a series of high-profile layoffs by major Australian companies.</p> <a href=\"https://www.theguardian.com/business/2026/dec/17/australia-unemployment-rate-figures-december-economy-jobs-interest-rates-cost-of-living\">Continue reading...</a>",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bearish",
+    "sentiment_score": -0.6662
+  },
+  {
     "title": "‘We were basically flying blind’ — Schwab customers bristle as popular Thinkorswim desktop platform hit with outage",
     "link": "https://www.marketwatch.com/story/we-were-basically-flying-blind-schwab-customers-bristle-as-popular-thinkorswim-desktop-platform-hit-with-outage-ee7b726a?mod=mw_rss_topstories",
     "source": "MarketWatch Top Stories",
@@ -345,32 +369,5 @@
     ],
     "sentiment_label": "Bullish",
     "sentiment_score": 0.9349
-  },
-  {
-    "title": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
-    "link": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
-    "source": "CNBC Finance",
-    "published": "2026-12-11T19:52:02+00:00",
-    "summary": "Goolsbee cited services inflation and items that are tied to the artificial intelligence buildout as worrying areas.",
-    "matched_keywords": [
-      "Fed",
-      "Artificial Intelligence"
-    ],
-    "sentiment_label": "Bearish",
-    "sentiment_score": -0.6369
-  },
-  {
-    "title": "Hargreaves Lansdown may face class action over cyber-attack; markets hit by AI and rate rise fears – as it happened",
-    "link": "https://www.theguardian.com/business/live/2026/dec/11/uk-gdp-economy-october-stock-markets-ai-latest-news-updates",
-    "source": "The Guardian Economics",
-    "published": "2026-12-11T15:17:55+00:00",
-    "summary": "<p>UK GDP unchanged in October, while hopes of Iran war de-escalation have pushed Brent crude down to $87 a barrel</p><ul><li><p><strong>Full story: </strong><a href=\"https://www.theguardian.com/business/2026/dec/11/uk-economy-stalled-october-higher-energy-costs\"><strong>UK economy stalled in October as consumers faced higher energy costs</strong></a></p><p></p></li><li><p><a href=\"https://www.theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise\">US stocks tumble amid fears over AI overspending and higher interest rates</a></p></li></ul><p><br /></p><p><strong>The oil price has dropped to its lowest level since late August, as hopes of de-escalation in the Iran conflict rise.</strong></p><p>Two factors have pushed down the cost of oil – the ousting of <strong>Benjamin Netanyahu </strong>as Israel’s prime minister, and a new push by US politicians to end the war.</p> <a href=\"https://www.theguardian.com/business/live/2026/dec/11/uk-gdp-economy-october-stock-markets-ai-latest-news-updates\">Continue reading...</a>",
-    "matched_keywords": [
-      "Interest Rates",
-      "Oil",
-      "AI"
-    ],
-    "sentiment_label": "Bearish",
-    "sentiment_score": -0.8481
   }
 ]
