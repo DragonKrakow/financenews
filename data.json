@@ -1,33 +1,108 @@
 [
   {
-    "title": "Illegal construction cartel rigged bids for repairs on schools, hospitals and charities, CMA says – business live",
+    "title": "Here’s the setup for tech stocks to rally through the end of the year",
+    "link": "https://www.marketwatch.com/story/heres-the-setup-for-tech-stocks-to-rally-through-the-end-of-the-year-910e2cf6?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-18T17:44:00+00:00",
+    "summary": "Also in Weekend Reads: IRA rules, tumbling bitcoin and gold, and advice from the Moneyist.",
+    "matched_keywords": [
+      "Gold"
+    ],
+    "sentiment_label": "Neutral",
+    "sentiment_score": 0.0
+  },
+  {
+    "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+    "link": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
+    "source": "CNBC Finance",
+    "published": "2026-12-18T17:11:02+00:00",
+    "summary": "The central bank's famous \"dot plot\" faces an uncertain future.",
+    "matched_keywords": [
+      "Interest Rates",
+      "Fed",
+      "AI"
+    ],
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.2023
+  },
+  {
+    "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
+    "link": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
+    "source": "CNBC Finance",
+    "published": "2026-12-18T17:09:50+00:00",
+    "summary": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Neutral",
+    "sentiment_score": 0.1779
+  },
+  {
+    "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+    "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-18T16:56:00+00:00",
+    "summary": "“I’m referring to banks and other institutions being cyber attacked, not me being scammed personally.”",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bearish",
+    "sentiment_score": -0.5859
+  },
+  {
+    "title": "Britain has ‘a household financial resilience problem’ as insolvencies rise – as it happened",
     "link": "https://www.theguardian.com/business/live/2026/dec/18/retail-sales-grand-theft-auto-vi-soft-consumer-confidence-economy-stock-market-latest-news-updates",
     "source": "The Guardian Economics",
-    "published": "2026-12-18T11:51:38+00:00",
-    "summary": "<p>CMA accuses contractors and building surveyors of manipulating more than 1,100 tenders for construction work</p><ul><li><p><a href=\"https://www.theguardian.com/business/2026/dec/18/uk-workers-chinese-owned-warehouses-deprived-pay-work\">Revealed: UK workers in Chinese-owned warehouses deprived of pay and asked to work for free</a></p></li></ul><p><br /></p><p><strong>UK fixed-rate mortgage costs have dipped a little today, after the Bank of England surprised the City by not raising interest rates yesterday.</strong></p><p><strong>MoneyFacts</strong> reports:</p><p>The average 2-year fixed residential mortgage rate today is 5.93%. This is down from 5.95% the previous working day.</p><p>The average 5-year fixed residential mortgage rate today is 5.92%. This is down from 5.94% the previous working day.</p><p>“The rise in retail sales in November provides much needed momentum for retailers as the Golden Quarter enters its final stretch.</p><p>A sustained period of heavy discounting around Black Friday appears to have encouraged consumers to loosen their purse strings, especially across discretionary categories, with shoppers taking advantage of promotional offers to make their money go further and tick presents off their Christmas wish lists.</p> <a href=\"https://www.theguardian.com/business/live/2026/dec/18/retail-sales-grand-theft-auto-vi-soft-consumer-confidence-economy-stock-market-latest-news-updates\">Continue reading...</a>",
+    "published": "2026-12-18T16:42:48+00:00",
+    "summary": "<p>Third and fourth-highest monthly numbers of individual insolvencies on record were recorded in October and November</p><ul><li><p><a href=\"https://www.theguardian.com/business/2026/dec/18/uk-workers-chinese-owned-warehouses-deprived-pay-work\">Revealed: UK workers in Chinese-owned warehouses deprived of pay and asked to work for free</a></p></li></ul><p><br /></p><p><strong>UK fixed-rate mortgage costs have dipped a little today, after the Bank of England surprised the City by not raising interest rates yesterday.</strong></p><p><strong>MoneyFacts</strong> reports:</p><p>The average 2-year fixed residential mortgage rate today is 5.93%. This is down from 5.95% the previous working day.</p><p>The average 5-year fixed residential mortgage rate today is 5.92%. This is down from 5.94% the previous working day.</p><p>“The rise in retail sales in November provides much needed momentum for retailers as the Golden Quarter enters its final stretch.</p><p>A sustained period of heavy discounting around Black Friday appears to have encouraged consumers to loosen their purse strings, especially across discretionary categories, with shoppers taking advantage of promotional offers to make their money go further and tick presents off their Christmas wish lists.</p> <a href=\"https://www.theguardian.com/business/live/2026/dec/18/retail-sales-grand-theft-auto-vi-soft-consumer-confidence-economy-stock-market-latest-news-updates\">Continue reading...</a>",
     "matched_keywords": [
       "Interest Rates",
       "Gold",
       "AI"
     ],
-    "sentiment_label": "Bearish",
-    "sentiment_score": -0.5881
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.2778
   },
   {
-    "title": "AI profits are ‘on steroids’ and it’s going to be bad news if there’s a decline in spending, says famed short seller",
-    "link": "https://www.marketwatch.com/story/ai-profits-are-on-steroids-and-its-going-to-be-bad-news-if-theres-a-decline-in-spending-says-famed-short-seller-5629fcd6?mod=mw_rss_topstories",
+    "title": "This app gives strangers a veto over your impulse buys. More than 1 million users have signed up.",
+    "link": "https://www.marketwatch.com/story/this-app-gives-strangers-a-veto-over-your-impulse-buys-more-than-1-million-users-have-signed-up-ae254ebe?mod=mw_rss_topstories",
     "source": "MarketWatch Top Stories",
-    "published": "2026-12-18T11:40:00+00:00",
-    "summary": "Jim Chanos said the funding of artificial intelligence is currently mirroring dot-com era financing.",
+    "published": "2026-12-18T16:38:00+00:00",
+    "summary": "A new breed of apps in China is helping consumers resist the temptation to spend money, whether on a pair of pants or a takeout coffee. Now they’re working out how to make money doing it.",
     "matched_keywords": [
-      "AI",
-      "Artificial Intelligence"
+      "AI"
     ],
     "sentiment_label": "Bullish",
-    "sentiment_score": 0.3612
+    "sentiment_score": 0.296
   },
   {
-    "title": "Lina Khan on whether the blue wave can save consumer protections: ‘Corporate predation has gone unchecked’",
+    "title": "Why Micron’s stock is sliding after earnings — and weighing down the broader AI trade",
+    "link": "https://www.marketwatch.com/story/why-microns-stock-is-dropping-after-earnings-and-weighing-down-the-broader-ai-trade-02995046?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-18T15:51:00+00:00",
+    "summary": "Micron’s earnings report failed to quell Wall Street’s fears that the memory boom is peaking.",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bearish",
+    "sentiment_score": -0.7269
+  },
+  {
+    "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+    "link": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+    "source": "CNBC Finance",
+    "published": "2026-12-18T14:48:16+00:00",
+    "summary": "Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices.",
+    "matched_keywords": [
+      "Interest Rates",
+      "Fed",
+      "AI"
+    ],
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.5719
+  },
+  {
+    "title": "Lina Khan on the ‘cowardice and complicity’ of corporate America",
     "link": "https://www.theguardian.com/us-news/2026/dec/18/lina-khan-blue-wave-consumer-protections",
     "source": "The Guardian Economics",
     "published": "2026-12-18T11:00:05+00:00",
@@ -37,44 +112,8 @@
       "Fed",
       "AI"
     ],
-    "sentiment_label": "Neutral",
-    "sentiment_score": -0.0516
-  },
-  {
-    "title": "Nike tests Wall Street’s patience with a turnaround that’s taking years to manifest",
-    "link": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-18T10:14:00+00:00",
-    "summary": "Revenue drops again, with particular weakness in Greater China.",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Neutral",
-    "sentiment_score": -0.0772
-  },
-  {
-    "title": "Why Micron’s stock is dropping after earnings — and weighing down the broader AI trade",
-    "link": "https://www.marketwatch.com/story/why-microns-stock-is-dropping-after-earnings-and-weighing-down-the-broader-ai-trade-02995046?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-18T09:07:00+00:00",
-    "summary": "Micron’s earnings report failed to quell Wall Street’s fears that the memory boom is peaking.",
-    "matched_keywords": [
-      "AI"
-    ],
     "sentiment_label": "Bearish",
-    "sentiment_score": -0.7269
-  },
-  {
-    "title": "Chip stocks just entered a new bull market. Here’s what history says could happen next.",
-    "link": "https://www.marketwatch.com/story/chip-stocks-just-entered-a-new-bull-market-heres-what-history-says-could-happen-next-b4544248?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-17T23:11:00+00:00",
-    "summary": "A major semiconductor index has seen muted performance, on average, in the weeks and months after exiting a bear market, while averaging more notable gains within a year.",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.3976
+    "sentiment_score": -0.5267
   },
   {
     "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
@@ -338,41 +377,5 @@
     ],
     "sentiment_label": "Bearish",
     "sentiment_score": -0.4118
-  },
-  {
-    "title": "Coalition of 24 states seek to halt federal regulator’s prediction market rule",
-    "link": "https://www.cnbc.com/2026/12/14/24-states-challenge-cftcs-prediction-market-rule.html",
-    "source": "CNBC Finance",
-    "published": "2026-12-15T00:06:26+00:00",
-    "summary": "It comes after the Commodity Futures Trading Commission finalized a rule related to prediction markets earlier this month.",
-    "matched_keywords": [
-      "Fed"
-    ],
-    "sentiment_label": "Neutral",
-    "sentiment_score": 0.0
-  },
-  {
-    "title": "What really makes people happy? After analysing 1m data points, these researchers think they know",
-    "link": "https://www.theguardian.com/environment/2026/dec/14/what-makes-people-happy-research",
-    "source": "The Guardian Economics",
-    "published": "2026-12-14T23:30:04+00:00",
-    "summary": "<p>By prioritising human needs rather than economic growth, countries can increase wellbeing, Lausanne team say</p><p>Lea Tamberg was 19 when she read The Limits to Growth, a seminal 1972 report by the Club of Rome thinktank that found the Earth could not sustain present rates of economic and population growth past 2100.</p><p>It set her off on an intellectual quest. How could we guarantee a good standard of living for all, without trashing the environment?</p> <a href=\"https://www.theguardian.com/environment/2026/dec/14/what-makes-people-happy-research\">Continue reading...</a>",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.9667
-  },
-  {
-    "title": "Storks and kingfishers to feature on redesigned euro banknotes",
-    "link": "https://www.theguardian.com/environment/2026/dec/14/storks-kingfishers-european-wildlife-redesigned-new-euro-banknotes",
-    "source": "The Guardian Economics",
-    "published": "2026-12-14T18:13:02+00:00",
-    "summary": "<p>Wildlife-themed design wins European Central Bank contest, with new notes expected by 2031</p><p>White storks, kingfishers and northern gannets soaring over European waterways will grace new euro banknotes expected to enter into circulation by 2031, after a wildlife-themed design won a contest organised by the European Central Bank.</p><p>The design – which features birds and rivers on one side of the notes and the buildings of the EU’s main political, legal and financial institutions on the other – was the “overwhelming choice” of the almost 10 million people who took part in a survey, the ECB’s president, Christine Lagarde, said on Monday.</p> <a href=\"https://www.theguardian.com/environment/2026/dec/14/storks-kingfishers-european-wildlife-redesigned-new-euro-banknotes\">Continue reading...</a>",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.8934
   }
 ]
