@@ -1,15 +1,68 @@
 [
   {
+    "title": "Illegal construction cartel rigged bids for repairs on schools, hospitals and charities, CMA says – business live",
+    "link": "https://www.theguardian.com/business/live/2026/dec/18/retail-sales-grand-theft-auto-vi-soft-consumer-confidence-economy-stock-market-latest-news-updates",
+    "source": "The Guardian Economics",
+    "published": "2026-12-18T11:51:38+00:00",
+    "summary": "<p>CMA accuses contractors and building surveyors of manipulating more than 1,100 tenders for construction work</p><ul><li><p><a href=\"https://www.theguardian.com/business/2026/dec/18/uk-workers-chinese-owned-warehouses-deprived-pay-work\">Revealed: UK workers in Chinese-owned warehouses deprived of pay and asked to work for free</a></p></li></ul><p><br /></p><p><strong>UK fixed-rate mortgage costs have dipped a little today, after the Bank of England surprised the City by not raising interest rates yesterday.</strong></p><p><strong>MoneyFacts</strong> reports:</p><p>The average 2-year fixed residential mortgage rate today is 5.93%. This is down from 5.95% the previous working day.</p><p>The average 5-year fixed residential mortgage rate today is 5.92%. This is down from 5.94% the previous working day.</p><p>“The rise in retail sales in November provides much needed momentum for retailers as the Golden Quarter enters its final stretch.</p><p>A sustained period of heavy discounting around Black Friday appears to have encouraged consumers to loosen their purse strings, especially across discretionary categories, with shoppers taking advantage of promotional offers to make their money go further and tick presents off their Christmas wish lists.</p> <a href=\"https://www.theguardian.com/business/live/2026/dec/18/retail-sales-grand-theft-auto-vi-soft-consumer-confidence-economy-stock-market-latest-news-updates\">Continue reading...</a>",
+    "matched_keywords": [
+      "Interest Rates",
+      "Gold",
+      "AI"
+    ],
+    "sentiment_label": "Bearish",
+    "sentiment_score": -0.5881
+  },
+  {
+    "title": "AI profits are ‘on steroids’ and it’s going to be bad news if there’s a decline in spending, says famed short seller",
+    "link": "https://www.marketwatch.com/story/ai-profits-are-on-steroids-and-its-going-to-be-bad-news-if-theres-a-decline-in-spending-says-famed-short-seller-5629fcd6?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-18T11:40:00+00:00",
+    "summary": "Jim Chanos said the funding of artificial intelligence is currently mirroring dot-com era financing.",
+    "matched_keywords": [
+      "AI",
+      "Artificial Intelligence"
+    ],
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.3612
+  },
+  {
+    "title": "Lina Khan on whether the blue wave can save consumer protections: ‘Corporate predation has gone unchecked’",
+    "link": "https://www.theguardian.com/us-news/2026/dec/18/lina-khan-blue-wave-consumer-protections",
+    "source": "The Guardian Economics",
+    "published": "2026-12-18T11:00:05+00:00",
+    "summary": "<p>The chair of Zohran Mamdani’s economic board speaks on what the next two years could hold as demands for corporate accountability sweep the US</p><p>Ever since the midterm elections, Lina Khan has been fielding calls from newly elected officials around the US who are asking for her advice.</p><p>Her <a href=\"https://www.theguardian.com/us-news/2025/jan/19/lina-khan-ftc-legacy-trump\">tenure</a> as chair of the Federal Trade Commission (FTC) during the Biden administration honed Khan’s reputation as a dogged corporate and antitrust regulator. CEOs called her a “bully” (and much worse) as the agency pursued companies like Meta and Epic Games, blocked a huge merger between the grocers Krogers and Albertsons and banned junk fees.</p> <a href=\"https://www.theguardian.com/us-news/2026/dec/18/lina-khan-blue-wave-consumer-protections\">Continue reading...</a>",
+    "matched_keywords": [
+      "Election",
+      "Fed",
+      "AI"
+    ],
+    "sentiment_label": "Neutral",
+    "sentiment_score": -0.0516
+  },
+  {
     "title": "Nike tests Wall Street’s patience with a turnaround that’s taking years to manifest",
     "link": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
     "source": "MarketWatch Top Stories",
-    "published": "2026-12-18T02:46:00+00:00",
+    "published": "2026-12-18T10:14:00+00:00",
     "summary": "Revenue drops again, with particular weakness in Greater China.",
     "matched_keywords": [
       "AI"
     ],
     "sentiment_label": "Neutral",
     "sentiment_score": -0.0772
+  },
+  {
+    "title": "Why Micron’s stock is dropping after earnings — and weighing down the broader AI trade",
+    "link": "https://www.marketwatch.com/story/why-microns-stock-is-dropping-after-earnings-and-weighing-down-the-broader-ai-trade-02995046?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-18T09:07:00+00:00",
+    "summary": "Micron’s earnings report failed to quell Wall Street’s fears that the memory boom is peaking.",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bearish",
+    "sentiment_score": -0.7269
   },
   {
     "title": "Chip stocks just entered a new bull market. Here’s what history says could happen next.",
@@ -22,30 +75,6 @@
     ],
     "sentiment_label": "Bullish",
     "sentiment_score": 0.3976
-  },
-  {
-    "title": "Nvidia’s stock books its biggest gain since the day of Jensen Huang’s return as CEO",
-    "link": "https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-17T21:44:00+00:00",
-    "summary": "Shares of Nvidia climbed on reports of a new Anthropic chip deal along with general semiconductor enthusiasm.",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.8176
-  },
-  {
-    "title": "Moderna’s stock rallies as vaccine developed with Merck shows ‘encouraging’ results in bladder cancer",
-    "link": "https://www.marketwatch.com/story/modernas-stock-soars-25-as-cancer-vaccine-developde-with-merck-shows-encouraging-results-in-bladder-cancer-092db6b4?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-17T21:28:00+00:00",
-    "summary": "Shares of Moderna and Merck both jumped Thursday after the companies said they are moving forward with an “encouraging” Phase 2 clinical trial evaluating their experimental vaccine in a type of bladder cancer.",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bearish",
-    "sentiment_score": -0.8225
   },
   {
     "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
@@ -345,30 +374,5 @@
     ],
     "sentiment_label": "Bullish",
     "sentiment_score": 0.8934
-  },
-  {
-    "title": "White House holds hearing on Lisa Cook in latest effort to oust Fed governor",
-    "link": "https://www.theguardian.com/business/2026/dec/14/white-house-hearing-lisa-cook-firing",
-    "source": "The Guardian Economics",
-    "published": "2026-12-14T17:21:14+00:00",
-    "summary": "<p>White House continues investigation of Fed governor despite supreme court ruling Trump’s firing of her illegal</p><p>Donald Trump’s battle to oust the US Federal Reserve governor Lisa Cook from her seat continued on Monday, with White House officials conducting a closed-door hearing over whether to move forward with her termination.</p><p>Trump abruptly fired Cook from the Fed’s rate-setting board in 2025, leveling allegations of mortgage fraud against her. In June, the US supreme court ruled that Cook’s firing was illegal because the president did not offer her “procedural protections” at the time.</p> <a href=\"https://www.theguardian.com/business/2026/dec/14/white-house-hearing-lisa-cook-firing\">Continue reading...</a>",
-    "matched_keywords": [
-      "Fed",
-      "AI"
-    ],
-    "sentiment_label": "Bearish",
-    "sentiment_score": -0.9495
-  },
-  {
-    "title": "Investment platform AJ Bell hit by cyber-attack – as it happened",
-    "link": "https://www.theguardian.com/business/live/2026/dec/14/bp-exits-north-sea-deal-meta-outages-facebook-instagram-whatsapp-latest-news-updates",
-    "source": "The Guardian Economics",
-    "published": "2026-12-14T15:28:57+00:00",
-    "summary": "<p>Rolling coverage of the latest economic and financial news</p><ul><li><p><a href=\"https://www.theguardian.com/business/2026/dec/14/aj-bell-investment-platform-cyber-attack-hack-hargreaves-lansdown\"><strong>AJ Bell investment platform says customers’ data accessed in cyber-attack</strong></a></p><p></p></li><li><p><a href=\"https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia\">Is Meta down? Instagram, Facebook and WhatsApp outage reported by users in US and Australia</a></p></li></ul><p><br /></p><p><strong>Britain’s Co-op, the member-owned group that runs food retail to funerals, has a new chief executive.</strong></p><p>Co-op has appointed Carol Welch as its new CEO. She’s the former UK and Ireland managing director of <strong>Odeon</strong> <strong>Cinemas</strong>, and has also held senior roles at <strong>Costa</strong> <strong>Coffee</strong>, <strong>Associated</strong> <strong>British</strong> <strong>Foods</strong>, <strong>Cadbury</strong> <strong>Schweppes</strong> and <strong>PepsiCo</strong>, as well as CEO of distribution firm <strong>A.F. Blakemore &amp; Son.</strong></p><p>“Carol is an outstanding leader with a proven track record of transforming and growing complex consumer-facing businesses. She combines strong commercial acumen with a deep understanding of the importance of customers, colleagues and communities. Her experience, values and leadership style make her the ideal person to lead the Co-op into its next chapter.”</p> <a href=\"https://www.theguardian.com/business/live/2026/dec/14/bp-exits-north-sea-deal-meta-outages-facebook-instagram-whatsapp-latest-news-updates\">Continue reading...</a>",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.9442
   }
 ]
