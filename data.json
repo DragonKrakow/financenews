@@ -1,5 +1,17 @@
 [
   {
+    "title": "Nike tests Wall Street’s patience with a turnaround that’s taking years to manifest",
+    "link": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-18T02:46:00+00:00",
+    "summary": "Revenue drops again, with particular weakness in Greater China.",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Neutral",
+    "sentiment_score": -0.0772
+  },
+  {
     "title": "Chip stocks just entered a new bull market. Here’s what history says could happen next.",
     "link": "https://www.marketwatch.com/story/chip-stocks-just-entered-a-new-bull-market-heres-what-history-says-could-happen-next-b4544248?mod=mw_rss_topstories",
     "source": "MarketWatch Top Stories",
@@ -10,18 +22,6 @@
     ],
     "sentiment_label": "Bullish",
     "sentiment_score": 0.3976
-  },
-  {
-    "title": "Nike’s earnings test Wall Street’s patience with a turnaround that’s taking years to manifest",
-    "link": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-17T22:27:00+00:00",
-    "summary": "Revenue drops again, with particular weakness in Greater China.",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Neutral",
-    "sentiment_score": -0.0772
   },
   {
     "title": "Nvidia’s stock books its biggest gain since the day of Jensen Huang’s return as CEO",
