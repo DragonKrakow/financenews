@@ -1,33 +1,57 @@
 [
   {
-    "title": "Lutnick hit with bipartisan backlash as he defends his handling of Nvidia’s advanced chips at Senate hearing",
-    "link": "https://www.marketwatch.com/story/lutnick-defends-his-handling-of-nvidias-advanced-chips-at-senate-hearing-touting-his-much-much-stronger-rules-dfeff4d5?mod=mw_rss_topstories",
+    "title": "Chip stocks just entered a new bull market. Here’s what history says could happen next.",
+    "link": "https://www.marketwatch.com/story/chip-stocks-just-entered-a-new-bull-market-heres-what-history-says-could-happen-next-b4544248?mod=mw_rss_topstories",
     "source": "MarketWatch Top Stories",
-    "published": "2026-12-17T17:47:00+00:00",
-    "summary": "Commerce secretary says an indictment is coming “very soon” for former Megaspeed executive Alice Huang.",
+    "published": "2026-12-17T23:11:00+00:00",
+    "summary": "A major semiconductor index has seen muted performance, on average, in the weeks and months after exiting a bear market, while averaging more notable gains within a year.",
     "matched_keywords": [
-      "Chips"
+      "AI"
     ],
     "sentiment_label": "Bullish",
-    "sentiment_score": 0.25
+    "sentiment_score": 0.3976
   },
   {
-    "title": "How will Andy Burnham pay for his 10-year plan for Britain?",
-    "link": "https://www.theguardian.com/politics/2026/dec/17/how-will-andy-burnham-pay-for-his-10-year-plan-for-britain",
-    "source": "The Guardian Economics",
-    "published": "2026-12-17T17:39:14+00:00",
-    "summary": "<p>While the PM has costed some measures, such as increasing council house building, headroom for higher public spending is very limited</p><ul><li><p><a href=\"https://www.theguardian.com/politics/live/2026/dec/17/andy-burnham-10-year-plan-for-britain-trains-bus-house-building-water-ownership-latest-news-updates\"><strong>UK politics live – latest updates</strong></a></p></li></ul> <a href=\"https://www.theguardian.com/politics/2026/dec/17/how-will-andy-burnham-pay-for-his-10-year-plan-for-britain\">Continue reading...</a>",
+    "title": "Nike’s earnings test Wall Street’s patience with a turnaround that’s taking years to manifest",
+    "link": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-17T22:27:00+00:00",
+    "summary": "Revenue drops again, with particular weakness in Greater China.",
     "matched_keywords": [
       "AI"
     ],
     "sentiment_label": "Neutral",
-    "sentiment_score": -0.1027
+    "sentiment_score": -0.0772
+  },
+  {
+    "title": "Nvidia’s stock books its biggest gain since the day of Jensen Huang’s return as CEO",
+    "link": "https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-17T21:44:00+00:00",
+    "summary": "Shares of Nvidia climbed on reports of a new Anthropic chip deal along with general semiconductor enthusiasm.",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.8176
+  },
+  {
+    "title": "Moderna’s stock rallies as vaccine developed with Merck shows ‘encouraging’ results in bladder cancer",
+    "link": "https://www.marketwatch.com/story/modernas-stock-soars-25-as-cancer-vaccine-developde-with-merck-shows-encouraging-results-in-bladder-cancer-092db6b4?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-17T21:28:00+00:00",
+    "summary": "Shares of Moderna and Merck both jumped Thursday after the companies said they are moving forward with an “encouraging” Phase 2 clinical trial evaluating their experimental vaccine in a type of bladder cancer.",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bearish",
+    "sentiment_score": -0.8225
   },
   {
     "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
     "link": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
     "source": "CNBC Finance",
-    "published": "2026-12-17T16:27:31+00:00",
+    "published": "2026-12-17T19:40:59+00:00",
     "summary": "The policymaker noted there are growing signs that price increases from energy and tariffs are beginning to wane.",
     "matched_keywords": [
       "Fed",
@@ -37,11 +61,23 @@
     "sentiment_score": -0.6249
   },
   {
+    "title": "How will Andy Burnham pay for his 10-year plan for Britain?",
+    "link": "https://www.theguardian.com/politics/2026/dec/17/how-will-andy-burnham-pay-for-his-10-year-plan-for-britain",
+    "source": "The Guardian Economics",
+    "published": "2026-12-17T17:39:14+00:00",
+    "summary": "<p>While the PM has costed some measures, such as increasing council house building, headroom for higher public spending is very limited</p> <a href=\"https://www.theguardian.com/politics/2026/dec/17/how-will-andy-burnham-pay-for-his-10-year-plan-for-britain\">Continue reading...</a>",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Neutral",
+    "sentiment_score": -0.1027
+  },
+  {
     "title": "Bank of England leaves interest rates on hold at 4%",
     "link": "https://www.theguardian.com/business/2026/dec/17/bank-of-england-interest-rates-hold-uk-economy",
     "source": "The Guardian Economics",
     "published": "2026-12-17T16:19:44+00:00",
-    "summary": "<p>MPC vote wrongfoots City predictions of rise and underlines fears over strength of UK economy</p><ul><li><p><a href=\"https://www.theguardian.com/business/live/2026/dec/17/bank-of-england-interest-rates-european-central-bank-water-industry-latest-news-updates\">Business live – latest updates</a></p></li></ul><p>The Bank of England has kept interest rates on hold at 4%, underscoring concerns over the strength of the UK economy as households brace for higher winter energy bills fuelled by the conflict in the Middle East.</p><p>In a decision wrongfooting City predictions for a rise, the Bank’s monetary policy committee (MPC) voted by a narrow majority of five to four to hold its critical base rate unchanged, with the governor, Andrew Bailey, casting the deciding vote.</p> <a href=\"https://www.theguardian.com/business/2026/dec/17/bank-of-england-interest-rates-hold-uk-economy\">Continue reading...</a>",
+    "summary": "<p>MPC vote wrongfoots City predictions of rise and underlines fears over strength of UK economy</p><p>The Bank of England has kept interest rates on hold at 4%, underscoring concerns over the strength of the UK economy as households brace for higher winter energy bills fuelled by the conflict in the Middle East.</p><p>In a decision wrongfooting City predictions for a rise, the Bank’s monetary policy committee (MPC) voted by a narrow majority of five to four to hold its critical base rate unchanged, with the governor, Andrew Bailey, casting the deciding vote.</p> <a href=\"https://www.theguardian.com/business/2026/dec/17/bank-of-england-interest-rates-hold-uk-economy\">Continue reading...</a>",
     "matched_keywords": [
       "Interest Rates",
       "AI"
@@ -50,69 +86,17 @@
     "sentiment_score": 0.7964
   },
   {
-    "title": "Gen Z and millennials are saving in their 401(k)s earlier than any generation before them. So why are they raiding them?",
-    "link": "https://www.marketwatch.com/story/gen-z-and-millennials-are-saving-in-their-401-k-s-earlier-than-any-generation-before-them-so-why-are-they-raiding-them-ab4a207e?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-17T16:00:00+00:00",
-    "summary": "Everyday costs and shorter-term goals make saving for the future difficult for Gen Z and millennials",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bearish",
-    "sentiment_score": -0.3612
-  },
-  {
-    "title": "AI boom is driving up the cost of critical U.S. imports at the fastest pace on record",
-    "link": "https://www.marketwatch.com/story/ai-boom-is-driving-up-the-cost-of-critical-u-s-imports-at-the-fastest-pace-on-record-fc3c0416?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-17T15:57:00+00:00",
-    "summary": "The roots of the current inflation surge trace back to the Trump administration tariffs in 2025 and a spike in oil prices last spring after the start of the war with Iran. Now a historic investment boom in artificial intelligence is making inflation worse.",
-    "matched_keywords": [
-      "Oil",
-      "AI",
-      "Artificial Intelligence"
-    ],
-    "sentiment_label": "Bearish",
-    "sentiment_score": -0.7351
-  },
-  {
     "title": "Bank of England holds interest rates at 4%, but hints at rate rise in February – as it happened",
     "link": "https://www.theguardian.com/business/live/2026/dec/17/bank-of-england-interest-rates-european-central-bank-water-industry-latest-news-updates",
     "source": "The Guardian Economics",
     "published": "2026-12-17T15:46:03+00:00",
-    "summary": "<p>Bank of England policymakers voted 5-4 to leave rates on hold, in a ‘knife-edge’ decision</p><ul><li><p><a href=\"https://www.theguardian.com/business/2026/dec/17/bank-of-england-interest-rates-hold-uk-economy\"><strong>Bank of England leaves interest rates on hold at 4%</strong></a></p></li></ul><p><strong>Andy Burnham’s pledge to cap train ticket prices has hit the share price of booking site Trainline hard.</strong></p><p><strong>Trainline</strong> are down 15% this morning, after the PM pledged to bring in a 60p-a-mile cap for long-distance “anytime” train tickets, even if booked at the last minute – a move that would hit its revenues.</p> <a href=\"https://www.theguardian.com/business/live/2026/dec/17/bank-of-england-interest-rates-european-central-bank-water-industry-latest-news-updates\">Continue reading...</a>",
+    "summary": "<p>Bank of England policymakers voted 5-4 to leave rates on hold, in a ‘knife-edge’ decision</p><ul><li><p><a href=\"https://www.theguardian.com/business/2026/dec/17/bank-of-england-interest-rates-hold-uk-economy\">Bank of England leaves interest rates on hold at 4%</a></p></li></ul><p><strong>Andy Burnham’s pledge to cap train ticket prices has hit the share price of booking site Trainline hard.</strong></p><p><strong>Trainline</strong> are down 15% this morning, after the PM pledged to bring in a 60p-a-mile cap for long-distance “anytime” train tickets, even if booked at the last minute – a move that would hit its revenues.</p> <a href=\"https://www.theguardian.com/business/live/2026/dec/17/bank-of-england-interest-rates-european-central-bank-water-industry-latest-news-updates\">Continue reading...</a>",
     "matched_keywords": [
       "Interest Rates",
       "AI"
     ],
     "sentiment_label": "Bullish",
     "sentiment_score": 0.8176
-  },
-  {
-    "title": "Nvidia’s stock heads for its biggest gain since the day of Jensen Huang’s return",
-    "link": "https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-17T15:35:00+00:00",
-    "summary": "Shares of Nvidia climbed on reports of a new Anthropic chip deal along with general semiconductor enthusiasm.",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.8176
-  },
-  {
-    "title": "We planned a trip to Italy on our Social Security budget — and saved hundreds of dollars by using AI",
-    "link": "https://www.marketwatch.com/story/how-ai-helped-us-plan-a-trip-to-italy-on-our-social-security-budget-and-save-hundreds-of-dollars-e9d73e0d?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-17T15:30:00+00:00",
-    "summary": "Artificial intelligence helped us hammer out accommodations, transportation, activities, tours and restaurants",
-    "matched_keywords": [
-      "AI",
-      "Artificial Intelligence",
-      "Transport"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.8074
   },
   {
     "title": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
@@ -374,5 +358,17 @@
     ],
     "sentiment_label": "Bearish",
     "sentiment_score": -0.9495
+  },
+  {
+    "title": "Investment platform AJ Bell hit by cyber-attack – as it happened",
+    "link": "https://www.theguardian.com/business/live/2026/dec/14/bp-exits-north-sea-deal-meta-outages-facebook-instagram-whatsapp-latest-news-updates",
+    "source": "The Guardian Economics",
+    "published": "2026-12-14T15:28:57+00:00",
+    "summary": "<p>Rolling coverage of the latest economic and financial news</p><ul><li><p><a href=\"https://www.theguardian.com/business/2026/dec/14/aj-bell-investment-platform-cyber-attack-hack-hargreaves-lansdown\"><strong>AJ Bell investment platform says customers’ data accessed in cyber-attack</strong></a></p><p></p></li><li><p><a href=\"https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia\">Is Meta down? Instagram, Facebook and WhatsApp outage reported by users in US and Australia</a></p></li></ul><p><br /></p><p><strong>Britain’s Co-op, the member-owned group that runs food retail to funerals, has a new chief executive.</strong></p><p>Co-op has appointed Carol Welch as its new CEO. She’s the former UK and Ireland managing director of <strong>Odeon</strong> <strong>Cinemas</strong>, and has also held senior roles at <strong>Costa</strong> <strong>Coffee</strong>, <strong>Associated</strong> <strong>British</strong> <strong>Foods</strong>, <strong>Cadbury</strong> <strong>Schweppes</strong> and <strong>PepsiCo</strong>, as well as CEO of distribution firm <strong>A.F. Blakemore &amp; Son.</strong></p><p>“Carol is an outstanding leader with a proven track record of transforming and growing complex consumer-facing businesses. She combines strong commercial acumen with a deep understanding of the importance of customers, colleagues and communities. Her experience, values and leadership style make her the ideal person to lead the Co-op into its next chapter.”</p> <a href=\"https://www.theguardian.com/business/live/2026/dec/14/bp-exits-north-sea-deal-meta-outages-facebook-instagram-whatsapp-latest-news-updates\">Continue reading...</a>",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.9442
   }
 ]
