@@ -3,13 +3,38 @@
     "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
     "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
     "source": "MarketWatch Top Stories",
-    "published": "2026-12-19T21:30:00+00:00",
-    "summary": "“I’m referring to banks and other institutions being cyber attacked.”",
+    "published": "2026-12-20T17:05:00+00:00",
+    "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+    "matched_keywords": [
+      "Defense",
+      "AI"
+    ],
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.7269
+  },
+  {
+    "title": "Japan out, New Zealand in: how the best-value holiday spots are changing for Australians",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/21/japan-new-zealand-europe-best-value-holidays-overseas-travel-australian-dollar",
+    "source": "The Guardian Economics",
+    "published": "2026-12-20T14:00:09+00:00",
+    "summary": "<p>Favourable exchange rates aren’t the only factor influencing where Australians vacation overseas, but trends are starting to shift</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>A sluggish Australian dollar has made many overseas destinations painfully expensive this summer, but there are still a few bright spots where your holiday funds will go remarkably far.</p><p>To measure where travellers get the best value, Guardian Australia analysed five top-tier destinations – the US, UK, Japan, Europe and New Zealand – comparing exchange rate movements alongside local inflation, which tracks how fast prices are rising.</p> <a href=\"https://www.theguardian.com/australia-news/2026/dec/21/japan-new-zealand-europe-best-value-holidays-overseas-travel-australian-dollar\">Continue reading...</a>",
     "matched_keywords": [
       "AI"
     ],
-    "sentiment_label": "Bearish",
-    "sentiment_score": -0.2023
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.885
+  },
+  {
+    "title": "Labour risks slide towards negative net migration for shaky £10bn savings figure | Heather Stewart",
+    "link": "https://www.theguardian.com/business/2026/dec/20/labour-net-migration-savings-care-workers-settlement-rules",
+    "source": "The Guardian Economics",
+    "published": "2026-12-20T13:07:30+00:00",
+    "summary": "<p>The Treasury is soon likely to be fretting about the hit to economic growth as a result of changes to settlement rules</p><p>“People from overseas have always made a major contribution to the UK, economically and culturally,” says Andy Burnham in his ambitious 10-year plan for Britain.</p><p>The government will “reject calls for net zero migration or even net minus”, according to the 200-page tome published last week. But more controlled migration will mean that “communities across Britain can genuinely welcome newcomers, without fearing that change will come too quickly”.</p> <a href=\"https://www.theguardian.com/business/2026/dec/20/labour-net-migration-savings-care-workers-settlement-rules\">Continue reading...</a>",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.8358
   },
   {
     "title": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
@@ -22,18 +47,6 @@
     ],
     "sentiment_label": "Bullish",
     "sentiment_score": 0.7506
-  },
-  {
-    "title": "Wired headphones and digital cameras are topping wish lists again. Why the ‘retro tech’ comeback is just beginning.",
-    "link": "https://www.marketwatch.com/story/wired-headphones-and-digital-cameras-are-topping-wish-lists-again-why-the-retro-tech-comeback-is-just-beginning-5d2bd736?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-19T15:13:00+00:00",
-    "summary": "78% of Gen Z shoppers want nostalgic, screen-free gifts this holiday. Here’s why we’re returning to retro devices and analog everything.",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.729
   },
   {
     "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
@@ -364,18 +377,5 @@
     ],
     "sentiment_label": "Bullish",
     "sentiment_score": 0.7872
-  },
-  {
-    "title": "UK wage growth grinds to halt and unemployment rises",
-    "link": "https://www.theguardian.com/business/2026/dec/15/uk-wage-growth-unemployment-interest-rates",
-    "source": "The Guardian Economics",
-    "published": "2026-12-15T08:24:26+00:00",
-    "summary": "<p>Data comes in week Bank of England is expected to raise interest rates to combat rising inflation</p><p>Wage growth after inflation has ground to a halt and unemployment has risen, underlining the tough winter ahead for the UK’s consumers, according to the latest official snapshot of the jobs market.</p><p>Figures from the Office for National Statistics (ONS) show average growth in total earnings, including bonuses, fell to 3.3% in the three months to October, down from 3.6% in the three months to September.</p> <a href=\"https://www.theguardian.com/business/2026/dec/15/uk-wage-growth-unemployment-interest-rates\">Continue reading...</a>",
-    "matched_keywords": [
-      "Interest Rates",
-      "AI"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.7152
   }
 ]
