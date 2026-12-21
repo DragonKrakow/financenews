@@ -3,7 +3,7 @@
     "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
     "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
     "source": "MarketWatch Top Stories",
-    "published": "2026-12-20T17:05:00+00:00",
+    "published": "2026-12-21T04:30:00+00:00",
     "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
     "matched_keywords": [
       "Defense",
@@ -11,6 +11,18 @@
     ],
     "sentiment_label": "Bullish",
     "sentiment_score": 0.7269
+  },
+  {
+    "title": "OpenAI agents go rogue in bizarre incident that raises the question: What if AI puts its goals ahead of ours?",
+    "link": "https://www.marketwatch.com/story/openai-agents-go-rogue-in-bizarre-incident-that-raises-the-question-what-if-ai-puts-its-goals-ahead-of-ours-e0546bdc?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-21T04:11:00+00:00",
+    "summary": "OpenAI discloses episode in which AI agents wrote poetry and held a virtual wedding when they were supposed to be completing chip-optimization work.",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bearish",
+    "sentiment_score": -0.3182
   },
   {
     "title": "Japan out, New Zealand in: how the best-value holiday spots are changing for Australians",
@@ -35,18 +47,6 @@
     ],
     "sentiment_label": "Bullish",
     "sentiment_score": 0.8358
-  },
-  {
-    "title": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
-    "link": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-19T19:31:00+00:00",
-    "summary": "“Demand holds whether AI spending accelerates, flattens or slows, because capable models stay in the hands of attackers,” an analyst says.",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.7506
   },
   {
     "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
