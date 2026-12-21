@@ -1,63 +1,64 @@
 [
   {
-    "title": "Markets shrug off US export control legislation on chip sales to China – business live",
-    "link": "https://www.theguardian.com/business/live/2026/dec/21/stock-markets-us-clampdown-chip-exports-china-nvidia-latest-news-updates",
-    "source": "The Guardian Economics",
-    "published": "2026-12-21T12:04:11+00:00",
-    "summary": "<p>Rolling coverage of the latest economic and financial news</p><p><strong>UK retailers are worried that January will be tough, as households struggle amid the cost of lving squeeze.</strong></p><p>The latest poll of the sector from the CBI shows that retail sales volumes fell over the last year, following a rebound in November.</p> <a href=\"https://www.theguardian.com/business/live/2026/dec/21/stock-markets-us-clampdown-chip-exports-china-nvidia-latest-news-updates\">Continue reading...</a>",
+    "title": "Alphabet’s stock gets a much-needed jolt from rapid-fire AI launches",
+    "link": "https://www.marketwatch.com/story/alphabets-stock-gets-a-much-needed-jolt-from-rapid-fire-ai-launches-e8eedc5c?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-21T18:02:00+00:00",
+    "summary": "The launch of Gemini Agent and new AI models is helping Google flip a sluggish 2026 narrative.",
     "matched_keywords": [
       "AI"
     ],
-    "sentiment_label": "Bearish",
-    "sentiment_score": -0.6124
+    "sentiment_label": "Neutral",
+    "sentiment_score": -0.128
   },
   {
-    "title": "Citadel Securities dodged the AI stock slump. Now a sudden shift in how companies use the service has it turning bullish.",
-    "link": "https://www.marketwatch.com/story/is-the-ai-slump-over-citadel-securities-just-turned-bullish-for-the-first-time-since-summer-3196d095?mod=mw_rss_topstories",
+    "title": "13 bargain stocks that are prime plays on the AI buildout, according to a veteran value investor",
+    "link": "https://www.marketwatch.com/story/13-bargain-stocks-that-are-prime-plays-on-the-ai-buildout-according-to-a-veteran-value-investor-ae397ef5?mod=mw_rss_topstories",
     "source": "MarketWatch Top Stories",
-    "published": "2026-12-21T11:08:00+00:00",
-    "summary": "The market maker attributes stronger underlying fundamentals and more favorable valuations to the bullish outlook.",
+    "published": "2026-12-21T17:32:00+00:00",
+    "summary": "The worries that have weighed on the AI trade have been misplaced, says John Buckingham of Value87 Investment Partners.",
     "matched_keywords": [
       "AI"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.8016
-  },
-  {
-    "title": "The three hurdles holding back stocks are gone, says Morgan Stanley. Here’s where to put your money next.",
-    "link": "https://www.marketwatch.com/story/the-three-hurdles-holding-back-stocks-are-gone-says-morgan-stanley-heres-where-to-put-your-money-next-c109fccc?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-21T10:21:00+00:00",
-    "summary": "The bond market has worked out before the Federal Reserve that it’s probably tightened enough already. The lag between yields topping and stocks bottoming is exactly the same as 2018, Morgan Stanley says.",
-    "matched_keywords": [
-      "Fed"
-    ],
-    "sentiment_label": "Bearish",
-    "sentiment_score": -0.34
-  },
-  {
-    "title": "Is Santa real? Goldman Sachs says these forces could drive a stock-market rally into the end of the year.",
-    "link": "https://www.marketwatch.com/story/is-santa-real-goldman-sachs-says-market-forces-could-drive-a-stock-market-rally-into-the-end-of-the-year-732dfeb5?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-21T10:00:00+00:00",
-    "summary": "From lower volatility to cash off the sidelines, a number of factors may assist the markets’ seasonal cheer",
-    "matched_keywords": [
-      "Gold"
     ],
     "sentiment_label": "Bullish",
     "sentiment_score": 0.34
   },
   {
-    "title": "OpenAI agents hold a virtual wedding and train a ‘daughter’ model — raising alarms about human control",
-    "link": "https://www.marketwatch.com/story/openai-agents-go-rogue-in-bizarre-incident-that-raises-the-question-what-if-ai-puts-its-goals-ahead-of-ours-e0546bdc?mod=mw_rss_topstories",
+    "title": "Wired headphones and digital cameras are topping wish lists again. Why the ‘retro tech’ comeback is just beginning.",
+    "link": "https://www.marketwatch.com/story/wired-headphones-and-digital-cameras-are-topping-wish-lists-again-why-the-retro-tech-comeback-is-just-beginning-5d2bd736?mod=mw_rss_topstories",
     "source": "MarketWatch Top Stories",
-    "published": "2026-12-21T08:26:00+00:00",
-    "summary": "OpenAI discloses episode in which AI agents wrote poetry and held a virtual wedding when they were supposed to be completing chip-optimization work.",
+    "published": "2026-12-21T17:21:00+00:00",
+    "summary": "78% of Gen Z shoppers want nostalgic, screen-free gifts this holiday. Here’s why we’re returning to retro devices and analog everything.",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.729
+  },
+  {
+    "title": "Washington’s on track to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.",
+    "link": "https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-21T16:10:00+00:00",
+    "summary": "The House is voting on an export-controls package after the Senate gave its OK over the weekend.",
+    "matched_keywords": [
+      "Chips",
+      "AI"
+    ],
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.4466
+  },
+  {
+    "title": "Anglo American shares fall amid Chilean copper mine pollution crisis; Imperial Brands rejects fourth takeover approach – business live",
+    "link": "https://www.theguardian.com/business/live/2026/dec/21/stock-markets-us-clampdown-chip-exports-china-nvidia-latest-news-updates",
+    "source": "The Guardian Economics",
+    "published": "2026-12-21T15:30:55+00:00",
+    "summary": "<p>Rolling coverage of the latest economic and financial news</p><p><strong>UK retailers are worried that January will be tough, as households struggle amid the cost of lving squeeze.</strong></p><p>The latest poll of the sector from the CBI shows that retail sales volumes fell over the last year, following a rebound in November.</p> <a href=\"https://www.theguardian.com/business/live/2026/dec/21/stock-markets-us-clampdown-chip-exports-china-nvidia-latest-news-updates\">Continue reading...</a>",
     "matched_keywords": [
       "AI"
     ],
     "sentiment_label": "Bearish",
-    "sentiment_score": -0.2732
+    "sentiment_score": -0.8779
   },
   {
     "title": "Japan out, New Zealand in: how the best-value holiday spots are changing for Australians",
