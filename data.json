@@ -1,5 +1,79 @@
 [
   {
+    "title": "Nvidia and other chip stocks slide after the Match Act passes. China’s next move is the big question.",
+    "link": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-22T17:30:00+00:00",
+    "summary": "China may wait to see how strictly the rule is implemented by the U.S. and its allies before retaliating, analysts say.",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Neutral",
+    "sentiment_score": 0.0
+  },
+  {
+    "title": "Cybersecurity is turning into the next big AI trade after an ‘unprecedented’ wave of attacks",
+    "link": "https://www.marketwatch.com/story/cybersecurity-is-turning-into-the-next-big-ai-trade-after-an-unprecedented-wave-of-attacks-529e807c?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-22T16:40:00+00:00",
+    "summary": "Protecting against quantum attacks was once thought of as a research question. Now, it’s starting to become an investment reality.",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bearish",
+    "sentiment_score": -0.7003
+  },
+  {
+    "title": "I’m 32 and want to invest in prediction markets. Is this a bad way to diversify my portfolio?",
+    "link": "https://www.marketwatch.com/story/im-32-and-want-to-invest-in-prediction-markets-is-this-a-bad-way-to-diversify-my-portfolio-a2a20088?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-22T16:11:00+00:00",
+    "summary": "“Would allocating 1% to 5% of my portfolio to prediction markets be prudent, and could it provide a meaningful hedge against broader market risk?”",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bearish",
+    "sentiment_score": -0.3094
+  },
+  {
+    "title": "Home buyers may be stuck with 7% mortgage rates next year. Blame the AI borrowing spree.",
+    "link": "https://www.marketwatch.com/story/home-buyers-may-be-stuck-with-7-mortgage-rates-next-year-blame-the-ai-borrowing-spree-affb14c2?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-22T16:10:00+00:00",
+    "summary": "Americans’ financial lives are quickly getting tied to AI’s future — and all the challenges and opportunities of the technology.",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Neutral",
+    "sentiment_score": -0.128
+  },
+  {
+    "title": "Oil price jumps over 3% after latest Middle East tanker attacks – as it happened",
+    "link": "https://www.theguardian.com/business/live/2026/dec/22/uk-economy-living-standards-growth-downgraded-government-borrowing-latest-news-updatesness-live",
+    "source": "The Guardian Economics",
+    "published": "2026-12-22T15:00:20+00:00",
+    "summary": "<p>Real household disposable income per head growth was flat in July-September 2026, new data shows</p><ul><li><p><a href=\"https://www.theguardian.com/business/2026/dec/22/uk-government-borrowing-november-debt-interest-rates-ons?googsrc=ai-uk\">UK borrowed less than expected last month as debt interest rates fall</a></p></li></ul><p><a href=\"https://www.theguardian.com/business/live/2026/dec/22/uk-economy-living-standards-growth-downgraded-government-borrowing-latest-news-updatesness-live?page=with%3Ablock-6b2a1a7f8f08f9c1db722630#block-6b2a1a7f8f08f9c1db722630\">Today’s downward revision to UK growth in the last quarter to 0.6%</a> takes a little of the shine off the economic good news story.</p><p>So says <strong>Danni Hewson, </strong>head of financial analysis at <strong>AJ</strong> <strong>Bell</strong>, who explains:</p><p>“While the headline figure suggests the economy was still moving in the right direction between July and September, the picture for households is considerably less rosy.</p><p>“Real disposable income per head flatlined in the third quarter, suggesting that despite economic growth, many families weren’t feeling any better off as cost-of-living pressures continued to bite.</p> <a href=\"https://www.theguardian.com/business/live/2026/dec/22/uk-economy-living-standards-growth-downgraded-government-borrowing-latest-news-updatesness-live\">Continue reading...</a>",
+    "matched_keywords": [
+      "Interest Rates",
+      "Oil",
+      "AI"
+    ],
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.7163
+  },
+  {
+    "title": "Britain may veto Argentina joining trade deal over ‘economic warfare’ against Falklands",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/22/britain-may-veto-argentina-joining-trade-deal-over-economic-warfare-against-falklands",
+    "source": "The Guardian Economics",
+    "published": "2026-12-22T15:00:06+00:00",
+    "summary": "<p>Exclusive: UK is already member of Pacific partnership and wants Milei’s government to stop threats against islands’ economy and people</p><p>Britain is poised to block Argentina’s bid to join a Pacific trade deal potentially worth billions to its economy in response to the “economic warfare” being waged on the Falkland Islands.</p><p>The use of a British veto over Argentina’s application is being considered by ministers as they seek to force president Javier Milei to back down on recent threats.</p> <a href=\"https://www.theguardian.com/uk-news/2026/dec/22/britain-may-veto-argentina-joining-trade-deal-over-economic-warfare-against-falklands\">Continue reading...</a>",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bearish",
+    "sentiment_score": -0.4215
+  },
+  {
     "title": "UK borrows less than expected in November as debt interest rates fall",
     "link": "https://www.theguardian.com/business/2026/dec/22/uk-government-borrowing-november-debt-interest-rates-ons",
     "source": "The Guardian Economics",
@@ -11,79 +85,6 @@
     ],
     "sentiment_label": "Bearish",
     "sentiment_score": -0.7003
-  },
-  {
-    "title": "UK living standards stagnated in last quarter as growth downgraded – business live",
-    "link": "https://www.theguardian.com/business/live/2026/dec/22/uk-economy-living-standards-growth-downgraded-government-borrowing-latest-news-updatesness-live",
-    "source": "The Guardian Economics",
-    "published": "2026-12-22T11:27:08+00:00",
-    "summary": "<p>Real household disposable income per head growth was flat in July-September 2026, new data shows</p><ul><li><p><a href=\"https://www.theguardian.com/business/2026/dec/22/uk-government-borrowing-november-debt-interest-rates-ons?googsrc=ai-uk\">UK borrowed less than expected last month as debt interest rates fall</a></p></li></ul><p><a href=\"https://www.theguardian.com/business/live/2026/dec/22/uk-economy-living-standards-growth-downgraded-government-borrowing-latest-news-updatesness-live?page=with%3Ablock-6b2a1a7f8f08f9c1db722630#block-6b2a1a7f8f08f9c1db722630\">Today’s downward revision to UK growth in the last quarter to 0.6%</a> takes a little of the shine off the economic good news story.</p><p>So says <strong>Danni Hewson, </strong>head of financial analysis at <strong>AJ</strong> <strong>Bell</strong>, who explains:</p><p>“While the headline figure suggests the economy was still moving in the right direction between July and September, the picture for households is considerably less rosy.</p><p>“Real disposable income per head flatlined in the third quarter, suggesting that despite economic growth, many families weren’t feeling any better off as cost-of-living pressures continued to bite.</p> <a href=\"https://www.theguardian.com/business/live/2026/dec/22/uk-economy-living-standards-growth-downgraded-government-borrowing-latest-news-updatesness-live\">Continue reading...</a>",
-    "matched_keywords": [
-      "Interest Rates",
-      "AI"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.8879
-  },
-  {
-    "title": "Nvidia and ASML’s stocks fall after Congress passes the Match Act. Why Beijing may hold its fire.",
-    "link": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-22T10:57:00+00:00",
-    "summary": "Semiconductor stocks are slumping Tuesday in premarket trade in the wake of the House following the Senate in passing export-restriction laws, though analysts say China may wait before retaliating.",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bearish",
-    "sentiment_score": -0.34
-  },
-  {
-    "title": "Goldman’s economics team got more right than wrong — except the part that mattered most to your wallet",
-    "link": "https://www.marketwatch.com/story/goldmans-economics-team-got-more-right-than-wrong-except-the-part-that-mattered-most-to-your-wallet-026dc1c2?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-22T10:18:00+00:00",
-    "summary": "In a year of surprises, Goldman Sachs economists was good at predicting how the economy would evolve — with one notable miss.",
-    "matched_keywords": [
-      "Gold"
-    ],
-    "sentiment_label": "Neutral",
-    "sentiment_score": -0.0422
-  },
-  {
-    "title": "My friend of 35 years is obsessed with other people’s mortgages and house values. Is it time to end the friendship?",
-    "link": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-22T10:15:00+00:00",
-    "summary": "“We’re both married, and over the decades we’ve raised children.”",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.7964
-  },
-  {
-    "title": "Why Citi says stocks have room to breathe right now, yet are missing a crucial spark",
-    "link": "https://www.marketwatch.com/story/why-citi-says-stocks-have-room-to-breathe-right-now-yet-are-missing-a-crucial-spark-9c095461?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-22T10:13:00+00:00",
-    "summary": "Earnings revisions have slowed markedly in the last quarter of 2026, removing some of the impetus behind stocks. Good fourth-quarter numbers hitting the tape in January could fuel further gains.",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.6124
-  },
-  {
-    "title": "Is it fair to ask a family member for a loan right before Christmas?",
-    "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-22T01:35:00+00:00",
-    "summary": "“I participate in a 12-step program and enabling is something we don’t do.”",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.3182
   },
   {
     "title": "Small businesses are betting against their own losses. Here’s how it could pay off",
