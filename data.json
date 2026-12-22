@@ -3,13 +3,25 @@
     "title": "Is it fair to ask a family member for a loan right before Christmas?",
     "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
     "source": "MarketWatch Top Stories",
-    "published": "2026-12-21T23:30:00+00:00",
+    "published": "2026-12-22T01:35:00+00:00",
     "summary": "“I participate in a 12-step program and enabling is something we don’t do.”",
     "matched_keywords": [
       "AI"
     ],
     "sentiment_label": "Bullish",
     "sentiment_score": 0.3182
+  },
+  {
+    "title": "Small businesses are betting against their own losses. Here’s how it could pay off",
+    "link": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
+    "source": "CNBC Finance",
+    "published": "2026-12-22T01:08:17+00:00",
+    "summary": "Small businesses are increasingly using prediction markets to hedge operating risks, but low liquidity, wide spreads and basis risk can limit the upsides.",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bearish",
+    "sentiment_score": -0.7845
   },
   {
     "title": "SpaceX shares are landing in ‘Trump accounts.’ This is the best way to use that investment.",
@@ -275,18 +287,6 @@
     ],
     "sentiment_label": "Bearish",
     "sentiment_score": -0.9144
-  },
-  {
-    "title": "Small businesses are betting against their own losses. Here’s how it could pay off",
-    "link": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
-    "source": "CNBC Finance",
-    "published": "2026-12-17T05:07:40+00:00",
-    "summary": "Small businesses are increasingly using prediction markets to hedge operating risks, but low liquidity, wide spreads and basis risk can limit the upsides.",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bearish",
-    "sentiment_score": -0.7845
   },
   {
     "title": "Australia’s unemployment rate drops to 4.8%, reversing recent run of job losses",
