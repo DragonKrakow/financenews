@@ -1,5 +1,17 @@
 [
   {
+    "title": "Is it fair to ask a family member for a loan right before Christmas?",
+    "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-23T01:00:00+00:00",
+    "summary": "“I participate in a 12-step program and enabling is something we don’t do.”",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.3182
+  },
+  {
     "title": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?",
     "link": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
     "source": "MarketWatch Top Stories",
@@ -22,18 +34,6 @@
     ],
     "sentiment_label": "Neutral",
     "sentiment_score": 0.0
-  },
-  {
-    "title": "Is it fair to ask a family member for a loan right before Christmas?",
-    "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-22T21:30:00+00:00",
-    "summary": "“I participate in a 12-step program and enabling is something we don’t do.”",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.3182
   },
   {
     "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
