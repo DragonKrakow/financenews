@@ -1,5 +1,81 @@
 [
   {
+    "title": "Largest U.S. grid operator misses power target again as AI demand outpaces new supply 2-to-1",
+    "link": "https://www.marketwatch.com/story/largest-u-s-grid-operator-misses-power-target-again-as-ai-demand-outpaces-new-supply-2-to-1-e491d5d5?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-23T11:52:00+00:00",
+    "summary": "PJM Interconnection’s capacity auction for 2029 to 2030 came 16.3 gigawatts below its target for the period.",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bearish",
+    "sentiment_score": -0.34
+  },
+  {
+    "title": "Santa rally lifts shares at London stock market as oil falls; China ‘considering rare earth export curbs’ – business live",
+    "link": "https://www.theguardian.com/business/live/2026/dec/23/santa-rally-stock-markets-oil-price-trump-iran-latest-news-updates",
+    "source": "The Guardian Economics",
+    "published": "2026-12-23T11:32:53+00:00",
+    "summary": "<p>Rolling coverage of the latest economic and financial news, on the final full trading day before Christmas in London</p><p><strong>Stocks are continuing to rally in London, lifting the FTSE 100 share index up by 0.75%.</strong></p><p>The blue-chip Footsie is now up 82 points at 10,884, the highest since 10 December.</p> <a href=\"https://www.theguardian.com/business/live/2026/dec/23/santa-rally-stock-markets-oil-price-trump-iran-latest-news-updates\">Continue reading...</a>",
+    "matched_keywords": [
+      "Oil"
+    ],
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.5267
+  },
+  {
+    "title": "Trump warns a unanimous chip-export bill could spark a ‘large-scale trade war.’ Here’s how he could still derail it.",
+    "link": "https://www.marketwatch.com/story/trump-warns-a-unanimous-chip-export-bill-could-spark-a-large-scale-trade-war-heres-how-he-could-still-derail-it-a6cd43d8?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-23T11:19:00+00:00",
+    "summary": "",
+    "matched_keywords": [
+      "Trade War",
+      "AI"
+    ],
+    "sentiment_label": "Neutral",
+    "sentiment_score": -0.1779
+  },
+  {
+    "title": "Excluding Fed decision days, the S&P 500 would be 55% lower — and that’s just one of Goldman Sachs’s wildest market stats",
+    "link": "https://www.marketwatch.com/story/the-s-p-500-would-be-trading-at-3-290-if-you-take-out-all-fed-decision-days-e3fc11cc?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-23T11:16:00+00:00",
+    "summary": "A wild stat courtesy of Goldman Sachs: The S&amp;P 500 would be trading at 3,290 — 55% below current levels — if the returns from Federal Reserve interest-rate decision days and the trading day before were removed.",
+    "matched_keywords": [
+      "Fed",
+      "Gold"
+    ],
+    "sentiment_label": "Neutral",
+    "sentiment_score": 0.0772
+  },
+  {
+    "title": "Trump says a shrinking US population is a ‘major win’ – but it’s bad news for jobs",
+    "link": "https://www.theguardian.com/business/2026/dec/23/trump-shrinking-population-immigration-jobs",
+    "source": "The Guardian Economics",
+    "published": "2026-12-23T11:00:31+00:00",
+    "summary": "<p>The immigration crackdown has stalled population growth but the evidence suggests US-born workers will not benefit</p><p>In 2016, when Donald Trump launched his first successful run for the presidency, Joseph Chamie, a demographer who once headed the United Nations Population Division, made an <a href=\"https://www.nytimes.com/2016/09/21/business/immigration-reform-disparate-ideas-disparate-futures.html\">interesting prediction</a>: were Trump to win, by 2024 the population of the United States would probably have shrunk by about 1 million people, to 323 million.</p><p>Trump missed the target, failing to deliver on his promise to cut the immigrant population. He is now, however, set to prove Chamie right.</p> <a href=\"https://www.theguardian.com/business/2026/dec/23/trump-shrinking-population-immigration-jobs\">Continue reading...</a>",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.8765
+  },
+  {
+    "title": "SoftBank’s $200 billion OpenAI bet: Why Masayoshi Son isn’t worried about a dot-com repeat",
+    "link": "https://www.marketwatch.com/story/softbanks-200-billion-openai-bet-why-masayoshi-son-isnt-worried-about-a-dot-com-repeat-21b2e73a?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-23T10:58:00+00:00",
+    "summary": "Artificial intelligence plus physical robotics is going to be responsible for 40% of the world’s gross domestic product by 2040 and generate around $25 trillion in profits is the sensational forecast by the founder and chief executive of Japan’s SoftBank, Masayoshi San.",
+    "matched_keywords": [
+      "AI",
+      "Artificial Intelligence",
+      "Robotics"
+    ],
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.4588
+  },
+  {
     "title": "Is it fair to ask a family member for a loan right before Christmas?",
     "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
     "source": "MarketWatch Top Stories",
@@ -10,55 +86,6 @@
     ],
     "sentiment_label": "Bullish",
     "sentiment_score": 0.3182
-  },
-  {
-    "title": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?",
-    "link": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-23T00:16:00+00:00",
-    "summary": "“We’re both married, and over the decades we’ve raised children.”",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.6597
-  },
-  {
-    "title": "Nvidia and other chip stocks slide after the Match Act passes. China’s next move is the big question.",
-    "link": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-22T22:45:00+00:00",
-    "summary": "China may wait to see how strictly the rule is implemented by the U.S. and its allies before retaliating, analysts say.",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Neutral",
-    "sentiment_score": 0.0
-  },
-  {
-    "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-    "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-22T21:00:00+00:00",
-    "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
-    "matched_keywords": [
-      "Defense",
-      "AI"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.7269
-  },
-  {
-    "title": "SpaceX achieves its ‘holy grail’ — and Wall Street should pay attention",
-    "link": "https://www.marketwatch.com/story/spacex-achieves-its-holy-grail-and-wall-street-should-pay-attention-cdfa384f?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-22T21:00:00+00:00",
-    "summary": "While SpaceX’s valuation is mostly driven by AI pursuits now, an analyst says the company’s latest rocketry accomplishment is important, as it paves the way for more frequent launches.",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Neutral",
-    "sentiment_score": 0.1027
   },
   {
     "title": "The Guardian view on Javier Milei’s recession: the familiar failures of free-market fundamentalism | Editorial",
@@ -351,30 +378,5 @@
     ],
     "sentiment_label": "Bearish",
     "sentiment_score": -0.6662
-  },
-  {
-    "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
-    "link": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
-    "source": "CNBC Finance",
-    "published": "2026-12-16T22:44:02+00:00",
-    "summary": "Two bank ETFs fell for 12 straight sessions through Tuesday’s close as investors weighed a flattening Treasury yield curve and cybersecurity risks.",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bearish",
-    "sentiment_score": -0.624
-  },
-  {
-    "title": "US homebuilders’ confidence falls to 15-year low in warning for 2027 economy",
-    "link": "https://www.theguardian.com/business/2026/dec/16/us-homebuilders-confidence-falls",
-    "source": "The Guardian Economics",
-    "published": "2026-12-16T17:28:12+00:00",
-    "summary": "<p>NAHB says confidence is at lowest level since December 2011 due to ‘high mortgage rates and economic uncertainty’ </p><p>US homebuilder sentiment reached a 15-year low in December, missing analysts’ expectations, despite the dip in mortgage interest rates. The National Association of Home ‌Builders/Wells Fargo Housing Market Index released on Wednesday showed builder confidence falling one point to 24 this month, the lowest level since December 2011.</p><p>Analysts had forecast the index would remain unchanged ​at 25. The scale runs from 0 to 100, with 50 as the neutral threshold that signals negative conditions. A year ago, in December 2025, the index stood at 39.</p> <a href=\"https://www.theguardian.com/business/2026/dec/16/us-homebuilders-confidence-falls\">Continue reading...</a>",
-    "matched_keywords": [
-      "Interest Rates",
-      "AI"
-    ],
-    "sentiment_label": "Bearish",
-    "sentiment_score": -0.4588
   }
 ]
