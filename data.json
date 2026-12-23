@@ -1,53 +1,101 @@
 [
   {
-    "title": "Largest U.S. grid operator misses power target again as AI demand outpaces new supply 2-to-1",
-    "link": "https://www.marketwatch.com/story/largest-u-s-grid-operator-misses-power-target-again-as-ai-demand-outpaces-new-supply-2-to-1-e491d5d5?mod=mw_rss_topstories",
+    "title": "How AI helped us plan our 55th anniversary trip to Italy",
+    "link": "https://www.marketwatch.com/story/how-ai-helped-us-plan-a-trip-to-italy-on-our-social-security-budget-and-save-hundreds-of-dollars-e9d73e0d?mod=mw_rss_topstories",
     "source": "MarketWatch Top Stories",
-    "published": "2026-12-23T11:52:00+00:00",
-    "summary": "PJM Interconnection’s capacity auction for 2029 to 2030 came 16.3 gigawatts below its target for the period.",
+    "published": "2026-12-23T17:44:00+00:00",
+    "summary": "Artificial intelligence helped us hammer out accommodations, transportation, activities, tours and restaurants",
+    "matched_keywords": [
+      "AI",
+      "Artificial Intelligence",
+      "Transport"
+    ],
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.4767
+  },
+  {
+    "title": "Why history gives the stock market a 74.1% chance of rising again in 2027",
+    "link": "https://www.marketwatch.com/story/why-history-gives-the-stock-market-a-74-1-chance-of-rising-again-in-2027-85f05ac2?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-23T17:36:00+00:00",
+    "summary": "Investors are often guilty of the ‘gambler’s fallacy.’ But here’s how the odds actually work.",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Neutral",
+    "sentiment_score": -0.1027
+  },
+  {
+    "title": "Software engineers are having an identity crisis: ‘No one here is writing code anymore’",
+    "link": "https://www.marketwatch.com/story/software-engineers-are-having-an-identity-crisis-no-one-here-is-writing-code-anymore-023ed473?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-23T17:12:00+00:00",
+    "summary": "Some software engineers dread babysitting AI agents all day. Others like the challenge of delving deeper into product design.",
     "matched_keywords": [
       "AI"
     ],
     "sentiment_label": "Bearish",
-    "sentiment_score": -0.34
+    "sentiment_score": -0.6486
   },
   {
-    "title": "Santa rally lifts shares at London stock market as oil falls; China ‘considering rare earth export curbs’ – business live",
-    "link": "https://www.theguardian.com/business/live/2026/dec/23/santa-rally-stock-markets-oil-price-trump-iran-latest-news-updates",
-    "source": "The Guardian Economics",
-    "published": "2026-12-23T11:32:53+00:00",
-    "summary": "<p>Rolling coverage of the latest economic and financial news, on the final full trading day before Christmas in London</p><p><strong>Stocks are continuing to rally in London, lifting the FTSE 100 share index up by 0.75%.</strong></p><p>The blue-chip Footsie is now up 82 points at 10,884, the highest since 10 December.</p> <a href=\"https://www.theguardian.com/business/live/2026/dec/23/santa-rally-stock-markets-oil-price-trump-iran-latest-news-updates\">Continue reading...</a>",
+    "title": "Rare-earth stocks surge as China weighs banning critical-mineral exports, threatening new U.S. trade war",
+    "link": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-23T16:59:00+00:00",
+    "summary": "China is reportedly threatening to curb its rare-earth sales in the wake of Washington’s move to restrict chip exports.",
     "matched_keywords": [
-      "Oil"
+      "Trade War"
+    ],
+    "sentiment_label": "Bearish",
+    "sentiment_score": -0.9231
+  },
+  {
+    "title": "AI is hungry for energy and debt — and individual investors could help feed it in 2027",
+    "link": "https://www.marketwatch.com/story/ai-is-hungry-for-energy-and-debt-and-individual-investors-could-help-feed-it-in-2027-fb6291e3?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-23T16:55:00+00:00",
+    "summary": "“Prepay” energy municipal bonds are a new frontier for AI funding.",
+    "matched_keywords": [
+      "AI"
     ],
     "sentiment_label": "Bullish",
     "sentiment_score": 0.5267
   },
   {
-    "title": "Trump warns a unanimous chip-export bill could spark a ‘large-scale trade war.’ Here’s how he could still derail it.",
-    "link": "https://www.marketwatch.com/story/trump-warns-a-unanimous-chip-export-bill-could-spark-a-large-scale-trade-war-heres-how-he-could-still-derail-it-a6cd43d8?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-23T11:19:00+00:00",
-    "summary": "",
+    "title": "FTSE 100 jumps 1% in Santa rally, as Imperial Brands receives ‘best and final’ takeover offer – as it happened",
+    "link": "https://www.theguardian.com/business/live/2026/dec/23/santa-rally-stock-markets-oil-price-trump-iran-latest-news-updates",
+    "source": "The Guardian Economics",
+    "published": "2026-12-23T16:48:28+00:00",
+    "summary": "<p>Rolling coverage of the latest economic and financial news, on the final full trading day before Christmas in London</p><p><strong>Stocks are continuing to rally in London, lifting the FTSE 100 share index up by 0.75%.</strong></p><p>The blue-chip Footsie is now up 82 points at 10,884, the highest since 10 December.</p> <a href=\"https://www.theguardian.com/business/live/2026/dec/23/santa-rally-stock-markets-oil-price-trump-iran-latest-news-updates\">Continue reading...</a>",
     "matched_keywords": [
-      "Trade War",
-      "AI"
+      "Oil"
     ],
-    "sentiment_label": "Neutral",
-    "sentiment_score": -0.1779
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.296
   },
   {
-    "title": "Excluding Fed decision days, the S&P 500 would be 55% lower — and that’s just one of Goldman Sachs’s wildest market stats",
-    "link": "https://www.marketwatch.com/story/the-s-p-500-would-be-trading-at-3-290-if-you-take-out-all-fed-decision-days-e3fc11cc?mod=mw_rss_topstories",
+    "title": "The AI investment boom drove the economy in 2026. Is it running out of steam?",
+    "link": "https://www.marketwatch.com/story/the-ai-investment-boom-drove-the-economy-in-2026-is-it-running-out-of-steam-c8f7725c?mod=mw_rss_topstories",
     "source": "MarketWatch Top Stories",
-    "published": "2026-12-23T11:16:00+00:00",
-    "summary": "A wild stat courtesy of Goldman Sachs: The S&amp;P 500 would be trading at 3,290 — 55% below current levels — if the returns from Federal Reserve interest-rate decision days and the trading day before were removed.",
+    "published": "2026-12-23T16:35:00+00:00",
+    "summary": "AI skepticism has pummeled the stock market in the past month.",
     "matched_keywords": [
-      "Fed",
-      "Gold"
+      "AI"
     ],
-    "sentiment_label": "Neutral",
-    "sentiment_score": 0.0772
+    "sentiment_label": "Bearish",
+    "sentiment_score": -0.25
+  },
+  {
+    "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
+    "link": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
+    "source": "CNBC Finance",
+    "published": "2026-12-23T15:55:45+00:00",
+    "summary": "Smaller firms are developing solutions to prevent breaches that target business software instead of just infrastructure, says Threat Point's Zulfikar Ramzan.",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bearish",
+    "sentiment_score": -0.6369
   },
   {
     "title": "Trump says a shrinking US population is a ‘major win’ – but it’s bad news for jobs",
@@ -60,32 +108,6 @@
     ],
     "sentiment_label": "Bullish",
     "sentiment_score": 0.8765
-  },
-  {
-    "title": "SoftBank’s $200 billion OpenAI bet: Why Masayoshi Son isn’t worried about a dot-com repeat",
-    "link": "https://www.marketwatch.com/story/softbanks-200-billion-openai-bet-why-masayoshi-son-isnt-worried-about-a-dot-com-repeat-21b2e73a?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-23T10:58:00+00:00",
-    "summary": "Artificial intelligence plus physical robotics is going to be responsible for 40% of the world’s gross domestic product by 2040 and generate around $25 trillion in profits is the sensational forecast by the founder and chief executive of Japan’s SoftBank, Masayoshi San.",
-    "matched_keywords": [
-      "AI",
-      "Artificial Intelligence",
-      "Robotics"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.4588
-  },
-  {
-    "title": "Is it fair to ask a family member for a loan right before Christmas?",
-    "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-23T01:00:00+00:00",
-    "summary": "“I participate in a 12-step program and enabling is something we don’t do.”",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.3182
   },
   {
     "title": "The Guardian view on Javier Milei’s recession: the familiar failures of free-market fundamentalism | Editorial",
@@ -343,18 +365,6 @@
     "sentiment_score": 0.875
   },
   {
-    "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
-    "link": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
-    "source": "CNBC Finance",
-    "published": "2026-12-17T13:51:23+00:00",
-    "summary": "Smaller firms are developing solutions to prevent breaches that target business software instead of just infrastructure, says Threat Point's Zulfikar Ramzan.",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bearish",
-    "sentiment_score": -0.6369
-  },
-  {
     "title": "Thursday briefing: Britain struggles to stick to 10-year plans, so why do we bother?",
     "link": "https://www.theguardian.com/world/2026/dec/17/thursday-briefing-britain-struggles-to-stick-to-10-year-plans-so-why-do-we-bother",
     "source": "The Guardian Economics",
@@ -366,17 +376,5 @@
     ],
     "sentiment_label": "Bearish",
     "sentiment_score": -0.9144
-  },
-  {
-    "title": "Australia’s unemployment rate drops to 4.8%, reversing recent run of job losses",
-    "link": "https://www.theguardian.com/business/2026/dec/17/australia-unemployment-rate-figures-december-economy-jobs-interest-rates-cost-of-living",
-    "source": "The Guardian Economics",
-    "published": "2026-12-17T04:29:22+00:00",
-    "summary": "<p>Australian Bureau of Statistics figures offer hope labour market has stabilised heading into the new year</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>The unemployment rate has dropped to 4.8% in November from 4.9%, reversing a recent run of job losses and offering some hope that the labour market has stabilised heading into the new year.</p><p>The number of employed Australians climbed by 17,900 people in the month, after two consecutive declines and amid a series of high-profile layoffs by major Australian companies.</p> <a href=\"https://www.theguardian.com/business/2026/dec/17/australia-unemployment-rate-figures-december-economy-jobs-interest-rates-cost-of-living\">Continue reading...</a>",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bearish",
-    "sentiment_score": -0.6662
   }
 ]
