@@ -1,5 +1,30 @@
 [
   {
+    "title": "Denmark’s ‘aggressive’ green targets not holding back economy, says minister",
+    "link": "https://www.theguardian.com/world/2026/dec/24/denmark-aggressive-green-targets-economy-minister-lars-aagaard",
+    "source": "The Guardian Economics",
+    "published": "2026-12-24T06:00:54+00:00",
+    "summary": "<p>Lars Aagaard says fears about climate goals proven wrong amid near-record employment, growth and low public debt</p><p>The pursuit of the world’s “most aggressive” national climate target is not holding back Denmark’s economy, according to the country’s growth minister.</p><p>Lars Aagaard, the former climate minister who helped devise a <a href=\"https://www.theguardian.com/environment/2025/jan/31/more-carrot-less-stick-how-meat-loving-danes-were-sold-a-plant-led-world-first\">world-first levy on livestock emissions</a>, said “it would be quite hard for anyone in Europe to make the case that the Danish economy is not strong” despite the mounting pressure the country has put on polluters.</p> <a href=\"https://www.theguardian.com/world/2026/dec/24/denmark-aggressive-green-targets-economy-minister-lars-aagaard\">Continue reading...</a>",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bearish",
+    "sentiment_score": -0.3828
+  },
+  {
+    "title": "AI is getting smarter than people, Sam Altman warns — as he pitches new federal guardrails",
+    "link": "https://www.marketwatch.com/story/ai-is-getting-smarter-than-people-sam-altman-warns-as-he-pitches-new-federal-guardrails-7d327936?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-24T02:52:00+00:00",
+    "summary": "As a new Congress prepares to take over, the OpenAI CEO outlined his vision for a federal agency that “will have to place limits on how smart AI can be relative to people.”",
+    "matched_keywords": [
+      "Fed",
+      "AI"
+    ],
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.743
+  },
+  {
     "title": "As Trump signs farm bill into law, there’s a boost in it for grocery stocks",
     "link": "https://www.marketwatch.com/story/as-trump-signs-farm-bill-into-law-theres-a-boost-in-it-for-grocery-stocks-f131e2ac?mod=mw_rss_topstories",
     "source": "MarketWatch Top Stories",
@@ -47,30 +72,6 @@
     ],
     "sentiment_label": "Bearish",
     "sentiment_score": -0.2406
-  },
-  {
-    "title": "It pays to book your spring-break flight now — yes, during the holidays — if you use this travel hack",
-    "link": "https://www.marketwatch.com/story/it-pays-to-book-your-spring-break-flight-now-yes-during-the-holidays-if-you-use-this-travel-hack-b4ee5961?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-23T20:54:00+00:00",
-    "summary": "Locking in a spring 2027 flight now might feel premature, but peak routes can get pricier fast. Here’s how to protect yourself if airfares drop.",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.5267
-  },
-  {
-    "title": "Retailers are patenting tech that could use your data to set in-store prices — and takes it further online",
-    "link": "https://www.marketwatch.com/story/retailers-are-patenting-tech-that-could-use-your-data-to-set-in-store-prices-and-takes-it-further-online-de179efa?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-23T20:21:00+00:00",
-    "summary": "Online retailers have used digital cookies to follow shoppers from click to click for years. Now, retail chains are patenting ways to do the exact same thing physically in your local produce aisle.",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Neutral",
-    "sentiment_score": 0.0
   },
   {
     "title": "FTSE 100 jumps 1% in Santa rally, as Imperial Brands receives ‘best and final’ takeover offer – as it happened",
