@@ -1,5 +1,17 @@
 [
   {
+    "title": "Is it fair to ask a family member for a loan right before Christmas?",
+    "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-25T14:30:00+00:00",
+    "summary": "“I participate in a 12-step program and enabling is something we don’t do.”",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.3182
+  },
+  {
     "title": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
     "link": "https://www.marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories",
     "source": "MarketWatch Top Stories",
@@ -361,18 +373,5 @@
     ],
     "sentiment_label": "Bullish",
     "sentiment_score": 0.875
-  },
-  {
-    "title": "Thursday briefing: Britain struggles to stick to 10-year plans, so why do we bother?",
-    "link": "https://www.theguardian.com/world/2026/dec/17/thursday-briefing-britain-struggles-to-stick-to-10-year-plans-so-why-do-we-bother",
-    "source": "The Guardian Economics",
-    "published": "2026-12-17T06:42:20+00:00",
-    "summary": "<p>In today’s newsletter: Long-term plans have often been derided as political vanity projects, but with public services under pressure and voters weary of short-termism, Burnham hopes to prove his blueprint is different</p><p>Good morning. In a few hours, prime minister Andy Burnham will publish his much anticipated 10-year plan laying out his future vision for the country.</p><p>Yesterday evening, Burnham said the plan would radically redraw the UK’s energy system and essential services, warning it would also set out “tough decisions”. The breadcrumbs trailed over the past week include a youth centre, library and quality green space for every postcode, new powers for councils to raise rates on empty shops, and embedding AI across every public service.</p><p><em><strong>US news </strong></em>| Donald Trump <a href=\"https://www.theguardian.com/us-news/2026/dec/16/epstein-files-transparency-act-ii-deadline-trump-veto\">vetoed a bill </a>that would have accelerated the release of additional files held by his administration related to the late convicted sex offender Jeffrey Epstein.</p><p><em><strong>UK </strong></em>| The BBC <a href=\"https://www.theguardian.com/media/2026/dec/16/bbc-calculates-better-off-new-funding-plans-licence-fee\">has been scrambling to work out </a>whether it will be better off under the government’s plan to force every household to fund the broadcaster, as ministers unveiled the first cut to its licence fee in history.</p><p><em><strong>Spain </strong></em>| A damning, high-level <a href=\"https://www.theguardian.com/world/2026/dec/16/jailing-of-former-peoples-party-minister-puts-spains-likely-pm-on-back-foot\">corruption case has resurfaced</a> to embarrass Spain’s conservative People’s party (PP) as it prepares to return to government after winning last month’s snap general election.</p><p><em><strong>Tech </strong></em>| The owner of Homebase, Wilko and The Range has said customers’ names, email addresses and phone numbers have been <a href=\"https://www.theguardian.com/business/2026/dec/16/the-range-homebase-and-wilko-hit-by-cybersecurity-incident\">accessed by hackers</a> after a “cybersecurity incident”.</p><p><em><strong>Israel </strong></em>| The Israeli military has<a href=\"https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria\"> killed four Nepalese peacekeepers</a> and wounded 10 other UN staff after it “inadvertently” struck a UN post with artillery in southern Syria.</p> <a href=\"https://www.theguardian.com/world/2026/dec/17/thursday-briefing-britain-struggles-to-stick-to-10-year-plans-so-why-do-we-bother\">Continue reading...</a>",
-    "matched_keywords": [
-      "Election",
-      "AI"
-    ],
-    "sentiment_label": "Bearish",
-    "sentiment_score": -0.9144
   }
 ]
