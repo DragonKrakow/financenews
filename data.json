@@ -1,9 +1,22 @@
 [
   {
+    "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+    "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-25T20:30:00+00:00",
+    "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+    "matched_keywords": [
+      "Defense",
+      "AI"
+    ],
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.7269
+  },
+  {
     "title": "Is it fair to ask a family member for a loan right before Christmas?",
     "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
     "source": "MarketWatch Top Stories",
-    "published": "2026-12-25T14:30:00+00:00",
+    "published": "2026-12-25T18:33:00+00:00",
     "summary": "“I participate in a 12-step program and enabling is something we don’t do.”",
     "matched_keywords": [
       "AI"
@@ -34,18 +47,6 @@
     ],
     "sentiment_label": "Bullish",
     "sentiment_score": 0.3527
-  },
-  {
-    "title": "SpaceX stands to be the biggest contributor to the AI buildout — and these stocks could benefit",
-    "link": "https://www.marketwatch.com/story/spacex-stands-to-be-the-biggest-contributor-to-the-ai-buildout-and-these-stocks-could-benefit-1d919c16?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-24T19:08:00+00:00",
-    "summary": "SpaceX’s big spending is key to revving power stocks once more, according to Jefferies analysts.",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.4588
   },
   {
     "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
