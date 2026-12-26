@@ -1,5 +1,17 @@
 [
   {
+    "title": "From AI crash to El Niño: five threats to the global economy in 2027",
+    "link": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
+    "source": "The Guardian Economics",
+    "published": "2026-12-26T08:00:16+00:00",
+    "summary": "<p>The world showed more resilience than expected in 2026, but a range of forces could upset its stability</p><p>The global economy weathered a tumultuous 2026 better than feared, buoyed up by the AI investment boom. Here, we look at some of the key questions that will determine whether that resilience can continue into the new year.</p> <a href=\"https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027\">Continue reading...</a>",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bearish",
+    "sentiment_score": -0.765
+  },
+  {
     "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
     "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
     "source": "MarketWatch Top Stories",
@@ -362,17 +374,5 @@
     ],
     "sentiment_label": "Bullish",
     "sentiment_score": 0.8176
-  },
-  {
-    "title": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
-    "link": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
-    "source": "CNBC Finance",
-    "published": "2026-12-17T14:30:01+00:00",
-    "summary": "JPMorgan is giving each of its nearly 11,000 wealth advisors more than 25 AI agents from a system designed to mimic the behaviors of top bankers.",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.875
   }
 ]
