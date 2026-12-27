@@ -1,5 +1,42 @@
 [
   {
+    "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+    "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-26T18:45:00+00:00",
+    "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+    "matched_keywords": [
+      "Defense",
+      "AI"
+    ],
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.7269
+  },
+  {
+    "title": "It pays to book your spring-break flight now — yes, during the holidays — if you use this travel hack",
+    "link": "https://www.marketwatch.com/story/it-pays-to-book-your-spring-break-flight-now-yes-during-the-holidays-if-you-use-this-travel-hack-b4ee5961?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-26T18:38:00+00:00",
+    "summary": "Locking in a spring 2027 flight now might feel premature, but peak routes can get pricier fast. Here’s how to protect yourself if airfares drop.",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.5267
+  },
+  {
+    "title": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?",
+    "link": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-26T18:30:00+00:00",
+    "summary": "“We’re both married, and over the decades we’ve raised children.”",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.6597
+  },
+  {
     "title": "If AI is so good, why is no one using it? | Eduardo Porter",
     "link": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
     "source": "The Guardian Economics",
@@ -14,18 +51,6 @@
     "sentiment_score": 0.9274
   },
   {
-    "title": "These two professors say the unlikely solutions to America’s affordability crisis may come from the world’s poorest countries",
-    "link": "https://www.marketwatch.com/story/these-two-professors-say-the-unlikely-solutions-to-americas-affordability-crisis-may-come-from-the-worlds-poorest-countries-effb44cb?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-26T12:35:00+00:00",
-    "summary": "Vijay Govindarajan and Amos Winter, authors of ‘Global by Design,’ explain why products built for poor countries can disrupt rich ones",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bearish",
-    "sentiment_score": -0.7506
-  },
-  {
     "title": "From AI crash to El Niño: five threats to the global economy in 2027",
     "link": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
     "source": "The Guardian Economics",
@@ -36,19 +61,6 @@
     ],
     "sentiment_label": "Bearish",
     "sentiment_score": -0.765
-  },
-  {
-    "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-    "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-25T20:30:00+00:00",
-    "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
-    "matched_keywords": [
-      "Defense",
-      "AI"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.7269
   },
   {
     "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
@@ -364,17 +376,5 @@
     ],
     "sentiment_label": "Bullish",
     "sentiment_score": 0.8176
-  },
-  {
-    "title": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
-    "link": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
-    "source": "CNBC Finance",
-    "published": "2026-12-17T14:30:01+00:00",
-    "summary": "JPMorgan is giving each of its nearly 11,000 wealth advisors more than 25 AI agents from a system designed to mimic the behaviors of top bankers.",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.875
   }
 ]
