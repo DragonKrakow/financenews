@@ -1,5 +1,43 @@
 [
   {
+    "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+    "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-27T15:30:00+00:00",
+    "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+    "matched_keywords": [
+      "Defense",
+      "AI"
+    ],
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.7269
+  },
+  {
+    "title": "Why history gives the stock market a 74.1% chance of rising again in 2027",
+    "link": "https://www.marketwatch.com/story/why-history-gives-the-stock-market-a-74-1-chance-of-rising-again-in-2027-85f05ac2?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-27T15:25:00+00:00",
+    "summary": "Investors are often guilty of the ‘gambler’s fallacy.’ But here’s how the odds actually work.",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Neutral",
+    "sentiment_score": -0.1027
+  },
+  {
+    "title": "Don’t worry too much about a broad stock-market crash. But these two hot sectors are another story.",
+    "link": "https://www.marketwatch.com/story/dont-worry-too-much-about-a-broad-stock-market-crash-but-these-two-hot-sectors-are-another-story-8d6a9507?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-27T13:15:00+00:00",
+    "summary": "Oil and gold industries look particularly vulnerable to crashing, according to this research",
+    "matched_keywords": [
+      "Oil",
+      "Gold"
+    ],
+    "sentiment_label": "Bearish",
+    "sentiment_score": -0.6798
+  },
+  {
     "title": "Five reasons to be cheerful about a UK economy defying the pessimists | Heather Stewart",
     "link": "https://www.theguardian.com/business/2026/dec/27/five-reasons-cheerful-about-uk-economy-defying-pessimists",
     "source": "The Guardian Economics",
@@ -12,55 +50,18 @@
     "sentiment_score": 0.3182
   },
   {
-    "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-    "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-26T18:45:00+00:00",
-    "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
-    "matched_keywords": [
-      "Defense",
-      "AI"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.7269
-  },
-  {
-    "title": "It pays to book your spring-break flight now — yes, during the holidays — if you use this travel hack",
-    "link": "https://www.marketwatch.com/story/it-pays-to-book-your-spring-break-flight-now-yes-during-the-holidays-if-you-use-this-travel-hack-b4ee5961?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-26T18:38:00+00:00",
-    "summary": "Locking in a spring 2027 flight now might feel premature, but peak routes can get pricier fast. Here’s how to protect yourself if airfares drop.",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.5267
-  },
-  {
-    "title": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?",
-    "link": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-26T18:30:00+00:00",
-    "summary": "“We’re both married, and over the decades we’ve raised children.”",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.6597
-  },
-  {
     "title": "If AI is so good, why is no one using it? | Eduardo Porter",
     "link": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
     "source": "The Guardian Economics",
     "published": "2026-12-26T13:00:23+00:00",
-    "summary": "<p>Lack of trust in a technology devised by tech bros that exhibit contempt for their fellow humans remains a major issue for ordinary people</p><p>Artificial intelligence’s capabilities are mind-boggling and improving at breakneck speed. Generative AI <a href=\"https://download.ssrn.com/2026/5/27/5162111.pdf?response-content-disposition=inline&amp;response-content-type=application%2Fpdf&amp;X-Amz-Security-Token=IQoJb3JpZ2luX2VjEBoaCXVzLWVhc3QtMSJHMEUCIQDsGMs%2FFrzcfqf9zW27vLs0wA4k4%2BnJN0IbhxajhDEqtgIgXyKiWk3HgUJ9MKRHiuy3d%2FX%2BQADcQBPFVs%2BG7Ai1vvUqxgUI4%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgwwODAyMDE5NDg3MjYiDOxb4xVDOt8OfRdyDSqaBVQNES5BEtacKC3vtpb6pqmibYvFVscLOFK2%2BUROOMrvaCoX81i3Ddzrw23yNjaRpx1mr92kUDRDMDoeLu3icOC6Fa95zsS8ANLt2cZLo8ZdYyXBI5jdapirjLCT59SaAhkBlCmRTIjDMakru7o8Mk3Yyl6AKW0qEjqv27gl9GAgDzB66%2FMUvw%2FfcsJn7i7YH%2FIFiR2gNn%2FfxkhWRe0q8vEYPQ6XzwTyLPgzFqXPB1pSgh6o0FtPb7b2kSCl0991fhnmRq%2BlcSgovxfmP9CLqFspbeH34DVZg%2BCudvn4rsQB1OBs6IxCF6ZpgCOfuV8Abd7dGlsoCfK%2Biy1aoXbeWppRMv%2F%2BlVYWQkrCrKA5RY9dmQrhjk4yetIFrKF9xUTokr%2BzpPP%2FluRoRMxm7UT1tukfJdM%2BHQzliL2UbnzwAad8LTAN3GFpgL8Tf%2BB5MOn3JA1P518DPu%2BZhXcMmaqC5EtL%2BUKmJFFEIpzlfVse73vIOKf94sPg3Z%2FoL7HQiTb%2FUk10MwqCYS%2FEBrQgL6X2YZai5qEupnXmfTvKqc4zuEhDA1yXve4Nk9jroANY3vKKSSXF6QCGkIxfUwIFCgBh%2F9bAGFS7vmQhP3EM7bfqAOuDny8yS%2FnWWHfLq19Hx48oi4sqVoRuFWZ3F4uSYxvGGq5Ni3rixunuDKKrx0k9rhOCwkPBLfFt0uPJhjtkRF4LB0VbWOF5dNRTKaDpajINh%2BLu%2B10%2B0yXvcZU5kdg3uTgxD%2Fc84l60oA45INdAQMOhePohj1vXDJxAacFADI8FFhe%2F1gk%2BGSXtiKylZ4rWNfB4hpyXuh9VKNLLB5xFZ5N48WQmXAh0Lc1HI07ALfvFuP1b%2FgfJqgzwHACAD4MeMZaYi666Zkhs1Z1d3jD9%2BeDYBjqxATbjRBowigwTEjONzc8IWkiid2kmcVVO1mjijD4DFvSxKYoN4L65f%2BiT5smLt6g5DjLLQsU%2FyAE5JkPTW9kV3%2BDuW4gfaSG3tpFitI4lT82SJTzElIMvNj2GapDsoXEE0OUMMXrXYcs5IyLtKw5szFkKBeo%2FgTsnvl1Dy6uKGkLf3KCyfkNVU4V9AQ5TPuDN8%2BEtGpuxB%2BGIsdhSTIdAhefMUsS4d3Qb2IoxTjVCs6%2BO0A%3D%3D&amp;X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Date=20261208T181517Z&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Expires=300&amp;X-Amz-Credential=ASIARFLDITY3N6KMI4XR%2F20261208%2Fus-east-1%2Fs3%2Faws4_request&amp;X-Amz-Signature=a9347aae4349b3a72bae4a417831ce56414d97d9b3c8f68a0f7144a77529aad7&amp;abstractId=5162111\">has been found</a> to boost workers’ completion of legal tasks by somewhere between 50% and 130%, raise productivity in professional writing by 40% to 60%, and improve performance in business consulting by 40%. More recent studies suggest that agentic AI can raise capabilities further, doubling the productivity of workers writing code.</p><p>AI can perform tasks in a growing range of occupations. Most tasks performed by translators, public relations specialists, animal scientists and even biostatisticians can be <a href=\"https://www.philadelphiafed.org/-/media/FRBP/Assets/Community-Development/Reports/report-Oct2025-occupational-exposure-to-generative-ai-in-the-third-federal-reserve-district.pdf\">performed faster and often better</a> by large language models. Almost 60% of computer and mathematical occupations are exposed.</p><p>Eduardo Porter is a journalist focused on economics and politics. He writes the newsletter <a href=\"https://eduardoelreportero.substack.com\">Being There</a> on Substack</p> <a href=\"https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy\">Continue reading...</a>",
+    "summary": "<p>Lack of trust in a technology devised by tech bros that exhibit contempt for their fellow humans remains a major issue for ordinary people</p><p>Artificial intelligence’s capabilities are mind-boggling and improving at breakneck speed. Generative AI has been found to boost workers’ completion of legal tasks by somewhere between 50% and 130%, raise productivity in professional writing by 40% to 60%, and improve performance in business consulting by 40%. More recent studies suggest that agentic AI can raise capabilities further, doubling the productivity of workers writing code.</p><p>AI can perform tasks in a growing range of occupations. Most tasks performed by translators, public relations specialists, animal scientists and even biostatisticians can be <a href=\"https://www.philadelphiafed.org/-/media/FRBP/Assets/Community-Development/Reports/report-Oct2025-occupational-exposure-to-generative-ai-in-the-third-federal-reserve-district.pdf\">performed faster and often better</a> by large language models. Almost 60% of computer and mathematical occupations are exposed.</p><p>Eduardo Porter is a journalist focused on economics and politics. He writes the newsletter <a href=\"https://eduardoelreportero.substack.com\">Being There</a> on Substack</p> <a href=\"https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy\">Continue reading...</a>",
     "matched_keywords": [
       "Fed",
       "AI",
       "Artificial Intelligence"
     ],
     "sentiment_label": "Bullish",
-    "sentiment_score": 0.9274
+    "sentiment_score": 0.9223
   },
   {
     "title": "From AI crash to El Niño: five threats to the global economy in 2027",
