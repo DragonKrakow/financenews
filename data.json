@@ -1,33 +1,60 @@
 [
   {
-    "title": "Google just pulled off a surprising AI comeback. Here’s how.",
-    "link": "https://www.marketwatch.com/story/google-just-pulled-off-a-surprising-ai-comeback-heres-how-67907b40?mod=mw_rss_topstories",
+    "title": "From AI bets to oil shocks: Turbulent 2026 in six charts",
+    "link": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
+    "source": "CNBC Finance",
+    "published": "2026-12-28T17:31:11+00:00",
+    "summary": "A record-breaking stock rally, tumultuous AI trade, oil disruptions and a reversal in monetary policy shaped a year that tested investor risk appetite in 2026.",
+    "matched_keywords": [
+      "Oil",
+      "AI"
+    ],
+    "sentiment_label": "Bearish",
+    "sentiment_score": -0.7269
+  },
+  {
+    "title": "Social Security’s new name for age 62 comes with a warning — a ‘minimum’ claim could now lock in a 45% cut for life",
+    "link": "https://www.marketwatch.com/story/social-securitys-new-name-for-age-62-comes-with-a-warning-a-minimum-claim-could-now-lock-in-a-45-cut-for-life-2e40860f?mod=mw_rss_topstories",
     "source": "MarketWatch Top Stories",
-    "published": "2026-12-28T12:00:00+00:00",
-    "summary": "After missed deadlines and a selloff in Alphabet shares, Google’s Gemini models are back in the AI race — for now",
+    "published": "2026-12-28T17:06:00+00:00",
+    "summary": "The new names are honest. The trust fund is not: the “standard” benefit is scheduled to pay 78% in late 2032.",
     "matched_keywords": [
       "AI"
     ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.2732
+    "sentiment_label": "Neutral",
+    "sentiment_score": 0.0567
   },
   {
-    "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
-    "link": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
-    "source": "CNBC Finance",
-    "published": "2026-12-28T02:29:02+00:00",
-    "summary": "\"The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy\": Trump",
+    "title": "Markets face two new threats as a wild year draws to a close",
+    "link": "https://www.marketwatch.com/story/markets-face-two-new-threats-as-a-wild-year-draws-to-a-close-6f5c72ff?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-28T15:39:00+00:00",
+    "summary": "New export controls on chips and a U.S. strike against Cuba rattled investors on Monday.",
     "matched_keywords": [
-      "Fed"
+      "Chips",
+      "AI"
     ],
     "sentiment_label": "Bearish",
-    "sentiment_score": -0.9481
+    "sentiment_score": -0.5106
+  },
+  {
+    "title": "Two Fed hikes, then a surprise cut? Here’s Goldman Sachs’s new 2027 playbook.",
+    "link": "https://www.marketwatch.com/story/two-fed-hikes-then-a-surprise-cut-heres-goldman-sachss-new-2027-playbook-06ca0f1c?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-28T15:01:00+00:00",
+    "summary": "Goldman Sachs expects the Fed will squeeze in a rate cut by the end of 2027, but the bank is less cheery about the labor and housing markets.",
+    "matched_keywords": [
+      "Fed",
+      "Gold"
+    ],
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.6008
   },
   {
     "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
     "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
     "source": "MarketWatch Top Stories",
-    "published": "2026-12-28T00:30:00+00:00",
+    "published": "2026-12-28T15:00:00+00:00",
     "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
     "matched_keywords": [
       "Defense",
@@ -35,6 +62,18 @@
     ],
     "sentiment_label": "Bullish",
     "sentiment_score": 0.7269
+  },
+  {
+    "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+    "link": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+    "source": "CNBC Finance",
+    "published": "2026-12-28T14:33:25+00:00",
+    "summary": "\"The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy\": Trump",
+    "matched_keywords": [
+      "Fed"
+    ],
+    "sentiment_label": "Bearish",
+    "sentiment_score": -0.9481
   },
   {
     "title": "TUC: government cannot solve cost of living crisis ‘by giving workers real-terms pay cuts’",
@@ -61,7 +100,7 @@
     "sentiment_score": 0.3182
   },
   {
-    "title": "If AI is so good, why is no one using it? | Eduardo Porter",
+    "title": "AI is everywhere. Why aren’t more businesses embracing it?  | Eduardo Porter",
     "link": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
     "source": "The Guardian Economics",
     "published": "2026-12-26T13:00:23+00:00",
@@ -72,7 +111,7 @@
       "Artificial Intelligence"
     ],
     "sentiment_label": "Bullish",
-    "sentiment_score": 0.9223
+    "sentiment_score": 0.8934
   },
   {
     "title": "From AI crash to El Niño: five threats to the global economy in 2027",
@@ -337,42 +376,5 @@
     ],
     "sentiment_label": "Bearish",
     "sentiment_score": -0.5267
-  },
-  {
-    "title": "Retail sales in Great Britain rise as Grand Theft Auto VI helps defy expected fall",
-    "link": "https://www.theguardian.com/business/2026/dec/18/retail-sales-expected-rise-november-great-britain-grand-theft-auto-vi",
-    "source": "The Guardian Economics",
-    "published": "2026-12-18T09:41:21+00:00",
-    "summary": "<p>Volume of goods rose 0.3% in November, despite food sales falling 1.1% as rush from stockpiling campaign petered out</p><p>Retail sales unexpectedly rose again last month as a <a href=\"https://www.theguardian.com/games/2026/nov/19/grand-theft-auto-vi-critics-response-masterpiece\">rush to get hold of Grand Theft Auto VI</a> replaced a spike in food sales from the government’s Be Ready campaign.</p><p>The Office for National Statistics (ONS) said the volume of goods sold in Great Britain increased 0.3% month on month in November, defying economists’ expectations of a 0.2% fall.</p> <a href=\"https://www.theguardian.com/business/2026/dec/18/retail-sales-expected-rise-november-great-britain-grand-theft-auto-vi\">Continue reading...</a>",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.9676
-  },
-  {
-    "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
-    "link": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
-    "source": "CNBC Finance",
-    "published": "2026-12-17T19:40:59+00:00",
-    "summary": "The policymaker noted there are growing signs that price increases from energy and tariffs are beginning to wane.",
-    "matched_keywords": [
-      "Fed",
-      "AI"
-    ],
-    "sentiment_label": "Bearish",
-    "sentiment_score": -0.6249
-  },
-  {
-    "title": "How will Andy Burnham pay for his 10-year plan for Britain?",
-    "link": "https://www.theguardian.com/politics/2026/dec/17/how-will-andy-burnham-pay-for-his-10-year-plan-for-britain",
-    "source": "The Guardian Economics",
-    "published": "2026-12-17T17:39:14+00:00",
-    "summary": "<p>While the PM has costed some measures, such as increasing council house building, headroom for higher public spending is very limited</p> <a href=\"https://www.theguardian.com/politics/2026/dec/17/how-will-andy-burnham-pay-for-his-10-year-plan-for-britain\">Continue reading...</a>",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Neutral",
-    "sentiment_score": -0.1027
   }
 ]
