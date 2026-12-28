@@ -1,5 +1,17 @@
 [
   {
+    "title": "TUC: government cannot solve cost of living crisis ‘by giving workers real-terms pay cuts’",
+    "link": "https://www.theguardian.com/politics/2026/dec/28/tuc-government-cannot-solve-cost-of-living-crisis-by-giving-workers-real-terms-pay-cuts",
+    "source": "The Guardian Economics",
+    "published": "2026-12-28T00:01:05+00:00",
+    "summary": "<p>Andy Burnham must end wage stagnation and ensure workers benefit from economic growth in 2027, union’s general secretary warns</p><p>Andy Burnham must ensure Britain’s workers benefit from economic growth in 2027, after two lost decades for living standards, the Trades Union Congress (TUC) has warned.</p><p>TUC research shows that the annual pay of the average worker is just £844 higher in real terms than it was before the global financial crisis of 2008. The study showed that, had wages continued rising at the same pace as before the crash, the worker would now be taking home £18,400 more each year.</p> <a href=\"https://www.theguardian.com/politics/2026/dec/28/tuc-government-cannot-solve-cost-of-living-crisis-by-giving-workers-real-terms-pay-cuts\">Continue reading...</a>",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.2978
+  },
+  {
     "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
     "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
     "source": "MarketWatch Top Stories",
@@ -23,19 +35,6 @@
     ],
     "sentiment_label": "Neutral",
     "sentiment_score": -0.1027
-  },
-  {
-    "title": "Don’t worry too much about a broad stock-market crash. But these two hot sectors are another story.",
-    "link": "https://www.marketwatch.com/story/dont-worry-too-much-about-a-broad-stock-market-crash-but-these-two-hot-sectors-are-another-story-8d6a9507?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-27T13:15:00+00:00",
-    "summary": "Oil and gold industries look particularly vulnerable to crashing, according to this research",
-    "matched_keywords": [
-      "Oil",
-      "Gold"
-    ],
-    "sentiment_label": "Bearish",
-    "sentiment_score": -0.6798
   },
   {
     "title": "Five reasons to be cheerful about a UK economy defying the pessimists | Heather Stewart",
@@ -365,16 +364,15 @@
     "sentiment_score": -0.1027
   },
   {
-    "title": "Bank of England leaves interest rates on hold at 4%",
-    "link": "https://www.theguardian.com/business/2026/dec/17/bank-of-england-interest-rates-hold-uk-economy",
-    "source": "The Guardian Economics",
-    "published": "2026-12-17T16:19:44+00:00",
-    "summary": "<p>MPC vote wrongfoots City predictions of rise and underlines fears over strength of UK economy</p><p>The Bank of England has kept interest rates on hold at 4%, underscoring concerns over the strength of the UK economy as households brace for higher winter energy bills fuelled by the conflict in the Middle East.</p><p>In a decision wrongfooting City predictions for a rise, the Bank’s monetary policy committee (MPC) voted by a narrow majority of five to four to hold its critical base rate unchanged, with the governor, Andrew Bailey, casting the deciding vote.</p> <a href=\"https://www.theguardian.com/business/2026/dec/17/bank-of-england-interest-rates-hold-uk-economy\">Continue reading...</a>",
+    "title": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
+    "link": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
+    "source": "CNBC Finance",
+    "published": "2026-12-17T14:30:01+00:00",
+    "summary": "JPMorgan is giving each of its nearly 11,000 wealth advisors more than 25 AI agents from a system designed to mimic the behaviors of top bankers.",
     "matched_keywords": [
-      "Interest Rates",
       "AI"
     ],
     "sentiment_label": "Bullish",
-    "sentiment_score": 0.7964
+    "sentiment_score": 0.875
   }
 ]
