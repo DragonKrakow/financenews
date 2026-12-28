@@ -1,5 +1,17 @@
 [
   {
+    "title": "Google just pulled off a surprising AI comeback. Here’s how.",
+    "link": "https://www.marketwatch.com/story/google-just-pulled-off-a-surprising-ai-comeback-heres-how-67907b40?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-28T12:00:00+00:00",
+    "summary": "After missed deadlines and a selloff in Alphabet shares, Google’s Gemini models are back in the AI race — for now",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.2732
+  },
+  {
     "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
     "link": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
     "source": "CNBC Finance",
@@ -35,18 +47,6 @@
     ],
     "sentiment_label": "Bullish",
     "sentiment_score": 0.2978
-  },
-  {
-    "title": "Why history gives the stock market a 74.1% chance of rising again in 2027",
-    "link": "https://www.marketwatch.com/story/why-history-gives-the-stock-market-a-74-1-chance-of-rising-again-in-2027-85f05ac2?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-27T15:25:00+00:00",
-    "summary": "Investors are often guilty of the ‘gambler’s fallacy.’ But here’s how the odds actually work.",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Neutral",
-    "sentiment_score": -0.1027
   },
   {
     "title": "Five reasons to be cheerful about a UK economy defying the pessimists | Heather Stewart",
