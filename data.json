@@ -1,15 +1,64 @@
 [
   {
-    "title": "The race to build self-improving AI has an unconventional contender",
-    "link": "https://www.marketwatch.com/story/the-race-to-build-self-improving-ai-has-an-unconventional-contender-85829861?mod=mw_rss_topstories",
+    "title": "What if there’s no ‘Santa Claus rally’ again this year? Why investors shouldn’t panic about 2027.",
+    "link": "https://www.marketwatch.com/story/what-if-theres-no-santa-claus-rally-again-this-year-why-investors-shouldnt-panic-about-2027-1f10b623?mod=mw_rss_topstories",
     "source": "MarketWatch Top Stories",
-    "published": "2026-12-29T12:00:00+00:00",
-    "summary": "Ben Goertzel, who helped popularize the concept of artificial general intelligence, believes the next major AI breakthrough could come from outside Big Tech.",
+    "published": "2026-12-29T18:05:00+00:00",
+    "summary": "Stock-market declines between Christmas and New Year’s aren’t the kiss of death",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bearish",
+    "sentiment_score": -0.8591
+  },
+  {
+    "title": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins — what’s next?",
+    "link": "https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-29T16:12:00+00:00",
+    "summary": "Coverage for first aid and safety supplies dropped the most, followed by eyewear",
     "matched_keywords": [
       "AI"
     ],
     "sentiment_label": "Bullish",
-    "sentiment_score": 0.7096
+    "sentiment_score": 0.6705
+  },
+  {
+    "title": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?",
+    "link": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-29T16:00:00+00:00",
+    "summary": "“Since I didn’t spend any real money on the flights, he said I should split the rest of the trip’s costs with him 50/50.”",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.5106
+  },
+  {
+    "title": "Europe needs cohesion and courage to tackle China’s economic threat and avoid further tilt to right | George Magnus",
+    "link": "https://www.theguardian.com/business/2026/dec/29/europe-needs-cohesion-and-courage-to-tackle-chinas-economic-threat-and-avoid-further-tilt-to-right",
+    "source": "The Guardian Economics",
+    "published": "2026-12-29T15:00:02+00:00",
+    "summary": "<p>Unfair Chinese import competition is undermining European businesses and jobs – and creating malaise in communities</p><p>The consequences of cheap and often unfair Chinese import competition are undermining European businesses, jobs and communities and contributing to a malaise that has brought the right into local or national government in Germany, France and most recently Spain.</p><p>Research has identified links between cheap Chinese imports and rightward voting patterns in several countries, including France, Germany, Italy and the UK.</p> <a href=\"https://www.theguardian.com/business/2026/dec/29/europe-needs-cohesion-and-courage-to-tackle-chinas-economic-threat-and-avoid-further-tilt-to-right\">Continue reading...</a>",
+    "matched_keywords": [
+      "Mining",
+      "AI"
+    ],
+    "sentiment_label": "Bearish",
+    "sentiment_score": -0.8074
+  },
+  {
+    "title": "2026 was a pivotal year for prediction markets. What awaits them in 2027",
+    "link": "https://www.cnbc.com/2026/12/29/what-2027-has-in-store-for-prediction-markets.html",
+    "source": "CNBC Finance",
+    "published": "2026-12-29T14:51:07+00:00",
+    "summary": "Sports helped drive prediction market growth in 2026. Here’s what courts and Congress may do next.",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.4404
   },
   {
     "title": "Record-high gas prices, AI and inflation: the 2026 US economy in six charts",
@@ -37,43 +86,6 @@
     ],
     "sentiment_label": "Neutral",
     "sentiment_score": 0.128
-  },
-  {
-    "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-    "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-29T04:25:00+00:00",
-    "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
-    "matched_keywords": [
-      "Defense",
-      "AI"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.7269
-  },
-  {
-    "title": "Sound smart this holiday season with these conversation starters around AI, wealth and more",
-    "link": "https://www.marketwatch.com/story/sound-smart-at-your-holiday-table-with-these-conversation-starters-around-ai-wealth-and-more-0300d163?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-29T00:50:00+00:00",
-    "summary": "Worried about awkward silence? Make small talk with the best of MarketWatch.",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.8711
-  },
-  {
-    "title": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
-    "link": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-28T20:59:00+00:00",
-    "summary": "President Donald Trump says the biggest danger to the U.S. is the Federal Reserve. But is anyone listening? Wall Street has tuned out the president’s attacks, and Democrats are vowing to block any Trump moves to exert influence.",
-    "matched_keywords": [
-      "Fed"
-    ],
-    "sentiment_label": "Bearish",
-    "sentiment_score": -0.9144
   },
   {
     "title": "From AI bets to oil shocks: Turbulent 2026 in six charts",
@@ -359,19 +371,5 @@
     ],
     "sentiment_label": "Bullish",
     "sentiment_score": 0.5719
-  },
-  {
-    "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
-    "link": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
-    "source": "CNBC Finance",
-    "published": "2026-12-18T17:11:02+00:00",
-    "summary": "The central bank's famous \"dot plot\" faces an uncertain future.",
-    "matched_keywords": [
-      "Interest Rates",
-      "Fed",
-      "AI"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.2023
   }
 ]
