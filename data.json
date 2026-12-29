@@ -1,5 +1,44 @@
 [
   {
+    "title": "The race to build self-improving AI has an unconventional contender",
+    "link": "https://www.marketwatch.com/story/the-race-to-build-self-improving-ai-has-an-unconventional-contender-85829861?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-29T12:00:00+00:00",
+    "summary": "Ben Goertzel, who helped popularize the concept of artificial general intelligence, believes the next major AI breakthrough could come from outside Big Tech.",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.7096
+  },
+  {
+    "title": "Record-high gas prices, AI and inflation: the 2026 US economy in six charts",
+    "link": "https://www.theguardian.com/business/2026/dec/29/us-economy-in-charts-2026",
+    "source": "The Guardian Economics",
+    "published": "2026-12-29T11:00:50+00:00",
+    "summary": "<p>Economic data from 2026 shows why the US economy has felt unstable for many during a rollercoaster year</p><p>It was a rollercoaster year for the US economy: war in the Middle East, record-high gas prices, the two largest share sales in history riding off a boom in AI spending and a sweeping midterm election.</p><p>Investors on Wall Street have experienced <a href=\"https://www.theguardian.com/business/2026/aug/04/stock-market-records-ai-profits-oil-prices-ease\">ecstatic highs</a> and <a href=\"https://www.theguardian.com/business/2026/nov/24/nvidia-stock-falls-jensen-huang\">anxious lows</a>, while everyday Americans have faced higher prices at the gas pump and grocery stores. Corporate executives are <a href=\"https://www.theguardian.com/us-news/2026/aug/27/ceo-worker-pay-ratio-us-analysis\">making more</a> than ever, while working Americans have yet to see their wages keep up with prices.</p> <a href=\"https://www.theguardian.com/business/2026/dec/29/us-economy-in-charts-2026\">Continue reading...</a>",
+    "matched_keywords": [
+      "Election",
+      "Oil",
+      "AI"
+    ],
+    "sentiment_label": "Bearish",
+    "sentiment_score": -0.6369
+  },
+  {
+    "title": "UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed",
+    "link": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
+    "source": "The Guardian Economics",
+    "published": "2026-12-29T10:09:46+00:00",
+    "summary": "<p>Company reports near 80% drop in number of graduate jobs advertised on its website over past four years</p><p>Jobs in the UK are being “devoured” by artificial intelligence as the technology upends the labour market, the boss of Britain’s biggest recruitment company has said.</p><p><a href=\"https://www.theguardian.com/business/2021/dec/11/james-reed-recruitment-boss-cleaning-up-in-great-resignation\">James Reed</a>, the chief executive and chair of Reed, said there would be a “massive adjustment” as the London-based company reported a near 80% drop in the number of graduate jobs advertised on its website over the past four years, from 180,000 to 40,000.</p> <a href=\"https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed\">Continue reading...</a>",
+    "matched_keywords": [
+      "AI",
+      "Artificial Intelligence"
+    ],
+    "sentiment_label": "Neutral",
+    "sentiment_score": 0.128
+  },
+  {
     "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
     "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
     "source": "MarketWatch Top Stories",
@@ -35,44 +74,6 @@
     ],
     "sentiment_label": "Bearish",
     "sentiment_score": -0.9144
-  },
-  {
-    "title": "Natural-gas prices tumble on mild weather outlook, as Cuba shipping risks raise supply-glut fears",
-    "link": "https://www.marketwatch.com/story/this-map-shows-why-the-strike-on-cuba-is-rattling-the-natural-gas-market-700f55bd?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-28T20:55:00+00:00",
-    "summary": "Nearly all Gulf Coast energy exports must squeeze past Cuba to reach global markets — any disruption could cause a supply glut",
-    "matched_keywords": [
-      "AI",
-      "Shipping"
-    ],
-    "sentiment_label": "Bearish",
-    "sentiment_score": -0.6369
-  },
-  {
-    "title": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins — what’s next?",
-    "link": "https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-28T19:15:00+00:00",
-    "summary": "Coverage for first aid and safety supplies dropped the most, followed by eyewear",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.6705
-  },
-  {
-    "title": "It’s not just chips — how new controls on exports to China could hit the broader AI trade",
-    "link": "https://www.marketwatch.com/story/its-not-just-chips-how-new-controls-on-exports-to-china-could-hit-the-broader-ai-trade-7a982943?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-28T18:13:00+00:00",
-    "summary": "Optical stocks are falling and rare earth stocks are rallying as Trump’s comments about the bill to restrict AI chip exports could spark retaliation from China.",
-    "matched_keywords": [
-      "Chips",
-      "AI"
-    ],
-    "sentiment_label": "Bearish",
-    "sentiment_score": -0.3182
   },
   {
     "title": "From AI bets to oil shocks: Turbulent 2026 in six charts",
