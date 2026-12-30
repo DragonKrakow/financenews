@@ -1,23 +1,33 @@
 [
   {
-    "title": "AI growth, rising interest rates and more: five charts that underpin the UK economy in 2027",
-    "link": "https://www.theguardian.com/business/2026/dec/30/ai-interest-rates-uk-economy-2027-iran-war",
+    "title": "Luxury group Kering’s shares fall after CEO says top customers are milked like cows – business live",
+    "link": "https://www.theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates",
     "source": "The Guardian Economics",
-    "published": "2026-12-30T06:00:13+00:00",
-    "summary": "<p>Britain has been more resilient than expected despite the Iran war, but growth is forecast to slow</p><p>Britain’s economy defied expectations for a slowdown in 2026 amid the fallout from the conflict in the Middle East.</p><p>Despite the US-Israeli war on Iran triggering the <a href=\"https://www.theguardian.com/world/2026/mar/23/iran-war-energy-crisis-1970s-oil-shocks-fatih-birol-iea\">biggest energy price shock of the modern age</a>, an AI-driven investment boom and resilience in consumer spending eased the impact.</p> <a href=\"https://www.theguardian.com/business/2026/dec/30/ai-interest-rates-uk-economy-2027-iran-war\">Continue reading...</a>",
+    "published": "2026-12-30T11:53:39+00:00",
+    "summary": "<p>Kering’s shares hit 10-year low after CEO says highest-spending customers are ‘crazies’</p><p><strong>In London, the stock market is ending the year on the front foot.</strong></p><p>The <strong>FTSE</strong> <strong>100</strong> index of blue-chip shares is up 29 points, or 0.26%, at 10,974 points this morning.</p><p>A big part of the story is what the index doesn’t have - namely any meaningful exposure to the technology giants that have dominated global markets.</p><p>While investors continue to fret about stretched AI valuations and the sustainability of the tech rally, the FTSE’s more traditional mix of banks, energy companies, miners and consumer stocks has proved something of a safe haven. It is a reminder that you don’t need to own the latest AI darling to enjoy a decent run in equities.</p><p>“The Chinese tech sell-off has been absolutely brutal.”</p> <a href=\"https://www.theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates\">Continue reading...</a>",
     "matched_keywords": [
-      "Interest Rates",
-      "Oil",
       "AI"
     ],
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.9643
+  },
+  {
+    "title": "The Fed may be finished hiking sooner than markets think. Why this strategist sees a dovish pivot coming.",
+    "link": "https://www.marketwatch.com/story/the-fed-may-be-finished-hiking-sooner-than-markets-think-why-this-strategist-sees-a-dovish-pivot-coming-ef6173a3?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-30T11:47:00+00:00",
+    "summary": "Tom Lee forecast the Federal Reserve becoming neutral in 2027 before starting to loosen monetary policy.",
+    "matched_keywords": [
+      "Fed"
+    ],
     "sentiment_label": "Neutral",
-    "sentiment_score": 0.0059
+    "sentiment_score": 0.0
   },
   {
     "title": "AI’s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech.",
     "link": "https://www.marketwatch.com/story/ais-top-ceos-to-face-off-with-new-democratic-led-congress-why-more-safety-rules-could-benefit-big-tech-4a8c995d?mod=mw_rss_topstories",
     "source": "MarketWatch Top Stories",
-    "published": "2026-12-29T23:11:00+00:00",
+    "published": "2026-12-30T11:27:00+00:00",
     "summary": "Some experts see the coming hearings as just ‘political theater,’ while others say new AI safety regulations could actually help Big Tech by raising costs for their rivals.",
     "matched_keywords": [
       "Regulation",
@@ -27,16 +37,55 @@
     "sentiment_score": 0.908
   },
   {
-    "title": "What if there’s no ‘Santa Claus rally’ again this year? Why investors shouldn’t panic about 2027.",
-    "link": "https://www.marketwatch.com/story/what-if-theres-no-santa-claus-rally-again-this-year-why-investors-shouldnt-panic-about-2027-1f10b623?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-29T18:05:00+00:00",
-    "summary": "Stock-market declines between Christmas and New Year’s aren’t the kiss of death",
+    "title": "Forget the corporate ladder: gen Zers are building careers through content creation",
+    "link": "https://www.theguardian.com/media/2026/dec/30/gen-z-jobs-influencers-content-creators",
+    "source": "The Guardian Economics",
+    "published": "2026-12-30T11:00:18+00:00",
+    "summary": "<p>As entry-level jobs become harder to find, young people are using their online followings to attract clients and bypass the traditional career path</p><p>When Anushka Tyagi, 21, took a gap year after high school, she never got around to sending in her university applications. Instead, she started freelancing as a digital marketer, helping clients build a social media presence.</p><p>After posting videos documenting her own career growth, Tyagi’s <a href=\"https://www.instagram.com/zenushkascut?lqvp=MTg2Y2hhc3V1ZjBxMQ%3D%3D\">Instagram account </a>grew to nearly 20,000 followers in just a few months. She used the new attention to launch her own marketing startup, helping businesses reach customers on AI chatbots like ChatGPT, Claude and Gemini.</p> <a href=\"https://www.theguardian.com/media/2026/dec/30/gen-z-jobs-influencers-content-creators\">Continue reading...</a>",
     "matched_keywords": [
       "AI"
     ],
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.8934
+  },
+  {
+    "title": "‘I found him researching a trip to Japan’: My husband, 62, wants to retire. Is it selfish to ask him to wait?",
+    "link": "https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-30T10:15:00+00:00",
+    "summary": "“I don’t like the idea of him being retired while I’m still working.”",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Neutral",
+    "sentiment_score": -0.1531
+  },
+  {
+    "title": "If 2026 was the year of living dangerously, 2027 looks like a straight choice between boom and bust | Larry Elliott",
+    "link": "https://www.theguardian.com/commentisfree/2026/dec/30/2026-2027-boom-bust-investment-ai-climate-risks-global-financial-crisis",
+    "source": "The Guardian Economics",
+    "published": "2026-12-30T08:00:15+00:00",
+    "summary": "<p>Investment in AI will continue to rise or the bubble will burst. With climate risks circling too, the threat of a global financial crisis is all too real</p><ul><li><p><a href=\"https://www.theguardian.com/business/2026/dec/30/ai-interest-rates-uk-economy-2027-iran-war\">Analysis: Five charts that underpin the UK economy in 2027</a></p></li></ul><p>Recession alarm bells started to clang when the US and Israel attacked Iran at the end of February. Anybody who knew anything about the history of the Middle East understood the potential economic consequences of an oil shock – and they had every reason to be worried.</p><p>The closure of the strait of Hormuz sent the price of crude soaring above <a href=\"https://www.bbc.co.uk/news/articles/cn781z4lgg4o\">$100 a barrel</a>. In the past, a sustained price move of that sort has been enough to derail the global economy.</p><p>Larry Elliott is a Guardian columnist</p> <a href=\"https://www.theguardian.com/commentisfree/2026/dec/30/2026-2027-boom-bust-investment-ai-climate-risks-global-financial-crisis\">Continue reading...</a>",
+    "matched_keywords": [
+      "Oil",
+      "AI"
+    ],
     "sentiment_label": "Bearish",
-    "sentiment_score": -0.8591
+    "sentiment_score": -0.9686
+  },
+  {
+    "title": "AI growth, rising interest rates and more: five charts that underpin the UK economy in 2027",
+    "link": "https://www.theguardian.com/business/2026/dec/30/ai-interest-rates-uk-economy-2027-iran-war",
+    "source": "The Guardian Economics",
+    "published": "2026-12-30T06:00:13+00:00",
+    "summary": "<p>Britain has been more resilient than expected despite the Iran war, but growth is forecast to slow</p><ul><li><p><a href=\"https://www.theguardian.com/commentisfree/2026/dec/30/2026-2027-boom-bust-investment-ai-climate-risks-global-financial-crisis\">Larry Elliott: 2027 looks like a straight choice between boom and bust</a></p></li></ul><p>Britain’s economy defied expectations for a slowdown in 2026 amid the fallout from the conflict in the Middle East.</p><p>Despite the US-Israeli war on Iran triggering the <a href=\"https://www.theguardian.com/world/2026/mar/23/iran-war-energy-crisis-1970s-oil-shocks-fatih-birol-iea\">biggest energy price shock of the modern age</a>, an AI-driven investment boom and resilience in consumer spending eased the impact.</p> <a href=\"https://www.theguardian.com/business/2026/dec/30/ai-interest-rates-uk-economy-2027-iran-war\">Continue reading...</a>",
+    "matched_keywords": [
+      "Interest Rates",
+      "Oil",
+      "AI"
+    ],
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.6831
   },
   {
     "title": "Europe needs cohesion and courage to tackle China’s economic threat and avoid further tilt to right | George Magnus",
@@ -277,19 +326,6 @@
     "sentiment_score": -0.4215
   },
   {
-    "title": "UK borrows less than expected in November as debt interest rates fall",
-    "link": "https://www.theguardian.com/business/2026/dec/22/uk-government-borrowing-november-debt-interest-rates-ons",
-    "source": "The Guardian Economics",
-    "published": "2026-12-22T11:53:39+00:00",
-    "summary": "<p>ONS reports figure of £8.7bn for last month, much lower than £10.2bn forecast by City economists</p><p>The UK government borrowed £8.7bn in November, lower than expected, after a fall in global interest rates and lower debt payments covering the state-backed student loans scheme.</p><p>The Office for National Statistics (ONS) said this was lower than the previous month and below the figure in November last year, keeping the chancellor, John Healey, on course to meet his budget forecasts.</p> <a href=\"https://www.theguardian.com/business/2026/dec/22/uk-government-borrowing-november-debt-interest-rates-ons\">Continue reading...</a>",
-    "matched_keywords": [
-      "Interest Rates",
-      "AI"
-    ],
-    "sentiment_label": "Bearish",
-    "sentiment_score": -0.7003
-  },
-  {
     "title": "Small businesses are betting against their own losses. Here’s how it could pay off",
     "link": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
     "source": "CNBC Finance",
@@ -300,30 +336,6 @@
     ],
     "sentiment_label": "Bearish",
     "sentiment_score": -0.7845
-  },
-  {
-    "title": "Anglo American shares fall amid Chilean copper mine pollution crisis; Imperial Brands rejects fourth takeover approach – business live",
-    "link": "https://www.theguardian.com/business/live/2026/dec/21/stock-markets-us-clampdown-chip-exports-china-nvidia-latest-news-updates",
-    "source": "The Guardian Economics",
-    "published": "2026-12-21T15:30:55+00:00",
-    "summary": "<p>Rolling coverage of the latest economic and financial news</p><p><strong>UK retailers are worried that January will be tough, as households struggle amid the cost of lving squeeze.</strong></p><p>The latest poll of the sector from the CBI shows that retail sales volumes fell over the last year, following a rebound in November.</p> <a href=\"https://www.theguardian.com/business/live/2026/dec/21/stock-markets-us-clampdown-chip-exports-china-nvidia-latest-news-updates\">Continue reading...</a>",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bearish",
-    "sentiment_score": -0.8779
-  },
-  {
-    "title": "Japan out, New Zealand in: how the best-value holiday spots are changing for Australians",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/21/japan-new-zealand-europe-best-value-holidays-overseas-travel-australian-dollar",
-    "source": "The Guardian Economics",
-    "published": "2026-12-20T14:00:09+00:00",
-    "summary": "<p>Favourable exchange rates aren’t the only factor influencing where Australians vacation overseas, but trends are starting to shift</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>A sluggish Australian dollar has made many overseas destinations painfully expensive this summer, but there are still a few bright spots where your holiday funds will go remarkably far.</p><p>To measure where travellers get the best value, Guardian Australia analysed five top-tier destinations – the US, UK, Japan, Europe and New Zealand – comparing exchange rate movements alongside local inflation, which tracks how fast prices are rising.</p> <a href=\"https://www.theguardian.com/australia-news/2026/dec/21/japan-new-zealand-europe-best-value-holidays-overseas-travel-australian-dollar\">Continue reading...</a>",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.885
   },
   {
     "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
@@ -362,19 +374,5 @@
     ],
     "sentiment_label": "Bullish",
     "sentiment_score": 0.5719
-  },
-  {
-    "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
-    "link": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
-    "source": "CNBC Finance",
-    "published": "2026-12-18T17:11:02+00:00",
-    "summary": "The central bank's famous \"dot plot\" faces an uncertain future.",
-    "matched_keywords": [
-      "Interest Rates",
-      "Fed",
-      "AI"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.2023
   }
 ]
