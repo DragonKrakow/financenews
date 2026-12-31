@@ -1,53 +1,65 @@
 [
   {
-    "title": "Why Elon Musk’s $1 trillion target for SpaceX revenue in 2027 isn’t as ‘outlandish’ as it sounds",
-    "link": "https://www.marketwatch.com/story/why-elon-musks-1-trillion-target-for-spacex-revenue-in-2027-isnt-as-outlandish-as-it-sounds-5f48c2e1?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-31T12:00:00+00:00",
-    "summary": "Wall Street sees SpaceX as more an AI infrastructure company than a rocket-launch company — and that’s a good thing for the stock.",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.4404
-  },
-  {
-    "title": "Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the ‘tip of the iceberg’",
-    "link": "https://www.marketwatch.com/story/cybersecurity-stocks-look-poised-to-soar-again-in-2027-as-recent-ai-linked-breaches-could-be-the-tip-of-the-iceberg-77e1454c?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-31T11:40:00+00:00",
-    "summary": "Stocks of Palo Alto and CrowdStrike have seen triple-digit percentage gains in 2026, and Okta shares have nearly tripled, as cyber threats accelerate much faster than expected",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.4215
-  },
-  {
-    "title": "FTSE 100 heads for 10% gain in 2026; Oil price jumps 5% as Trump ‘weighs fresh attacks on Iran’ - business live",
-    "link": "https://www.theguardian.com/business/live/2026/dec/31/stock-markets-2926-ftse-100-wall-street-europe-gold-oil-bitcoin-latest-news-updates",
-    "source": "The Guardian Economics",
-    "published": "2026-12-31T11:30:57+00:00",
-    "summary": "<p>London stock market on track for a record-equalling sixth annual gain in a row</p><p>Today’s jump means the price of Brent crude has gained around 46% so far this year.</p><p>That would be its biggest annual rise since 2021, when it rose by 50%.</p> <a href=\"https://www.theguardian.com/business/live/2026/dec/31/stock-markets-2926-ftse-100-wall-street-europe-gold-oil-bitcoin-latest-news-updates\">Continue reading...</a>",
-    "matched_keywords": [
-      "Oil",
-      "Gold",
-      "AI"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.6249
-  },
-  {
-    "title": "My husband, 62, wants to retire and visit Japan. Is it selfish to ask him to wait?",
+    "title": "My husband, 62, wants to retire and take a trip to Japan. Is it wrong to ask him to wait?",
     "link": "https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories",
     "source": "MarketWatch Top Stories",
-    "published": "2026-12-31T11:15:00+00:00",
+    "published": "2026-12-31T17:45:00+00:00",
     "summary": "“I don’t like the idea of him being retired while I’m still working.”",
     "matched_keywords": [
       "AI"
     ],
     "sentiment_label": "Neutral",
     "sentiment_score": -0.1531
+  },
+  {
+    "title": "Three big things that will shape the U.S. economy in 2027",
+    "link": "https://www.marketwatch.com/story/three-big-things-that-will-shape-the-u-s-economy-in-2027-3e4d2133?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-31T16:52:00+00:00",
+    "summary": "Will inflation slow? Is the AI boom over? What about the “low-hire, low-fire” labor market?",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Neutral",
+    "sentiment_score": 0.0
+  },
+  {
+    "title": "FTSE 100 equals its best annual streak ever; oil price jumps 6% as Trump ‘weighs fresh attacks on Iran’ – as it happened",
+    "link": "https://www.theguardian.com/business/live/2026/dec/31/stock-markets-2926-ftse-100-wall-street-europe-gold-oil-bitcoin-latest-news-updates",
+    "source": "The Guardian Economics",
+    "published": "2026-12-31T16:02:23+00:00",
+    "summary": "<p>London stock market achieves record-equalling sixth annual gain in a row, after rising 10.3% in 2026</p><ul><li><p><a href=\"https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports\"><strong>Iran ‘locked and loaded’ after reports Trump is planning large-scale attack</strong></a></p></li></ul><p><br /></p><p>Today’s jump means the price of Brent crude has gained around 46% so far this year.</p><p>That would be its biggest annual rise since 2021, when it rose by 50%.</p> <a href=\"https://www.theguardian.com/business/live/2026/dec/31/stock-markets-2926-ftse-100-wall-street-europe-gold-oil-bitcoin-latest-news-updates\">Continue reading...</a>",
+    "matched_keywords": [
+      "Oil",
+      "Gold",
+      "AI"
+    ],
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.7096
+  },
+  {
+    "title": "Burnham’s ‘growth in every postcode’ goal will fail unless less is spent in London, says thinktank",
+    "link": "https://www.theguardian.com/politics/2026/dec/31/growth-in-every-postcode-demands-investment-outside-london-report",
+    "source": "The Guardian Economics",
+    "published": "2026-12-31T15:51:05+00:00",
+    "summary": "<p>London receives four times more investment per person from public financial institutions than West Midlands, research by Demos finds</p><p>Andy Burnham will fail in his goal of achieving <a href=\"https://www.theguardian.com/uk-news/2026/oct/29/will-the-budget-deliver-growth-in-every-postcode\">growth in every postcode</a> unless Britain’s public financial institutions start spending less in London and channel more money into the rest of the country, a new report has found.</p><p>Research from Demos estimated that the British Business Bank (BBB) and National Wealth Fund (NWF) collectively invest four times as much per person into the capital as into the West Midlands, creating a regional gap far wider than in Germany or France.</p> <a href=\"https://www.theguardian.com/politics/2026/dec/31/growth-in-every-postcode-demands-investment-outside-london-report\">Continue reading...</a>",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bearish",
+    "sentiment_score": -0.3818
+  },
+  {
+    "title": "U.S. layoffs fell in 2026 to a 57-year low by one measure. There’s good news and bad news.",
+    "link": "https://www.marketwatch.com/story/u-s-layoffs-fell-in-2026-to-a-57-year-low-by-one-measure-theres-good-news-and-bad-news-d9f50c34?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-31T15:37:00+00:00",
+    "summary": "The last time jobless claims were this low was in 1969, when the U.S. population was much smaller.",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bearish",
+    "sentiment_score": -0.6218
   },
   {
     "title": "US housing market is in a slump – and next year might not be much better",
@@ -358,17 +370,5 @@
     ],
     "sentiment_label": "Bearish",
     "sentiment_score": -0.6369
-  },
-  {
-    "title": "Small businesses are betting against their own losses. Here’s how it could pay off",
-    "link": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
-    "source": "CNBC Finance",
-    "published": "2026-12-22T01:08:17+00:00",
-    "summary": "Small businesses are increasingly using prediction markets to hedge operating risks, but low liquidity, wide spreads and basis risk can limit the upsides.",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bearish",
-    "sentiment_score": -0.7845
   }
 ]
