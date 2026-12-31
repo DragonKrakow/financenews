@@ -1,5 +1,17 @@
 [
   {
+    "title": "My husband, 62, wants to retire and visit Japan. Is it selfish to ask him to wait?",
+    "link": "https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-31T01:45:00+00:00",
+    "summary": "“I don’t like the idea of him being retired while I’m still working.”",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Neutral",
+    "sentiment_score": -0.1531
+  },
+  {
     "title": "Millions of workers to gain stronger unfair dismissal rights from Friday",
     "link": "https://www.theguardian.com/law/2026/dec/31/millions-of-workers-to-gain-stronger-unfair-dismissal-rights-from-friday",
     "source": "The Guardian Economics",
@@ -73,18 +85,6 @@
     "sentiment_score": 0.1531
   },
   {
-    "title": "‘I found him researching a trip to Japan’: My husband, 62, wants to retire. Is it selfish to ask him to wait?",
-    "link": "https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-30T20:00:00+00:00",
-    "summary": "“I don’t like the idea of him being retired while I’m still working.”",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Neutral",
-    "sentiment_score": -0.1531
-  },
-  {
     "title": "Prediction market traders are split on rate outlook for 2027",
     "link": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
     "source": "CNBC Finance",
@@ -107,33 +107,6 @@
     ],
     "sentiment_label": "Neutral",
     "sentiment_score": 0.0
-  },
-  {
-    "title": "Fed officials backed more aggressive rate hikes in 2027 after inflation fight ‘stalled’",
-    "link": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-30T19:42:00+00:00",
-    "summary": "The Federal Reserve was so worried about unyielding U.S. inflation in early December that top officials signaled they were willing to raise interest rates more aggressively to send a clear message to the public they were determined to slow the rise in prices.",
-    "matched_keywords": [
-      "Interest Rates",
-      "Fed",
-      "AI"
-    ],
-    "sentiment_label": "Neutral",
-    "sentiment_score": -0.0135
-  },
-  {
-    "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-    "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-30T19:30:00+00:00",
-    "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
-    "matched_keywords": [
-      "Defense",
-      "AI"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.7269
   },
   {
     "title": "Luxury group Kering’s CEO ‘truly sorry’ after saying top Gucci customers are milked like cows – business live",
@@ -372,5 +345,29 @@
     ],
     "sentiment_label": "Bullish",
     "sentiment_score": 0.296
+  },
+  {
+    "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
+    "link": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
+    "source": "CNBC Finance",
+    "published": "2026-12-23T15:55:45+00:00",
+    "summary": "Smaller firms are developing solutions to prevent breaches that target business software instead of just infrastructure, says Threat Point's Zulfikar Ramzan.",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bearish",
+    "sentiment_score": -0.6369
+  },
+  {
+    "title": "Trump says a shrinking US population is a ‘major win’ – but it’s bad news for jobs",
+    "link": "https://www.theguardian.com/business/2026/dec/23/trump-shrinking-population-immigration-jobs",
+    "source": "The Guardian Economics",
+    "published": "2026-12-23T11:00:31+00:00",
+    "summary": "<p>The immigration crackdown has stalled population growth but the evidence suggests US-born workers will not benefit</p><p>In 2016, when Donald Trump launched his first successful run for the presidency, Joseph Chamie, a demographer who once headed the United Nations Population Division, made an <a href=\"https://www.nytimes.com/2016/09/21/business/immigration-reform-disparate-ideas-disparate-futures.html\">interesting prediction</a>: were Trump to win, by 2024 the population of the United States would probably have shrunk by about 1 million people, to 323 million.</p><p>Trump missed the target, failing to deliver on his promise to cut the immigrant population. He is now, however, set to prove Chamie right.</p> <a href=\"https://www.theguardian.com/business/2026/dec/23/trump-shrinking-population-immigration-jobs\">Continue reading...</a>",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.8765
   }
 ]
