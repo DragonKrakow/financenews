@@ -1,15 +1,65 @@
 [
   {
+    "title": "Why Elon Musk’s $1 trillion target for SpaceX revenue in 2027 isn’t as ‘outlandish’ as it sounds",
+    "link": "https://www.marketwatch.com/story/why-elon-musks-1-trillion-target-for-spacex-revenue-in-2027-isnt-as-outlandish-as-it-sounds-5f48c2e1?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-31T12:00:00+00:00",
+    "summary": "Wall Street sees SpaceX as more an AI infrastructure company than a rocket-launch company — and that’s a good thing for the stock.",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.4404
+  },
+  {
+    "title": "Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the ‘tip of the iceberg’",
+    "link": "https://www.marketwatch.com/story/cybersecurity-stocks-look-poised-to-soar-again-in-2027-as-recent-ai-linked-breaches-could-be-the-tip-of-the-iceberg-77e1454c?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2026-12-31T11:40:00+00:00",
+    "summary": "Stocks of Palo Alto and CrowdStrike have seen triple-digit percentage gains in 2026, and Okta shares have nearly tripled, as cyber threats accelerate much faster than expected",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.4215
+  },
+  {
+    "title": "FTSE 100 heads for 10% gain in 2026; Oil price jumps 5% as Trump ‘weighs fresh attacks on Iran’ - business live",
+    "link": "https://www.theguardian.com/business/live/2026/dec/31/stock-markets-2926-ftse-100-wall-street-europe-gold-oil-bitcoin-latest-news-updates",
+    "source": "The Guardian Economics",
+    "published": "2026-12-31T11:30:57+00:00",
+    "summary": "<p>London stock market on track for a record-equalling sixth annual gain in a row</p><p>Today’s jump means the price of Brent crude has gained around 46% so far this year.</p><p>That would be its biggest annual rise since 2021, when it rose by 50%.</p> <a href=\"https://www.theguardian.com/business/live/2026/dec/31/stock-markets-2926-ftse-100-wall-street-europe-gold-oil-bitcoin-latest-news-updates\">Continue reading...</a>",
+    "matched_keywords": [
+      "Oil",
+      "Gold",
+      "AI"
+    ],
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.6249
+  },
+  {
     "title": "My husband, 62, wants to retire and visit Japan. Is it selfish to ask him to wait?",
     "link": "https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories",
     "source": "MarketWatch Top Stories",
-    "published": "2026-12-31T01:45:00+00:00",
+    "published": "2026-12-31T11:15:00+00:00",
     "summary": "“I don’t like the idea of him being retired while I’m still working.”",
     "matched_keywords": [
       "AI"
     ],
     "sentiment_label": "Neutral",
     "sentiment_score": -0.1531
+  },
+  {
+    "title": "US housing market is in a slump – and next year might not be much better",
+    "link": "https://www.theguardian.com/business/2026/dec/31/us-housing-market-slump",
+    "source": "The Guardian Economics",
+    "published": "2026-12-31T11:00:48+00:00",
+    "summary": "<p>‘Toxic combination’ of high mortgage rates, high house prices and weak sales have caused pain – will the new Congress act?</p><p>It’s been a rough year for the housing market. Next year isn’t expected to be much better.</p><p>The housing market was looking up at the beginning of 2026. Mortgage rates were falling, asking rents were going down, and home sales were projected to grow.</p> <a href=\"https://www.theguardian.com/business/2026/dec/31/us-housing-market-slump\">Continue reading...</a>",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bearish",
+    "sentiment_score": -0.8484
   },
   {
     "title": "Millions of workers to gain stronger unfair dismissal rights from Friday",
@@ -36,18 +86,6 @@
     "sentiment_score": 0.0
   },
   {
-    "title": "Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the ‘tip of the iceberg’",
-    "link": "https://www.marketwatch.com/story/cybersecurity-stocks-look-poised-to-soar-again-in-2027-as-recent-ai-linked-breaches-could-be-the-tip-of-the-iceberg-77e1454c?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-30T22:42:00+00:00",
-    "summary": "Stocks of Palo Alto and CrowdStrike have seen triple-digit percentage gains in 2026, and Okta shares have nearly tripled, as cyber threats accelerate much faster than expected",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.4215
-  },
-  {
     "title": "Fed officials see further rate hikes amid US inflation concern, minutes show",
     "link": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
     "source": "The Guardian Economics",
@@ -58,31 +96,6 @@
     ],
     "sentiment_label": "Neutral",
     "sentiment_score": -0.0516
-  },
-  {
-    "title": "Stocks got cheaper in 2026 without falling. But don’t get too excited yet.",
-    "link": "https://www.marketwatch.com/story/stocks-got-cheaper-in-2026-without-falling-but-dont-get-too-excited-yet-40709084?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-30T20:21:00+00:00",
-    "summary": "Surprisingly, the stock market became more overvalued this year despite posting a decent gain",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.8939
-  },
-  {
-    "title": "Palantir deepens U.S. defense ties, with Pentagon AI revenue set to double in 2027, analyst says",
-    "link": "https://www.marketwatch.com/story/palantir-deepens-u-s-defense-ties-with-pentagon-ai-revenue-set-to-double-in-2027-analyst-says-dafd1550?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-30T20:11:00+00:00",
-    "summary": "Annualized revenue run-rate for Palantir’s Mavin AI battlefield-management system has crossed $1 billion, and will likely reach $2 billion next year, says William Blair’s Louie DiPalma.",
-    "matched_keywords": [
-      "Defense",
-      "AI"
-    ],
-    "sentiment_label": "Neutral",
-    "sentiment_score": 0.1531
   },
   {
     "title": "Prediction market traders are split on rate outlook for 2027",
@@ -335,18 +348,6 @@
     "sentiment_score": -0.3828
   },
   {
-    "title": "FTSE 100 jumps 1% in Santa rally, as Imperial Brands receives ‘best and final’ takeover offer – as it happened",
-    "link": "https://www.theguardian.com/business/live/2026/dec/23/santa-rally-stock-markets-oil-price-trump-iran-latest-news-updates",
-    "source": "The Guardian Economics",
-    "published": "2026-12-23T16:48:28+00:00",
-    "summary": "<p>Rolling coverage of the latest economic and financial news, on the final full trading day before Christmas in London</p><p><strong>Stocks are continuing to rally in London, lifting the FTSE 100 share index up by 0.75%.</strong></p><p>The blue-chip Footsie is now up 82 points at 10,884, the highest since 10 December.</p> <a href=\"https://www.theguardian.com/business/live/2026/dec/23/santa-rally-stock-markets-oil-price-trump-iran-latest-news-updates\">Continue reading...</a>",
-    "matched_keywords": [
-      "Oil"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.296
-  },
-  {
     "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
     "link": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
     "source": "CNBC Finance",
@@ -359,15 +360,15 @@
     "sentiment_score": -0.6369
   },
   {
-    "title": "Trump says a shrinking US population is a ‘major win’ – but it’s bad news for jobs",
-    "link": "https://www.theguardian.com/business/2026/dec/23/trump-shrinking-population-immigration-jobs",
-    "source": "The Guardian Economics",
-    "published": "2026-12-23T11:00:31+00:00",
-    "summary": "<p>The immigration crackdown has stalled population growth but the evidence suggests US-born workers will not benefit</p><p>In 2016, when Donald Trump launched his first successful run for the presidency, Joseph Chamie, a demographer who once headed the United Nations Population Division, made an <a href=\"https://www.nytimes.com/2016/09/21/business/immigration-reform-disparate-ideas-disparate-futures.html\">interesting prediction</a>: were Trump to win, by 2024 the population of the United States would probably have shrunk by about 1 million people, to 323 million.</p><p>Trump missed the target, failing to deliver on his promise to cut the immigrant population. He is now, however, set to prove Chamie right.</p> <a href=\"https://www.theguardian.com/business/2026/dec/23/trump-shrinking-population-immigration-jobs\">Continue reading...</a>",
+    "title": "Small businesses are betting against their own losses. Here’s how it could pay off",
+    "link": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
+    "source": "CNBC Finance",
+    "published": "2026-12-22T01:08:17+00:00",
+    "summary": "Small businesses are increasingly using prediction markets to hedge operating risks, but low liquidity, wide spreads and basis risk can limit the upsides.",
     "matched_keywords": [
       "AI"
     ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.8765
+    "sentiment_label": "Bearish",
+    "sentiment_score": -0.7845
   }
 ]
