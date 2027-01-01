@@ -1,27 +1,15 @@
 [
   {
-    "title": "My husband, 62, wants to retire and take a trip to Japan. Is it wrong to ask him to wait?",
-    "link": "https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories",
+    "title": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
+    "link": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories",
     "source": "MarketWatch Top Stories",
-    "published": "2026-12-31T17:45:00+00:00",
-    "summary": "“I don’t like the idea of him being retired while I’m still working.”",
+    "published": "2026-12-31T23:07:00+00:00",
+    "summary": "Four of MarketWatch’s top 10 personal-finance stories this year were about buying, selling or owning a home. The most popular offered readers a way to see how their wealth stacks up.",
     "matched_keywords": [
       "AI"
     ],
-    "sentiment_label": "Neutral",
-    "sentiment_score": -0.1531
-  },
-  {
-    "title": "Three big things that will shape the U.S. economy in 2027",
-    "link": "https://www.marketwatch.com/story/three-big-things-that-will-shape-the-u-s-economy-in-2027-3e4d2133?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-31T16:52:00+00:00",
-    "summary": "Will inflation slow? Is the AI boom over? What about the “low-hire, low-fire” labor market?",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Neutral",
-    "sentiment_score": 0.0
+    "sentiment_label": "Bullish",
+    "sentiment_score": 0.8514
   },
   {
     "title": "FTSE 100 equals its best annual streak ever; oil price jumps 6% as Trump ‘weighs fresh attacks on Iran’ – as it happened",
@@ -48,18 +36,6 @@
     ],
     "sentiment_label": "Bearish",
     "sentiment_score": -0.3818
-  },
-  {
-    "title": "U.S. layoffs fell in 2026 to a 57-year low by one measure. There’s good news and bad news.",
-    "link": "https://www.marketwatch.com/story/u-s-layoffs-fell-in-2026-to-a-57-year-low-by-one-measure-theres-good-news-and-bad-news-d9f50c34?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2026-12-31T15:37:00+00:00",
-    "summary": "The last time jobless claims were this low was in 1969, when the U.S. population was much smaller.",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bearish",
-    "sentiment_score": -0.6218
   },
   {
     "title": "US housing market is in a slump – and next year might not be much better",
@@ -370,5 +346,29 @@
     ],
     "sentiment_label": "Bearish",
     "sentiment_score": -0.6369
+  },
+  {
+    "title": "Small businesses are betting against their own losses. Here’s how it could pay off",
+    "link": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
+    "source": "CNBC Finance",
+    "published": "2026-12-22T01:08:17+00:00",
+    "summary": "Small businesses are increasingly using prediction markets to hedge operating risks, but low liquidity, wide spreads and basis risk can limit the upsides.",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bearish",
+    "sentiment_score": -0.7845
+  },
+  {
+    "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
+    "link": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
+    "source": "CNBC Finance",
+    "published": "2026-12-19T04:28:46+00:00",
+    "summary": "Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing.",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bearish",
+    "sentiment_score": -0.7269
   }
 ]
