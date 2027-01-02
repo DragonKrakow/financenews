@@ -1,5 +1,17 @@
 [
   {
+    "title": "Oil briefly touches $100 in weekend trading as Iran threatens Gulf oil terminals",
+    "link": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2027-01-02T16:38:00+00:00",
+    "summary": "Crude prices spiked on offshore platforms like Hyperliquid, even though U.S. markets were closed for the New Year’s Day holiday.",
+    "matched_keywords": [
+      "Oil"
+    ],
+    "sentiment_label": "Bearish",
+    "sentiment_score": -0.2732
+  },
+  {
     "title": "Opening a coffee shop, in this economy? Some US small businesses say they’re ‘not in a bad place at all’",
     "link": "https://www.theguardian.com/business/2027/jan/02/coffee-shops-small-businesses-us-economy",
     "source": "The Guardian Economics",
@@ -10,43 +22,6 @@
     ],
     "sentiment_label": "Bearish",
     "sentiment_score": -0.3182
-  },
-  {
-    "title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
-    "link": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2027-01-02T02:26:00+00:00",
-    "summary": "Crude prices spiked on offshore platforms like Hyperliquid, even though U.S. markets were closed for the New Year’s Day holiday.",
-    "matched_keywords": [
-      "Oil"
-    ],
-    "sentiment_label": "Bearish",
-    "sentiment_score": -0.25
-  },
-  {
-    "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-    "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2027-01-01T17:45:00+00:00",
-    "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
-    "matched_keywords": [
-      "Defense",
-      "AI"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.7269
-  },
-  {
-    "title": "My friend of 35 years is obsessed with other people’s money. Should I end our friendship in the New Year?",
-    "link": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published": "2027-01-01T16:01:00+00:00",
-    "summary": "“We’re both married, and over the decades we’ve raised children.”",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.6597
   },
   {
     "title": "Steady growth or rough landing? What City and Wall Street analysts are predicting for 2027",
@@ -338,18 +313,6 @@
     "sentiment_score": 0.8934
   },
   {
-    "title": "From AI crash to El Niño: five threats to the global economy in 2027",
-    "link": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
-    "source": "The Guardian Economics",
-    "published": "2026-12-26T08:00:16+00:00",
-    "summary": "<p>The world showed more resilience than expected in 2026, but a range of forces could upset its stability</p><p>The global economy weathered a tumultuous 2026 better than feared, buoyed up by the AI investment boom. Here, we look at some of the key questions that will determine whether that resilience can continue into the new year.</p> <a href=\"https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027\">Continue reading...</a>",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bearish",
-    "sentiment_score": -0.765
-  },
-  {
     "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
     "link": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
     "source": "CNBC Finance",
@@ -372,5 +335,41 @@
     ],
     "sentiment_label": "Bearish",
     "sentiment_score": -0.6369
+  },
+  {
+    "title": "Small businesses are betting against their own losses. Here’s how it could pay off",
+    "link": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
+    "source": "CNBC Finance",
+    "published": "2026-12-22T01:08:17+00:00",
+    "summary": "Small businesses are increasingly using prediction markets to hedge operating risks, but low liquidity, wide spreads and basis risk can limit the upsides.",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bearish",
+    "sentiment_score": -0.7845
+  },
+  {
+    "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
+    "link": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
+    "source": "CNBC Finance",
+    "published": "2026-12-19T04:28:46+00:00",
+    "summary": "Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing.",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bearish",
+    "sentiment_score": -0.7269
+  },
+  {
+    "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
+    "link": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
+    "source": "CNBC Finance",
+    "published": "2026-12-18T22:43:03+00:00",
+    "summary": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Neutral",
+    "sentiment_score": 0.1779
   }
 ]
