@@ -1,5 +1,17 @@
 [
   {
+    "title": "Opening a coffee shop, in this economy? Some US small businesses say they’re ‘not in a bad place at all’",
+    "link": "https://www.theguardian.com/business/2027/jan/02/coffee-shops-small-businesses-us-economy",
+    "source": "The Guardian Economics",
+    "published": "2027-01-02T12:00:49+00:00",
+    "summary": "<p>Entrepreneurs are taking their chances, spending on rent, machines and ingredients, and it’s paying off</p><p>It’s been a hard few years for US small businesses. High <a href=\"https://www.theguardian.com/business/inflation\">inflation</a>, ongoing <a href=\"https://www.theguardian.com/business/tariffs\">tariffs</a>, rising rent and competition with massive corporations has led optimism among small business owners to <a href=\"https://www.nfib.com/news/monthly_report/sbet/\">shrink</a>.</p><p>But the tough economic environment didn’t stop David Chae, 22, from opening his first brick-and-mortar matcha cafe on <a href=\"https://www.theguardian.com/us-news/boston\">Boston</a>’s Newbury Street this year, after two years of running pop-ups out of a trailer he purchased in college.</p> <a href=\"https://www.theguardian.com/business/2027/jan/02/coffee-shops-small-businesses-us-economy\">Continue reading...</a>",
+    "matched_keywords": [
+      "AI"
+    ],
+    "sentiment_label": "Bearish",
+    "sentiment_score": -0.3182
+  },
+  {
     "title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
     "link": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
     "source": "MarketWatch Top Stories",
@@ -348,18 +360,6 @@
     ],
     "sentiment_label": "Bearish",
     "sentiment_score": -0.25
-  },
-  {
-    "title": "Santa rally lifts Wall Street after London stock market hits two-week closing high – as it happened",
-    "link": "https://www.theguardian.com/business/live/2026/dec/24/santa-rally-stock-markets-us-china-trade-truce-imperial-brands-takeover-latest-news-updates",
-    "source": "The Guardian Economics",
-    "published": "2026-12-24T15:44:59+00:00",
-    "summary": "<p>Rolling coverage of the latest economic and financial news</p><ul><li><p><a href=\"https://www.theguardian.com/business/2026/dec/24/santa-rally-ftse-100-stock-markets\"><strong>What is a Santa rally and why does it happen?</strong></a></p></li><li><p><a href=\"https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce\"><strong>US and China agree to extend trade truce for another six months</strong></a></p></li></ul><p><br /></p><p>Today’s Santa rally means the <strong>FTSE</strong> <strong>100</strong> is heading towards a sixth consecutive year of gains – something it has only managed once before, between 1984 and 1989.</p><p>So reports <strong>Susannah Streeter, </strong>chief investment strategist at <strong>Wealth Club:</strong></p><p>The Santa rally has gathered pace on Christmas Eve, with the Footsie edging higher and adding fresh sparkle to a remarkable year for the blue-chip index.</p><p>Investors have been unwrapping a little more good news, with the extension of the US-China trade truce lifting spirits. There are hopes it will help underpin global growth next year. There’s also been a lull in the tech sell-off. Although the FTSE is relatively tech-lite in nature, it’s not immune to sentiment towards AI. So much money is tied up in AI hopes that sharp corrections in technology shares can knock wealth perceptions in the US, the world’s largest economy. Investors will be hoping that the recent volatility begins to subside.</p> <a href=\"https://www.theguardian.com/business/live/2026/dec/24/santa-rally-stock-markets-us-china-trade-truce-imperial-brands-takeover-latest-news-updates\">Continue reading...</a>",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bullish",
-    "sentiment_score": 0.9854
   },
   {
     "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
