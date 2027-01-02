@@ -1,5 +1,17 @@
 [
   {
+    "title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+    "link": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published": "2027-01-02T02:26:00+00:00",
+    "summary": "Crude prices spiked on offshore platforms like Hyperliquid, even though U.S. markets were closed for the New Year’s Day holiday.",
+    "matched_keywords": [
+      "Oil"
+    ],
+    "sentiment_label": "Bearish",
+    "sentiment_score": -0.25
+  },
+  {
     "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
     "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
     "source": "MarketWatch Top Stories",
@@ -360,17 +372,5 @@
     ],
     "sentiment_label": "Bearish",
     "sentiment_score": -0.6369
-  },
-  {
-    "title": "Small businesses are betting against their own losses. Here’s how it could pay off",
-    "link": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
-    "source": "CNBC Finance",
-    "published": "2026-12-22T01:08:17+00:00",
-    "summary": "Small businesses are increasingly using prediction markets to hedge operating risks, but low liquidity, wide spreads and basis risk can limit the upsides.",
-    "matched_keywords": [
-      "AI"
-    ],
-    "sentiment_label": "Bearish",
-    "sentiment_score": -0.7845
   }
 ]
